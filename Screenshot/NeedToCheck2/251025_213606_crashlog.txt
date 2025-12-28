@@ -1,0 +1,51 @@
+
+
+#################################################
+2025-10-25 21:36:06
+APPLICATION STARTED - CRASH DETECTION ACTIVE
+#################################################
+
+=================================================
+2025-10-25 21:36:48
+CRASH TYPE: VECTORED EXCEPTION HANDLER
+Exception Code: 0xC0000005
+Exception Address: 0x00C7797F
+Stack Trace:
+  [00] cClient::pop<unsigned __int64> + 0x1f  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\cClient.h:106
+  [01] cCliGame::RecvInitGameData + 0x95c  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameReceive.cpp:1713
+  [02] cCliGame::OnExecute + 0xe7  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGame.cpp:822
+  [03] asio::detail::read_op<asio::basic_stream_socket<asio::ip::tcp,asio::any_io_executor>,asio::mutable_buffers_1,asio::mutable_buffer const *,asio::detail::transfer_exactly_t,`cClient::ReadAll'::`2'::<lambda_1> >::operator() + 0xef  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\impl\read.hpp:397
+  [04] asio::detail::executor_function_view::complete<asio::detail::binder2<asio::detail::read_op<asio::basic_stream_socket<asio::ip::tcp,asio::any_io_executor>,asio::mutable_buffers_1,asio::mutable_buffer const *,asio::detail::transfer_exactly_t,`cClient::ReadAl + 0x16  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\handler_invoke_hook.hpp:91
+  [05] asio::detail::win_iocp_socket_recv_op<asio::mutable_buffers_1,asio::detail::read_op<asio::basic_stream_socket<asio::ip::tcp,asio::any_io_executor>,asio::mutable_buffers_1,asio::mutable_buffer const *,asio::detail::transfer_exactly_t,`cClient::ReadAll'::`2' + 0x14f  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\detail\win_iocp_socket_recv_op.hpp:104
+  [06] asio::detail::win_iocp_io_context::do_one + 0x3db  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\detail\impl\win_iocp_io_context.ipp:473
+  [07] asio::detail::win_iocp_io_context::run + 0x108  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\detail\impl\win_iocp_io_context.ipp:203
+  [08] asio::io_context::run + 0x28  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\impl\io_context.ipp:63
+  [09] std::thread::_Invoke<std::tuple<`cClient::Run'::`2'::<lambda_1> >,0> + 0x27  at C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\thread:61
+  [10] isgraph + 0x21b
+  [11] BaseThreadInitThunk + 0x19
+  [12] RtlInitializeExceptionChain + 0x6b
+  [13] RtlGetAppContainerNamedObjectPath + 0x231
+=================================================
+
+=================================================
+2025-10-25 21:36:50
+CRASH TYPE: UNHANDLED EXCEPTION FILTER
+Exception Code: 0xC0000005
+Exception Address: 0x00C7797F
+Stack Trace:
+  [00] cClient::pop<unsigned __int64> + 0x1f  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\cClient.h:106
+  [01] cCliGame::RecvInitGameData + 0x95c  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameReceive.cpp:1713
+  [02] cCliGame::OnExecute + 0xe7  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGame.cpp:822
+  [03] asio::detail::read_op<asio::basic_stream_socket<asio::ip::tcp,asio::any_io_executor>,asio::mutable_buffers_1,asio::mutable_buffer const *,asio::detail::transfer_exactly_t,`cClient::ReadAll'::`2'::<lambda_1> >::operator() + 0xef  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\impl\read.hpp:397
+  [04] asio::detail::executor_function_view::complete<asio::detail::binder2<asio::detail::read_op<asio::basic_stream_socket<asio::ip::tcp,asio::any_io_executor>,asio::mutable_buffers_1,asio::mutable_buffer const *,asio::detail::transfer_exactly_t,`cClient::ReadAl + 0x16  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\handler_invoke_hook.hpp:91
+  [05] asio::detail::win_iocp_socket_recv_op<asio::mutable_buffers_1,asio::detail::read_op<asio::basic_stream_socket<asio::ip::tcp,asio::any_io_executor>,asio::mutable_buffers_1,asio::mutable_buffer const *,asio::detail::transfer_exactly_t,`cClient::ReadAll'::`2' + 0x14f  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\detail\win_iocp_socket_recv_op.hpp:104
+  [06] asio::detail::win_iocp_io_context::do_one + 0x3db  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\detail\impl\win_iocp_io_context.ipp:473
+  [07] asio::detail::win_iocp_io_context::run + 0x108  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\detail\impl\win_iocp_io_context.ipp:203
+  [08] asio::io_context::run + 0x28  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\impl\io_context.ipp:63
+  [09] std::thread::_Invoke<std::tuple<`cClient::Run'::`2'::<lambda_1> >,0> + 0x27  at C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\thread:61
+  [10] isgraph + 0x21b
+  [11] BaseThreadInitThunk + 0x19
+  [12] RtlInitializeExceptionChain + 0x6b
+  [13] RtlGetAppContainerNamedObjectPath + 0x231
+=================================================
+

@@ -1,0 +1,8 @@
+﻿cl : linha de comando  warning D9035: opção 'Gm' foi preterida e será removida em uma versão futura
+  xmltest.cpp
+  tinyxmlparser.cpp
+  tinyxmlerror.cpp
+  tinyxml.cpp
+  tinystr.cpp
+  Gerando Código...
+  TinyXML.vcxproj -> E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\TinyXML\NiProject\Win32\VC80\Lib\TinyXML.lib

@@ -1,0 +1,83 @@
+=================================================
+2025-10-24 20:06:34
+CRASH TYPE: VECTORED EXCEPTION HANDLER
+Exception Code: 0xC0000005
+Exception Address: 0x00F90163
+Stack Trace:
+  [00] FT_Stream_Open + 0x2fb3
+  [01] FT_Stream_Open + 0x3407
+  [02] FT_Stream_Open + 0x50d
+  [03] FT_Stream_Open + 0x4048
+  [04] FT_Stream_Open + 0x462f
+  [05] FT_Stream_Open + 0x1cb
+  [06] FT_Load_Glyph + 0x13e
+  [07] SafeFT_Load_Glyph + 0x4f  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:31
+  [08] cText::GetCharWidthW + 0x25  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:691
+  [09] cStringAnalysis::Cut_Parcing + 0x258  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\base\StringAnalysis.cpp:722
+  [10] cSystemMsg::sMSG_INFO::SetString + 0x165  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\SystemMsg.cpp:87
+  [11] cSystemMsg::AddSystemMessage + 0x154  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\SystemMsg.cpp:280
+  [12] cPrintMsg::PrintMsg + 0x5f1  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\PrintMsg.cpp:88
+  [13] CTamerUser::SceneLevelUp + 0x63  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\TamerUser.cpp:1366
+  [14] CsC_AvObject::SceneAttackPropEvent + 0x23  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGBChar\02_AvObject.cpp:1361
+  [15] CsC_AttackProp::PreUpdate + 0x151  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGBChar\AttackProperty.cpp:564
+  [16] CsC_AvObject::Update + 0xb4  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGBChar\02_AvObject.cpp:581
+  [17] CsC_PartObject::Update + 0x21  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGBChar\04_PartObject.cpp:120
+  [18] CTamer::Update + 0x28e  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Tamer.cpp:168
+  [19] CTamerUser::Update + 0x1b6  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\TamerUser.cpp:514
+  [20] CCharMng::_UpdateTamer + 0x4c  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\CharMng.cpp:438
+  [21] CCharMng::Update + 0x165  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\CharMng.cpp:130
+  [22] CMngCollector::Update + 0x4cb  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\MngCollector.cpp:471
+  [23] Flow::CInGameFlow::UpdateFrame + 0xb0  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\InGameFlow.cpp:250
+  [24] Flow::CFlow::DrawFrame + 0x8  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\Flow.cpp:196
+  [25] App::CGameApp::OnIdle + 0xe0  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\GameApp.cpp:394
+  [26] App::CWin32App::Run + 0x103  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp:241
+  [27] wWinMain + 0xd40  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\main.cpp:1068
+  [28] __scrt_common_main_seh + 0xfb  at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+  [29] BaseThreadInitThunk + 0x19
+  [30] RtlInitializeExceptionChain + 0x6b
+  [31] RtlGetAppContainerNamedObjectPath + 0x231
+=================================================
+
+=================================================
+2025-10-24 20:09:32
+CRASH TYPE: VECTORED EXCEPTION HANDLER
+Exception Code: 0xC0000005
+Exception Address: 0x65D5CFEF
+Stack Trace:
+  [00] Direct3DCreate9On12Ex + 0x5b5f
+  [01] Ordinal23 + 0x2d75e
+  [02] Direct3DCreate9On12Ex + 0x5bec
+  [03] Ordinal23 + 0x2cfb6
+  [04] Ordinal23 + 0x2d115
+  [05] Direct3DCreate9On12Ex + 0xed86
+  [06] 0x65d1be87
+  [07] Direct3DCreate9Ex + 0x6148
+  [08] NiDX9Renderer::DrawPrimitive + 0x20e
+  [09] NiDX9Renderer::Do_RenderShape + 0xec
+  [10] NiTriShape::RenderImmediate + 0x1b
+  [11] cSprite::Render + 0x18  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Sprite.cpp:525
+  [12] cSprite::Render + 0xbc  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Sprite.cpp:542
+  [13] cText::Render + 0x6a  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:345
+  [14] cUI_ProgressBar::Render + 0x4f  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\UI_ProgressBar.cpp:292
+  [15] cScriptUI::RenderScript + 0x78  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\ScriptUI.cpp:283
+  [16] cDailyEventUI::Render + 0x26  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\DailyEventUI.cpp:112
+  [17] cGameInterface::Render + 0x29e  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\_GameIF.cpp:979
+  [18] Flow::CInGameFlow::RenderUIFrame + 0x62  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\InGameFlow.cpp:308
+  [19] Flow::CFlow::DrawFrame + 0x3e  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\Flow.cpp:208
+  [20] App::CGameApp::OnIdle + 0xe0  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\GameApp.cpp:394
+  [21] App::CWin32App::Run + 0x103  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp:241
+  [22] wWinMain + 0xd40  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\main.cpp:1068
+  [23] __scrt_common_main_seh + 0xfb  at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+  [24] BaseThreadInitThunk + 0x19
+  [25] RtlInitializeExceptionChain + 0x6b
+  [26] RtlGetAppContainerNamedObjectPath + 0x231
+=================================================
+
+=================================================
+2025-10-24 20:09:49
+CRASH TYPE: WATCHDOG - SILENT CRASH/FREEZE DETECTED
+Main thread has not responded for 17328 ms
+Last heartbeat: 25841000
+Current time: 25858328
+=================================================
+

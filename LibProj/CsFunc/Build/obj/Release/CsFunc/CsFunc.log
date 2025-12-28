@@ -1,0 +1,14 @@
+﻿  stdafx.cpp
+D:\Github\DProject_vs2022\LibProj\CsFunc\MemPool.h(122,1): warning C5037: 'CsMemPool<T>::Init': uma definição fora de linha de um membro de um modelo de classe não pode ter argumentos padrão
+  assert_cs.cpp
+  Code.cpp
+  CsMessageBox.cpp
+  POINT.cpp
+  CsChunk.cpp
+  CsFile.cpp
+  Csini.cpp
+  CsLog.cpp
+  CsBmp.cpp
+  CsImageInterpolation.cpp
+  CsTarga.cpp
+  CsFunc.vcxproj -> D:\Github\DProject_vs2022\LibProj\CsFunc\Build\Lib\Release\CsFunc.lib

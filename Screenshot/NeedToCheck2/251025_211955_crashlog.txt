@@ -1,0 +1,48 @@
+
+
+#################################################
+2025-10-25 21:19:55
+APPLICATION STARTED - CRASH DETECTION ACTIVE
+#################################################
+
+=================================================
+2025-10-25 21:21:40
+CRASH TYPE: VECTORED EXCEPTION HANDLER
+Exception Code: 0xC0000005
+Exception Address: 0x00C39796
+Stack Trace:
+  [00] std::list<unsigned long,std::allocator<unsigned long> >::_Emplace<unsigned long const &> + 0x66  at C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\list:1036
+  [01] cString::AddText + 0xa0  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\base\String.cpp:1476
+  [02] cStringAnalysis::_MakeToken_Parcing + 0x111  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\base\StringAnalysis.cpp:274
+  [03] cStringAnalysis::Cut_Parcing + 0x2c7  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\base\StringAnalysis.cpp:739
+  [04] cMessageBox::Init + 0x758  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\MessageBox.cpp:2079
+  [05] cMessageBox::InsertList + 0x1e3  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\MessageBox.cpp:88
+  [06] cPrintMsg::PrintMsg + 0x1d1  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\PrintMsg.cpp:37
+  [07] NewCashshopContents::Send_CashShopItemPurchase + 0x12a  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\NewCashshopContents.cpp:1537
+  [08] GameEventMng::OnEvent + 0x49  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\EventHandler\GameEventMng.cpp:50
+  [09] cMessageBox::_Ok + 0x1398  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\MessageBox.cpp:731
+  [10] cMessageBox::UpdateList + 0x8d  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\MessageBox.cpp:123
+  [11] cGameInterface::Update + 0x7e7  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\_GameIF.cpp:396
+  [12] Flow::CInGameFlow::UpdateFrame + 0x9c  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\InGameFlow.cpp:246
+  [13] Flow::CFlow::DrawFrame + 0x8  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\Flow.cpp:196
+  [14] App::CGameApp::OnIdle + 0xe0  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\GameApp.cpp:394
+  [15] App::CWin32App::Run + 0x103  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp:241
+  [16] wWinMain + 0xd40  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\main.cpp:1071
+  [17] __scrt_common_main_seh + 0xfb  at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+  [18] BaseThreadInitThunk + 0x19
+  [19] RtlInitializeExceptionChain + 0x6b
+  [20] RtlGetAppContainerNamedObjectPath + 0x231
+=================================================
+
+=================================================
+2025-10-25 21:21:43
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGSEGV (Segmentation Fault) (11)
+=================================================
+
+=================================================
+2025-10-25 21:21:44
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGABRT (Abort) (22)
+=================================================
+

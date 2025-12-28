@@ -1,0 +1,120 @@
+﻿  stdafx.cpp
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsFunc\MemPool.h(121,52): warning C5037: 'CsMemPool<T>::Init': an out-of-line definition of a member of a class template cannot have default arguments
+  (compiling source file 'stdafx.cpp')
+  
+  CsGBInput.cpp
+  CsGBFunc.cpp
+  CsGBMemPool.cpp
+  PathEngine.cpp
+  CsGBAttachCamera.cpp
+  CsGBCamera.cpp
+  CsGBPick.cpp
+  CsGBSubCamera.cpp
+  CsGBVisible.cpp
+  NiOcclusionCuller.cpp
+  Occluder.cpp
+  PlanarOccluder.cpp
+  CsGBTerrainDefine.cpp
+  CsGBTerrainMake.cpp
+  CsGBSkyBox.cpp
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(594,15): warning C4244: 'initializing': conversion from 'const float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(595,15): warning C4244: 'initializing': conversion from 'const float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(598,25): warning C4244: '=': conversion from 'float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(599,25): warning C4244: '=': conversion from 'float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(603,24): warning C4244: '=': conversion from 'const float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(604,24): warning C4244: '=': conversion from 'const float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(611,20): warning C4244: '=': conversion from 'tSigned32' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(612,20): warning C4244: '=': conversion from 'tSigned32' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(619,36): warning C4244: 'argument': conversion from 'const float' to 'int', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(619,23): warning C4244: 'argument': conversion from 'const float' to 'int', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(628,20): warning C4244: '=': conversion from 'tSigned32' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(629,20): warning C4244: '=': conversion from 'tSigned32' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(637,17): warning C4244: '=': conversion from 'LONG' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(638,17): warning C4244: '=': conversion from 'LONG' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(646,23): warning C4244: '=': conversion from 'const float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(647,23): warning C4244: '=': conversion from 'const float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(669,19): warning C4244: '=': conversion from 'tSigned32' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(670,19): warning C4244: '=': conversion from 'tSigned32' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+  CsGBTerrainLeaf.cpp
+  CsGBTerrainNode.cpp
+  CsGBTerrainRoot.cpp
+  CsGBTerrainRoot_Info.cpp
+  CsGBTerrainRoot_SaveLoad.cpp
+  CsGBTerrainRoot_VersionUp.cpp
+  CsGBObjectResMng.cpp
+  CsGBTerrainMng.cpp
+  CsGBObj_Eff.cpp
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\CsGBTerrainNode.cpp(168,29): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/CsGBTerrainNode.cpp')
+  
+  CsGBObj_Portal.cpp
+  CsGBObj_Rot.cpp
+  CsGBObject.cpp
+  CsGBObject_UserDefine.cpp
+  CsGBObjProp.cpp
+  CsGBObjProp_ABV.cpp
+  CsGBObjProp_Actor.cpp
+  CsGBObjProp_Alpha.cpp
+  CsGBObjProp_AvCap.cpp
+  CsGBObjProp_AvTbp.cpp
+  CsGBObjProp_Sound.cpp
+  CsGBObjPropFactor.cpp
+  CsGBObjOpt.cpp
+  CsGBObjOpt_DarkMap.cpp
+  CsGBObjOptFactor.cpp
+  CsGBDX9Renderer.cpp
+  CsGBTerrainRenderer.cpp
+  CsNiGeometry.cpp
+  CsNiNode.cpp
+  CsGBLight.cpp
+  CsGBLight_Dir.cpp
+  CsGBLight_Point.cpp
+  CsGBLightMng.cpp
+  CsGBShadow.cpp
+  CsGBCell.cpp
+  CsGBSpeedCell.cpp
+  CsGBWeather.cpp
+  CsGeomBox.cpp
+  GeometryList.cpp
+  NodeObj.cpp
+  Sorting.cpp
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGamebryo2.3\NodeObj.cpp(390,43): warning C4244: 'argument': conversion from 'DWORD' to 'unsigned short', possible loss of data
+  (compiling source file '/NodeObj.cpp')
+  
+  CsGamebryo2.3.vcxproj -> E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\Build\Lib\Release_English\CsGB2.3.lib

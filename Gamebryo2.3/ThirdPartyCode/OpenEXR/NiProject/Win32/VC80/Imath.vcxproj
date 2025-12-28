@@ -1,0 +1,153 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Shipping|Win32">
+      <Configuration>Shipping</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{9A2A198E-2F4F-4BF7-90A0-8CE695ED429F}</ProjectGuid>
+    <RootNamespace>Imath</RootNamespace>
+    <Keyword>Win32Proj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>NotSet</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>NotSet</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>NotSet</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\..\..\..\..\Build\Win32\VC80\Property Sheets\GB_Target_StaticLib.props" />
+    <Import Project="..\..\..\..\..\Build\Win32\VC80\Property Sheets\GB_Config_Debug.props" />
+    <Import Project="..\..\..\..\..\Build\Win32\VC80\Property Sheets\GB_Language.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\..\..\..\..\Build\Win32\VC80\Property Sheets\GB_Target_StaticLib.props" />
+    <Import Project="..\..\..\..\..\Build\Win32\VC80\Property Sheets\GB_Config_Shipping.props" />
+    <Import Project="..\..\..\..\..\Build\Win32\VC80\Property Sheets\GB_Language.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="..\..\..\..\..\Build\Win32\VC80\Property Sheets\GB_Target_StaticLib.props" />
+    <Import Project="..\..\..\..\..\Build\Win32\VC80\Property Sheets\GB_Config_Release.props" />
+    <Import Project="..\..\..\..\..\Build\Win32\VC80\Property Sheets\GB_Language.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.40219.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(GB_Configuration_Name)$(GB_Target_Suffix)_$(ProjectName)\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">$(GB_Configuration_Name)$(GB_Target_Suffix)_$(ProjectName)\</IntDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Shipping|Win32'">$(GB_Configuration_Name)$(GB_Target_Suffix)_$(ProjectName)\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Shipping|Win32'">$(GB_Configuration_Name)$(GB_Target_Suffix)_$(ProjectName)\</IntDir>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(GB_Configuration_Name)$(GB_Target_Suffix)_$(ProjectName)\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(GB_Configuration_Name)$(GB_Target_Suffix)_$(ProjectName)\</IntDir>
+    <CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" />
+    <CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" />
+    <CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" />
+    <CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" />
+    <CodeAnalysisRuleSet Condition="'$(Configuration)|$(Platform)'=='Shipping|Win32'">AllRules.ruleset</CodeAnalysisRuleSet>
+    <CodeAnalysisRules Condition="'$(Configuration)|$(Platform)'=='Shipping|Win32'" />
+    <CodeAnalysisRuleAssemblies Condition="'$(Configuration)|$(Platform)'=='Shipping|Win32'" />
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>..\;..\..\;..\..\..\OpenEXR-1.2.2\IlmImf;..\..\..\OpenEXR-1.2.2\Iex;..\..\..\OpenEXR-1.2.2\Imath;..\..\..\OpenEXR-1.2.2\Half;..\..\..\..\..\sdk\Win32\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_WINDOWS;PLATFORM_WINDOWS;HAVE_IOS_BASE;HAVE_STL_LIMITS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <DisableSpecificWarnings>4244; 4290; 4530;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <ForcedIncludeFiles>
+      </ForcedIncludeFiles>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Lib />
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|Win32'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>..\;..\..\;..\..\..\OpenEXR-1.2.2\IlmImf;..\..\..\OpenEXR-1.2.2\Iex;..\..\..\OpenEXR-1.2.2\Imath;..\..\..\OpenEXR-1.2.2\Half;..\..\..\..\..\sdk\Win32\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_WINDOWS;PLATFORM_WINDOWS;HAVE_IOS_BASE;HAVE_STL_LIMITS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <DisableSpecificWarnings>4244; 4290; 4530;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <ForcedIncludeFiles>
+      </ForcedIncludeFiles>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+    </ClCompile>
+    <Lib />
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>..\;..\..\;..\..\..\OpenEXR-1.2.2\IlmImf;..\..\..\OpenEXR-1.2.2\Iex;..\..\..\OpenEXR-1.2.2\Imath;..\..\..\OpenEXR-1.2.2\Half;..\..\..\..\..\sdk\Win32\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_WINDOWS;PLATFORM_WINDOWS;HAVE_IOS_BASE;HAVE_STL_LIMITS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <DisableSpecificWarnings>4244; 4290; 4530;%(DisableSpecificWarnings)</DisableSpecificWarnings>
+      <ForcedIncludeFiles>
+      </ForcedIncludeFiles>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+    </ClCompile>
+    <Lib />
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\OpenEXR-1.2.2\Imath\ImathBox.cpp" />
+    <ClCompile Include="..\..\..\OpenEXR-1.2.2\Imath\ImathColorAlgo.cpp" />
+    <ClCompile Include="..\..\..\OpenEXR-1.2.2\Imath\ImathFun.cpp" />
+    <ClCompile Include="..\..\..\OpenEXR-1.2.2\Imath\ImathMatrixAlgo.cpp" />
+    <ClCompile Include="..\..\..\OpenEXR-1.2.2\Imath\ImathRandom.cpp" />
+    <ClCompile Include="..\..\..\OpenEXR-1.2.2\Imath\ImathShear.cpp" />
+    <ClCompile Include="..\..\..\OpenEXR-1.2.2\Imath\ImathVec.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathBox.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathBoxAlgo.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathColor.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathColorAlgo.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathEuler.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathExc.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathFrame.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathFrustum.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathFun.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathGL.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathGLU.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathHalfLimits.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathInterval.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathLimits.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathLine.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathLineAlgo.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathMath.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathMatrix.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathMatrixAlgo.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathPlane.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathPlatform.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathQuat.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathRandom.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathRoots.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathShear.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathSphere.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathVec.h" />
+    <ClInclude Include="..\..\..\OpenEXR-1.2.2\Imath\ImathVecAlgo.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,40 @@
+
+
+#################################################
+2025-10-25 20:55:56
+APPLICATION STARTED - CRASH DETECTION ACTIVE
+#################################################
+
+=================================================
+2025-10-25 20:56:37
+CRASH TYPE: VECTORED EXCEPTION HANDLER
+Exception Code: 0xC0000005
+Exception Address: 0x00CBE471
+Stack Trace:
+  [00] FMTamer::_CalEquip + 0x1a1  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\FmTamer.cpp:152
+  [01] CMainFrameContents::GetDigimonStatInfo + 0x170  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\MainFrame_Contents.cpp:2600
+  [02] cDigimonStatusUI::Update_ForMouse + 0xe9  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_DigimonStatusUI.cpp:387
+  [03] cGameInterface::Update + 0xe1f  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\_GameIF.cpp:826
+  [04] Flow::CInGameFlow::UpdateFrame + 0x9c  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\InGameFlow.cpp:246
+  [05] Flow::CFlow::DrawFrame + 0x8  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\Flow.cpp:196
+  [06] App::CGameApp::OnIdle + 0xe0  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\GameApp.cpp:394
+  [07] App::CWin32App::Run + 0x103  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp:241
+  [08] wWinMain + 0xd40  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\main.cpp:1071
+  [09] __scrt_common_main_seh + 0xfb  at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+  [10] BaseThreadInitThunk + 0x19
+  [11] RtlInitializeExceptionChain + 0x6b
+  [12] RtlGetAppContainerNamedObjectPath + 0x231
+=================================================
+
+=================================================
+2025-10-25 20:56:39
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGSEGV (Segmentation Fault) (11)
+=================================================
+
+=================================================
+2025-10-25 20:56:42
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGABRT (Abort) (22)
+=================================================
+

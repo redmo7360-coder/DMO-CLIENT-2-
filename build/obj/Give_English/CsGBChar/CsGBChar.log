@@ -1,0 +1,41 @@
+﻿  stdafx.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsFunc\MemPool.h(121,52): warning C5037: 'CsMemPool<T>::Init': an out-of-line definition of a member of a class template cannot have default arguments
+  (compiling source file 'stdafx.cpp')
+  
+  03_DPartObject.cpp
+  Thread.cpp
+  Thread_ResMng.cpp
+  Thread_Unit.cpp
+  ThreadProc_Delete.cpp
+  ThreadProc_Load.cpp
+  ThreadProc_RefCheck.cpp
+  01_Property.cpp
+  AlphaProperty.cpp
+  AniProperty.cpp
+  AniProperty_Sequence.cpp
+  AttachProperty.cpp
+  AttackProperty.cpp
+  EffectProperty.cpp
+  MoveControlProperty.cpp
+  PathProperty.cpp
+  ModelData.cpp
+  ModelDataMng.cpp
+  EffectSound.cpp
+  EffectSoundMng.cpp
+  EventCall_Base.cpp
+  EventMng.cpp
+  EventSceneMng.cpp
+  EventData.cpp
+  EventDataMng.cpp
+  EventSceneData.cpp
+  01_Object.cpp
+  02_AvObject.cpp
+  02_AvObject_CallBack.cpp
+  04_PartObject.cpp
+  05_EffectObject.cpp
+  06_EventObject.cpp
+  07_EventTamerObject.cpp
+  10_LoadStruct.cpp
+  11_LoadSequence.cpp
+  SEffectMgr.cpp
+  CsGBChar.vcxproj -> D:\DProject_vs2022(1)\DProject_vs2022\Build\Lib\Give_English\CsGBChar.lib

@@ -1,0 +1,46 @@
+
+
+#################################################
+2025-10-25 13:54:02
+APPLICATION STARTED - CRASH DETECTION ACTIVE
+#################################################
+
+=================================================
+2025-10-25 14:06:35
+CRASH TYPE: VECTORED EXCEPTION HANDLER
+Exception Code: 0xC0000005
+Exception Address: 0x008A285E
+Stack Trace:
+  [00] cText::_ReadFTBmp + 0x5e  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:1673
+  [01] cText::_FTBmpToFTData + 0x106  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:1263
+  [02] cText::_AllocData + 0xdf  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:988
+  [03] cText::SetText + 0x197  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:907
+  [04] cUI_TimerProgressBar::UpdateShowString + 0x36a  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\UI_TimerProgressBar.cpp:118
+  [05] cUI_ProgressBar::SetProgressPos + 0x77  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\UI_ProgressBar.cpp:137
+  [06] cUI_TimerProgressBar::Update + 0x5d  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\UI_TimerProgressBar.cpp:32
+  [07] cScriptUI::UpdateScript + 0x20  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\ScriptUI.cpp:257
+  [08] cTutorialHelpUI::Update + 0x15  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialHelpUI.cpp:54
+  [09] cGameInterface::Update + 0x4a9  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\_GameIF.cpp:370
+  [10] Flow::CInGameFlow::UpdateFrame + 0x9c  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\InGameFlow.cpp:246
+  [11] Flow::CFlow::DrawFrame + 0x8  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\Flow.cpp:196
+  [12] App::CGameApp::OnIdle + 0xe0  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\GameApp.cpp:394
+  [13] App::CWin32App::Run + 0x103  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp:241
+  [14] wWinMain + 0xd40  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\main.cpp:1071
+  [15] __scrt_common_main_seh + 0xfb  at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+  [16] BaseThreadInitThunk + 0x19
+  [17] RtlInitializeExceptionChain + 0x6b
+  [18] RtlGetAppContainerNamedObjectPath + 0x231
+=================================================
+
+=================================================
+2025-10-25 14:06:37
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGSEGV (Segmentation Fault) (11)
+=================================================
+
+=================================================
+2025-10-25 14:06:37
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGABRT (Abort) (22)
+=================================================
+

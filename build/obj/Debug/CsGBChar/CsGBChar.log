@@ -1,0 +1,47 @@
+﻿cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+  stdafx.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFunc\MemPool.h(121,52): warning C5037: 'CsMemPool<T>::Init': an out-of-line definition of a member of a class template cannot have default arguments
+  (compiling source file 'stdafx.cpp')
+  
+cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+cl : command line  warning D9030: '/Gm' is incompatible with multiprocessing; ignoring /MP switch
+  SEffectMgr.cpp
+  11_LoadSequence.cpp
+  10_LoadStruct.cpp
+  07_EventTamerObject.cpp
+  06_EventObject.cpp
+  05_EffectObject.cpp
+  04_PartObject.cpp
+  02_AvObject_CallBack.cpp
+  02_AvObject.cpp
+  01_Object.cpp
+  EventSceneData.cpp
+  EventDataMng.cpp
+  EventData.cpp
+  EventSceneMng.cpp
+  EventMng.cpp
+  EventCall_Base.cpp
+  EffectSoundMng.cpp
+  EffectSound.cpp
+  ModelDataMng.cpp
+  ModelData.cpp
+  Generating Code...
+  Compiling...
+  PathProperty.cpp
+  MoveControlProperty.cpp
+  EffectProperty.cpp
+  AttackProperty.cpp
+  AttachProperty.cpp
+  AniProperty_Sequence.cpp
+  AniProperty.cpp
+  AlphaProperty.cpp
+  01_Property.cpp
+  ThreadProc_RefCheck.cpp
+  ThreadProc_Load.cpp
+  ThreadProc_Delete.cpp
+  Thread_Unit.cpp
+  Thread_ResMng.cpp
+  Thread.cpp
+  03_DPartObject.cpp
+  Generating Code...
+  CsGBChar.vcxproj -> C:\rzstuff\DProject_vs2022\Build\Lib\Debug\CsGBChar.lib

@@ -1,0 +1,128 @@
+﻿cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+  stdafx.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFunc\MemPool.h(121,52): warning C5037: 'CsMemPool<T>::Init': an out-of-line definition of a member of a class template cannot have default arguments
+  (compiling source file '../CsGamebryo2.3/stdafx.cpp')
+  
+cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+cl : command line  warning D9030: '/Gm' is incompatible with multiprocessing; ignoring /MP switch
+  Sorting.cpp
+  NodeObj.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\NodeObj.cpp(390,43): warning C4244: 'argument': conversion from 'DWORD' to 'unsigned short', possible loss of data
+  (compiling source file '/NodeObj.cpp')
+  
+  GeometryList.cpp
+  CsGeomBox.cpp
+  CsGBWeather.cpp
+  CsGBSpeedCell.cpp
+  CsGBCell.cpp
+  CsGBShadow.cpp
+  CsGBLightMng.cpp
+  CsGBLight_Point.cpp
+  CsGBLight_Dir.cpp
+  CsGBLight.cpp
+  CsNiNode.cpp
+  CsNiGeometry.cpp
+  CsGBTerrainRenderer.cpp
+  CsGBDX9Renderer.cpp
+  CsGBObjOptFactor.cpp
+  CsGBObjOpt_DarkMap.cpp
+  CsGBObjOpt.cpp
+  CsGBObjPropFactor.cpp
+  Generating Code...
+  Compiling...
+  CsGBObjProp_Sound.cpp
+  CsGBObjProp_AvTbp.cpp
+  CsGBObjProp_AvCap.cpp
+  CsGBObjProp_Alpha.cpp
+  CsGBObjProp_Actor.cpp
+  CsGBObjProp_ABV.cpp
+  CsGBObjProp.cpp
+  CsGBObject_UserDefine.cpp
+  CsGBObject.cpp
+  CsGBObj_Rot.cpp
+  CsGBObj_Portal.cpp
+  CsGBObj_Eff.cpp
+  CsGBTerrainMng.cpp
+  CsGBObjectResMng.cpp
+  CsGBTerrainRoot_VersionUp.cpp
+  CsGBTerrainRoot_SaveLoad.cpp
+  CsGBTerrainRoot_Info.cpp
+  CsGBTerrainRoot.cpp
+  CsGBTerrainNode.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\CsGBTerrainNode.cpp(168,29): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/CsGBTerrainNode.cpp')
+  
+  CsGBTerrainLeaf.cpp
+  Generating Code...
+  Compiling...
+  CsGBSkyBox.cpp
+  CsGBTerrainMake.cpp
+  CsGBTerrainDefine.cpp
+  PlanarOccluder.cpp
+  Occluder.cpp
+  NiOcclusionCuller.cpp
+  CsGBVisible.cpp
+  CsGBSubCamera.cpp
+  CsGBPick.cpp
+  CsGBCamera.cpp
+  CsGBAttachCamera.cpp
+  PathEngine.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(594,15): warning C4244: 'initializing': conversion from 'const float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(595,15): warning C4244: 'initializing': conversion from 'const float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(598,25): warning C4244: '=': conversion from 'float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(599,25): warning C4244: '=': conversion from 'float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(603,24): warning C4244: '=': conversion from 'const float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(604,24): warning C4244: '=': conversion from 'const float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(611,20): warning C4244: '=': conversion from 'tSigned32' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(612,20): warning C4244: '=': conversion from 'tSigned32' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(619,36): warning C4244: 'argument': conversion from 'const float' to 'int', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(619,23): warning C4244: 'argument': conversion from 'const float' to 'int', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(628,20): warning C4244: '=': conversion from 'tSigned32' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(629,20): warning C4244: '=': conversion from 'tSigned32' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(637,17): warning C4244: '=': conversion from 'LONG' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(638,17): warning C4244: '=': conversion from 'LONG' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(646,23): warning C4244: '=': conversion from 'const float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(647,23): warning C4244: '=': conversion from 'const float' to 'tSigned32', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(669,19): warning C4244: '=': conversion from 'tSigned32' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsGamebryo2.3\PathEngine.cpp(670,19): warning C4244: '=': conversion from 'tSigned32' to 'float', possible loss of data
+  (compiling source file '/PathEngine.cpp')
+  
+  CsGBMemPool.cpp
+  CsGBFunc.cpp
+  CsGBInput.cpp
+  Generating Code...
+  CsGamebryo2.3.vcxproj -> C:\rzstuff\DProject_vs2022\Build\Lib\Debug\CsGB2.3.lib

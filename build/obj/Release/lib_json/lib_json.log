@@ -1,0 +1,13 @@
+﻿  json_reader.cpp
+  json_value.cpp
+  json_writer.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\JsonLib\Include\value.h(528,14): warning C4309: 'initializing': truncation of constant value
+  (compiling source file 'json_reader.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\JsonLib\Include\value.h(528,14): warning C4309: 'initializing': truncation of constant value
+  (compiling source file 'json_writer.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\JsonLib\Include\value.h(528,14): warning C4309: 'initializing': truncation of constant value
+  (compiling source file 'json_value.cpp')
+  
+  lib_json.vcxproj -> D:\DProject_vs2022(1)\DProject_vs2022\LibProj\JsonLib\Lib\lib_json.lib

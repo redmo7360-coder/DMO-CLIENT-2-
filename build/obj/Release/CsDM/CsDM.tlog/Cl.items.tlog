@@ -1,0 +1,15 @@
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\stdafx.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\stdafx.obj
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\Ext\TinyXml\tinystr.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\tinystr.obj
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\Ext\TinyXml\tinyxml.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\tinyxml.obj
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\Ext\TinyXml\tinyxmlerror.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\tinyxmlerror.obj
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\Ext\TinyXml\tinyxmlparser.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\tinyxmlparser.obj
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\DmCompressZip.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\DmCompressZip.obj
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\DmFileFn.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\DmFileFn.obj
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\DmSecuritySelf.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\DmSecuritySelf.obj
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\DmStorageFile.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\DmStorageFile.obj
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\DmStringfn.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\DmStringfn.obj
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\DmTableData.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\DmTableData.obj
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\DmXml.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\DmXml.obj
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\SHA256_Fn.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\SHA256_Fn.obj
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\Zipwrapper\Unzipper.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\Unzipper.obj
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsDM\Zipwrapper\Zipper.cpp;D:\DProject_vs2022(1)\DProject_vs2022\Build\obj\Release\CsDM\Zipper.obj

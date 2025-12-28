@@ -1,0 +1,37 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(523,5): warning MSB8004: Intermediate Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Intermediate Directory.
+  cCaptchaConvert.cpp
+  cCaptchaGenerator.cpp
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\common_vs2022\Captcha\cCaptchaGenerator.cpp(111,46): warning C4244: '=': conversion from 'unsigned short' to 'char', possible loss of data
+  cCaptFont.cpp
+  QuickLz.cpp
+  cCondition.cpp
+  cDigimonSource.cpp
+  cEvoSource.cpp
+  cGotchaMachine.cpp
+  cHatchSource.cpp
+  cItemData.cpp
+  cItemSource.cpp
+  cLogFile.cpp
+  cLua.cpp
+  cMapRegion.cpp
+  cMonsterSource.cpp
+  cNpcSource.cpp
+  cRideSource.cpp
+  cSkillSource.cpp
+  cTools.cpp
+  cVersion.cpp
+  Compiling...
+  ItemIdentify_Define.cpp
+  pDigimon.cpp
+  pGame_Init.cpp
+  pLength.cpp
+  pQuest.cpp
+  pSkill.cpp
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\common_vs2022\pSkill.cpp(22,10): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  pTamer.cpp
+  pType.cpp
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\common_vs2022\pType.cpp(133,9): warning C4244: 'return': conversion from 'u8' to 'u4', possible loss of data
+  sShutdown.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(1564,5): warning MSB8012: TargetPath(E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\Build\Lib\Release_DLL\common.lib) does not match the Library's OutputFile property value (E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\common_vs2022\COMMON_R.LIB). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Lib.OutputFile).
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(1566,5): warning MSB8012: TargetName(common) does not match the Library's OutputFile property value (COMMON_R). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Lib.OutputFile).
+  common.vcxproj -> E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\Build\Lib\Release_DLL\common.lib

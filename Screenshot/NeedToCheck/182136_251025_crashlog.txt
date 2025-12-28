@@ -1,0 +1,32 @@
+
+
+#################################################
+2025-10-25 18:21:36
+APPLICATION STARTED - CRASH DETECTION ACTIVE
+#################################################
+
+=================================================
+2025-10-25 18:51:04
+CRASH TYPE: VECTORED EXCEPTION HANDLER
+Exception Code: 0xC0000005
+Exception Address: 0x1137149F
+Stack Trace:
+  [00] DllExport_GetIPathEngine + 0x1026f
+  [01] DllExport_GetIPathEngine + 0x207c9
+  [02] DllExport_GetIPathEngine + 0x2073e
+  [03] CsC_PathProp::PreUpdate + 0x158  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\CsGBChar\PathProperty.cpp:93
+  [04] 0xffffffffffffffff
+=================================================
+
+=================================================
+2025-10-25 18:51:05
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGSEGV (Segmentation Fault) (11)
+=================================================
+
+=================================================
+2025-10-25 18:51:06
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGABRT (Abort) (22)
+=================================================
+

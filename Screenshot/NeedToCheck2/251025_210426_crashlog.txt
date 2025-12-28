@@ -1,0 +1,44 @@
+
+
+#################################################
+2025-10-25 21:04:26
+APPLICATION STARTED - CRASH DETECTION ACTIVE
+#################################################
+
+=================================================
+2025-10-25 21:17:30
+CRASH TYPE: VECTORED EXCEPTION HANDLER
+Exception Code: 0xC0000005
+Exception Address: 0x010779B4
+Stack Trace:
+  [00] NiObjectNET::~NiObjectNET + 0x74
+  [01] NiZBufferProperty::`scalar deleting destructor' + 0xb
+  [02] cString::sIMAGE::Render + 0x51  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\base\String.cpp:596
+  [03] cString::Render_Overlab + 0x1f  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\base\String.cpp:2047
+  [04] cString::Render_Overlab + 0xb1  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\base\String.cpp:2039
+  [05] cStringList::Render_Overlab + 0x104  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\base\String.cpp:2719
+  [06] cDigimonStatusUI::Render + 0x1e1  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_DigimonStatusUI.cpp:522
+  [07] cGameInterface::Render + 0x29e  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\_GameIF.cpp:979
+  [08] Flow::CInGameFlow::RenderUIFrame + 0x62  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\InGameFlow.cpp:308
+  [09] Flow::CFlow::DrawFrame + 0x3e  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\Flow.cpp:208
+  [10] App::CGameApp::OnIdle + 0xe0  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\GameApp.cpp:394
+  [11] App::CWin32App::Run + 0x103  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp:241
+  [12] wWinMain + 0xd40  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\main.cpp:1071
+  [13] __scrt_common_main_seh + 0xfb  at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+  [14] BaseThreadInitThunk + 0x19
+  [15] RtlInitializeExceptionChain + 0x6b
+  [16] RtlGetAppContainerNamedObjectPath + 0x231
+=================================================
+
+=================================================
+2025-10-25 21:17:41
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGSEGV (Segmentation Fault) (11)
+=================================================
+
+=================================================
+2025-10-25 21:17:44
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGABRT (Abort) (22)
+=================================================
+

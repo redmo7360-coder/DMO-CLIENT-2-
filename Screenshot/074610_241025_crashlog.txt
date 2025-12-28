@@ -1,0 +1,97 @@
+
+
+#################################################
+2025-10-24 07:46:10
+APPLICATION STARTED - CRASH DETECTION ACTIVE
+#################################################
+
+=================================================
+2025-10-24 07:47:16
+CRASH TYPE: VECTORED EXCEPTION HANDLER
+Exception Code: 0xC0000005
+Exception Address: 0x00A7BA53
+Stack Trace:
+  [00] ft_validator_init + 0x3863
+  [01] ft_validator_init + 0x3cb7
+  [02] ft_validator_init + 0xdd4
+  [03] ft_validator_init + 0x48f8
+  [04] ft_validator_init + 0x4edf
+  [05] ft_validator_init + 0xa7b
+  [06] FT_Load_Glyph + 0x13e
+  [07] cText::_FTBmpToFTData + 0xa9  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:821
+  [08] cText::_AllocData + 0x210  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:687
+  [09] cText3D::Init3D + 0x8d  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:1472
+  [10] CCharOption::ResetName + 0x154  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\CharOption.cpp:157
+  [11] CMonster::_Init + 0x14b  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Monster.cpp:110
+  [12] CMonster::Init + 0x15c  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Monster.cpp:84
+  [13] CMonster::Init + 0x84  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Monster.cpp:47
+  [14] CCharMng::AddMonster + 0x16c  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\CharMng.cpp:1296
+  [15] cCliGame::SyncInMonster + 0xe9  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameSync.cpp:1049
+  [16] cCliGame::SyncNewObject + 0x147  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameSync.cpp:316
+  [17] cCliGame::RecvSyncData + 0xcb  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameSync.cpp:225
+  [18] cCliGame::OnExecute + 0x101  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGame.cpp:822
+  [19] asio::detail::read_op<asio::basic_stream_socket<asio::ip::tcp,asio::any_io_executor>,asio::mutable_buffers_1,asio::mutable_buffer const *,asio::detail::transfer_exactly_t,`cClient::ReadAll'::`2'::<lambda_1> >::operator() + 0xe7  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\impl\read.hpp:397
+  [20] asio::asio_handler_invoke<asio::detail::binder2<asio::detail::read_op<asio::basic_stream_socket<asio::ip::tcp,asio::any_io_executor>,asio::mutable_buffers_1,asio::mutable_buffer const *,asio::detail::transfer_exactly_t,`cClient::ReadAll'::`2'::<lambda_1> > + 0x16  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\handler_invoke_hook.hpp:91
+  [21] asio::detail::win_iocp_socket_recv_op<asio::mutable_buffers_1,asio::detail::read_op<asio::basic_stream_socket<asio::ip::tcp,asio::any_io_executor>,asio::mutable_buffers_1,asio::mutable_buffer const *,asio::detail::transfer_exactly_t,`cClient::ReadAll'::`2' + 0x14f  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\detail\win_iocp_socket_recv_op.hpp:104
+  [22] asio::detail::win_iocp_io_context::do_one + 0x3db  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\detail\impl\win_iocp_io_context.ipp:473
+  [23] asio::detail::win_iocp_io_context::run + 0x108  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\detail\impl\win_iocp_io_context.ipp:203
+  [24] asio::io_context::run + 0x28  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\impl\io_context.ipp:63
+  [25] std::thread::_Invoke<std::tuple<`cClient::Run'::`2'::<lambda_1> >,0> + 0x27  at C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\thread:61
+  [26] isgraph + 0x21b
+  [27] BaseThreadInitThunk + 0x19
+  [28] RtlInitializeExceptionChain + 0x6b
+  [29] RtlGetAppContainerNamedObjectPath + 0x231
+=================================================
+
+=================================================
+2025-10-24 07:47:32
+CRASH TYPE: VECTORED EXCEPTION HANDLER
+Exception Code: 0xC0000005
+Exception Address: 0x771D244A
+Stack Trace:
+  [00] RtlReleaseSRWLockShared + 0x285a
+  [01] RtlGetSystemTimeAndBias + 0x5a5
+  [02] RtlAllocateHeap + 0xa9
+  [03] malloc_base + 0x2f
+  [04] aligned_malloc + 0x2e
+  [05] NiStandardAllocator::Allocate + 0x61
+  [06] NiMemTracker::Allocate + 0x62
+  [07] _NiMalloc + 0x39
+  [08] NiPixelData::AllocateData + 0x2a
+  [09] NiPixelData::NiPixelData + 0x2bc
+  [10] NiDevImageConverter::ConvertPixelData + 0x265
+  [11] NiDX9SourceTextureData::Create + 0x644
+  [12] NiDX9Renderer::CreateSourceTextureRendererData + 0x2f
+  [13] NiSourceTexture::CreateRendererData + 0x18
+  [14] cText::_CreateTexture + 0x1c1  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:729
+  [15] cText::Init + 0x90  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:206
+  [16] cString::AddText + 0x6b  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\base\String.cpp:1471
+  [17] cStringAnalysis::_AddText + 0xe4  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\base\StringAnalysis.cpp:399
+  [18] cStringAnalysis::_MakeToken + 0xcf  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\base\StringAnalysis.cpp:327
+  [19] cStringAnalysis::Cut + 0x4aa  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\base\StringAnalysis.cpp:989
+  [20] cTooltip::SetTooltip_Text + 0x18a  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip.cpp:296
+  [21] cCashShopButton::Update_ForMouse + 0x113  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\CashShopButton.cpp:57
+  [22] cGameInterface::Update + 0xe98  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\_GameIF.cpp:860
+  [23] Flow::CInGameFlow::UpdateFrame + 0x9c  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\InGameFlow.cpp:246
+  [24] Flow::CFlow::DrawFrame + 0x8  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\Flow.cpp:196
+  [25] App::CGameApp::OnIdle + 0xe0  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\GameApp.cpp:394
+  [26] App::CWin32App::Run + 0x103  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp:241
+  [27] wWinMain + 0xd40  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\main.cpp:1068
+  [28] __scrt_common_main_seh + 0xfb  at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+  [29] BaseThreadInitThunk + 0x19
+  [30] RtlInitializeExceptionChain + 0x6b
+  [31] RtlGetAppContainerNamedObjectPath + 0x231
+=================================================
+
+=================================================
+2025-10-24 07:47:35
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGSEGV (Segmentation Fault) (11)
+=================================================
+
+=================================================
+2025-10-24 07:47:36
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGABRT (Abort) (22)
+=================================================
+

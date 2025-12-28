@@ -1,0 +1,316 @@
+﻿cl : linha de comando  warning D9035: opção 'Gm' foi preterida e será removida em uma versão futura
+  ImfZipCompressor.cpp
+  ImfWav.cpp
+  ImfVersion.cpp
+  ImfVecAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imath::V2i> *Imf::TypedAttribute<Imath::V2i>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imath::V2i> *Imf::TypedAttribute<Imath::V2i>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imath::V2i>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imath::V2i>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imath::V2i>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfVecAttribute.h(57,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imath::V2i>' do modelo da classe que está sendo compilada
+  ImfTimeCodeAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imf::TimeCode> *Imf::TypedAttribute<Imf::TimeCode>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imf::TimeCode> *Imf::TypedAttribute<Imf::TimeCode>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::TimeCode>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::TimeCode>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::TimeCode>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfTimeCodeAttribute.h(56,1): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::TimeCode>' do modelo da classe que está sendo compilada
+  ImfTimeCode.cpp
+  ImfTileOffsets.cpp
+  ImfTiledRgbaFile.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imf::TileDescription> *Imf::TypedAttribute<Imf::TileDescription>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imf::TileDescription> *Imf::TypedAttribute<Imf::TileDescription>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::TileDescription>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::TileDescription>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::TileDescription>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfTileDescriptionAttribute.h(55,1): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::TileDescription>' do modelo da classe que está sendo compilada
+  ImfTiledOutputFile.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHeader.h(514,16): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfTiledOutputFile.cpp(1467,65): message : consulte a referência à instanciação 'T &Imf::Header::typedAttribute<Imf::PreviewImageAttribute>(const char [])' do modelo que está sendo compilada
+          with
+          [
+              T=Imf::PreviewImageAttribute
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imf::TileDescription> *Imf::TypedAttribute<Imf::TileDescription>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imf::TileDescription> *Imf::TypedAttribute<Imf::TileDescription>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::TileDescription>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::TileDescription>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::TileDescription>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfTileDescriptionAttribute.h(55,1): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::TileDescription>' do modelo da classe que está sendo compilada
+  ImfTiledMisc.cpp
+  ImfTiledInputFile.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imf::TileDescription> *Imf::TypedAttribute<Imf::TileDescription>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imf::TileDescription> *Imf::TypedAttribute<Imf::TileDescription>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::TileDescription>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::TileDescription>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::TileDescription>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfTileDescriptionAttribute.h(55,1): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::TileDescription>' do modelo da classe que está sendo compilada
+  ImfTileDescriptionAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imf::TileDescription> *Imf::TypedAttribute<Imf::TileDescription>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imf::TileDescription> *Imf::TypedAttribute<Imf::TileDescription>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::TileDescription>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::TileDescription>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::TileDescription>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfTileDescriptionAttribute.h(55,1): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::TileDescription>' do modelo da classe que está sendo compilada
+  ImfTestFile.cpp
+  ImfStringAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<std::string> *Imf::TypedAttribute<std::string>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<std::string> *Imf::TypedAttribute<std::string>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<std::string>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<std::string>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<std::string>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfStringAttribute.h(54,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<std::string>' do modelo da classe que está sendo compilada
+  ImfStdIO.cpp
+  ImfStandardAttributes.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHeader.h(551,34): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfStandardAttributes.cpp(92,1): message : consulte a referência à instanciação 'const T *Imf::Header::findTypedAttribute<Imf::TypedAttribute<Imf::Chromaticities>>(const char []) const' do modelo que está sendo compilada
+          with
+          [
+              T=Imf::TypedAttribute<Imf::Chromaticities>
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHeader.h(528,22): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfStandardAttributes.cpp(92,1): message : consulte a referência à instanciação 'const T &Imf::Header::typedAttribute<Imf::TypedAttribute<Imf::Chromaticities>>(const char []) const' do modelo que está sendo compilada
+          with
+          [
+              T=Imf::TypedAttribute<Imf::Chromaticities>
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHeader.h(514,16): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfStandardAttributes.cpp(92,1): message : consulte a referência à instanciação 'T &Imf::Header::typedAttribute<Imf::TypedAttribute<Imf::Chromaticities>>(const char [])' do modelo que está sendo compilada
+          with
+          [
+              T=Imf::TypedAttribute<Imf::Chromaticities>
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<float> *Imf::TypedAttribute<float>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<float> *Imf::TypedAttribute<float>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<float>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<float>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(249,51): message : ao compilar a função de membro 'Imf::TypedAttribute<float>::TypedAttribute(const T &)' do modelo da classe
+          with
+          [
+              T=float
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfStandardAttributes.cpp(93,1): message : consulte a referência à instanciação 'Imf::TypedAttribute<float>::TypedAttribute(const T &)' do modelo que está sendo compilada
+          with
+          [
+              T=float
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfFloatAttribute.h(53,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<float>' do modelo da classe que está sendo compilada
+  ImfScanLineInputFile.cpp
+  ImfRleCompressor.cpp
+  ImfRgbaYca.cpp
+  ImfRgbaFile.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<float> *Imf::TypedAttribute<float>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<float> *Imf::TypedAttribute<float>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<float>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<float>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<float>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfFloatAttribute.h(53,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<float>' do modelo da classe que está sendo compilada
+  Gerando Código...
+  Compilando...
+  ImfPxr24Compressor.cpp
+  ImfPreviewImageAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imf::PreviewImage> *Imf::TypedAttribute<Imf::PreviewImage>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imf::PreviewImage> *Imf::TypedAttribute<Imf::PreviewImage>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::PreviewImage>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::PreviewImage>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::PreviewImage>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfPreviewImageAttribute.h(55,1): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::PreviewImage>' do modelo da classe que está sendo compilada
+  ImfPreviewImage.cpp
+  ImfPizCompressor.cpp
+  ImfOutputFile.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHeader.h(514,16): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfOutputFile.cpp(1077,65): message : consulte a referência à instanciação 'T &Imf::Header::typedAttribute<Imf::PreviewImageAttribute>(const char [])' do modelo que está sendo compilada
+          with
+          [
+              T=Imf::PreviewImageAttribute
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imf::PreviewImage> *Imf::TypedAttribute<Imf::PreviewImage>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imf::PreviewImage> *Imf::TypedAttribute<Imf::PreviewImage>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::PreviewImage>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::PreviewImage>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::PreviewImage>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfPreviewImageAttribute.h(55,1): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::PreviewImage>' do modelo da classe que está sendo compilada
+  ImfOpaqueAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfOpaqueAttribute.cpp(108,33): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+  ImfMisc.cpp
+  ImfMatrixAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imath::M33f> *Imf::TypedAttribute<Imath::M33f>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imath::M33f> *Imf::TypedAttribute<Imath::M33f>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imath::M33f>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imath::M33f>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imath::M33f>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfMatrixAttribute.h(55,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imath::M33f>' do modelo da classe que está sendo compilada
+  ImfLut.cpp
+  ImfLineOrderAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imf::LineOrder> *Imf::TypedAttribute<Imf::LineOrder>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imf::LineOrder> *Imf::TypedAttribute<Imf::LineOrder>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::LineOrder>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::LineOrder>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::LineOrder>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfLineOrderAttribute.h(54,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::LineOrder>' do modelo da classe que está sendo compilada
+  ImfKeyCodeAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imf::KeyCode> *Imf::TypedAttribute<Imf::KeyCode>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imf::KeyCode> *Imf::TypedAttribute<Imf::KeyCode>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::KeyCode>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::KeyCode>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::KeyCode>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfKeyCodeAttribute.h(56,1): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::KeyCode>' do modelo da classe que está sendo compilada
+  ImfKeyCode.cpp
+  ImfIO.cpp
+  ImfIntAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<int> *Imf::TypedAttribute<int>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<int> *Imf::TypedAttribute<int>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<int>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<int>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<int>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfIntAttribute.h(53,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<int>' do modelo da classe que está sendo compilada
+  ImfInputFile.cpp
+  ImfHuf.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHuf.cpp(523,6): warning C4334: '<<': resultado de 32-bit shift convertido implicitamente para 64 bits (64-bit shift era pretendido?)
+  ImfHeader.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHeader.h(551,34): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHeader.cpp(470,66): message : consulte a referência à instanciação 'const T *Imf::Header::findTypedAttribute<Imf::TileDescriptionAttribute>(const char []) const' do modelo que está sendo compilada
+          with
+          [
+              T=Imf::TileDescriptionAttribute
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHeader.h(528,22): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHeader.cpp(484,62): message : consulte a referência à instanciação 'const T &Imf::Header::typedAttribute<Imf::TileDescriptionAttribute>(const char []) const' do modelo que está sendo compilada
+          with
+          [
+              T=Imf::TileDescriptionAttribute
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHeader.h(514,16): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHeader.cpp(477,62): message : consulte a referência à instanciação 'T &Imf::Header::typedAttribute<Imf::TileDescriptionAttribute>(const char [])' do modelo que está sendo compilada
+          with
+          [
+              T=Imf::TileDescriptionAttribute
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imath::Box2i> *Imf::TypedAttribute<Imath::Box2i>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imath::Box2i> *Imf::TypedAttribute<Imath::Box2i>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imath::Box2i>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imath::Box2i>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(249,51): message : ao compilar a função de membro 'Imf::TypedAttribute<Imath::Box2i>::TypedAttribute(const T &)' do modelo da classe
+          with
+          [
+              T=Imath::Box2i
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHeader.cpp(94,19): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imath::Box2i>::TypedAttribute(const T &)' do modelo que está sendo compilada
+          with
+          [
+              T=Imath::Box2i
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfBoxAttribute.h(55,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imath::Box2i>' do modelo da classe que está sendo compilada
+  ImfFrameBuffer.cpp
+  ImfFloatAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<float> *Imf::TypedAttribute<float>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<float> *Imf::TypedAttribute<float>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<float>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<float>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<float>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfFloatAttribute.h(53,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<float>' do modelo da classe que está sendo compilada
+  ImfEnvmapAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imf::Envmap> *Imf::TypedAttribute<Imf::Envmap>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imf::Envmap> *Imf::TypedAttribute<Imf::Envmap>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::Envmap>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::Envmap>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::Envmap>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfEnvmapAttribute.h(53,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::Envmap>' do modelo da classe que está sendo compilada
+  Gerando Código...
+  Compilando...
+  ImfEnvmap.cpp
+  ImfDoubleAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<double> *Imf::TypedAttribute<double>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<double> *Imf::TypedAttribute<double>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<double>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<double>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<double>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfDoubleAttribute.h(53,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<double>' do modelo da classe que está sendo compilada
+  ImfCRgbaFile.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHeader.h(528,22): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfCRgbaFile.cpp(369,62): message : consulte a referência à instanciação 'const T &Imf::Header::typedAttribute<Imf::IntAttribute>(const char []) const' do modelo que está sendo compilada
+          with
+          [
+              T=Imf::IntAttribute
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfHeader.h(514,16): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfCRgbaFile.cpp(350,57): message : consulte a referência à instanciação 'T &Imf::Header::typedAttribute<Imf::IntAttribute>(const char [])' do modelo que está sendo compilada
+          with
+          [
+              T=Imf::IntAttribute
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<int> *Imf::TypedAttribute<int>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<int> *Imf::TypedAttribute<int>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<int>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<int>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(249,51): message : ao compilar a função de membro 'Imf::TypedAttribute<int>::TypedAttribute(const T &)' do modelo da classe
+          with
+          [
+              T=int
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfCRgbaFile.cpp(346,26): message : consulte a referência à instanciação 'Imf::TypedAttribute<int>::TypedAttribute(const T &)' do modelo que está sendo compilada
+          with
+          [
+              T=int
+          ]
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfIntAttribute.h(53,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<int>' do modelo da classe que está sendo compilada
+  ImfConvert.cpp
+  ImfCompressor.cpp
+  ImfCompressionAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imf::Compression> *Imf::TypedAttribute<Imf::Compression>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imf::Compression> *Imf::TypedAttribute<Imf::Compression>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::Compression>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::Compression>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::Compression>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfCompressionAttribute.h(54,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::Compression>' do modelo da classe que está sendo compilada
+  ImfChromaticitiesAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imf::Chromaticities> *Imf::TypedAttribute<Imf::Chromaticities>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imf::Chromaticities> *Imf::TypedAttribute<Imf::Chromaticities>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::Chromaticities>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::Chromaticities>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::Chromaticities>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfChromaticitiesAttribute.h(56,1): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::Chromaticities>' do modelo da classe que está sendo compilada
+  ImfChromaticities.cpp
+  ImfChannelListAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imf::ChannelList> *Imf::TypedAttribute<Imf::ChannelList>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imf::ChannelList> *Imf::TypedAttribute<Imf::ChannelList>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::ChannelList>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::ChannelList>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imf::ChannelList>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfChannelListAttribute.h(54,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imf::ChannelList>' do modelo da classe que está sendo compilada
+  ImfChannelList.cpp
+  ImfBoxAttribute.cpp
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(355,2): warning C4541: 'dynamic_cast' usado em tipo polimórfico 'Imf::Attribute' com /GR-; pode resultar em comportamento imprevisível
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(353,1): message : ao compilar a função de membro 'const Imf::TypedAttribute<Imath::Box2i> *Imf::TypedAttribute<Imath::Box2i>::cast(const Imf::Attribute *)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(376,5): message : consulte a referência à instanciação 'const Imf::TypedAttribute<Imath::Box2i> *Imf::TypedAttribute<Imath::Box2i>::cast(const Imf::Attribute *)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(242,37): message : ao compilar a função de membro 'Imf::TypedAttribute<Imath::Box2i>::TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(306,27): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imath::Box2i>::TypedAttribute(void)' do modelo que está sendo compilada
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfAttribute.h(265,1): message : ao compilar a função de membro 'Imf::TypedAttribute<Imath::Box2i>::~TypedAttribute(void)' do modelo da classe
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\OpenEXR-1.2.2\IlmImf\ImfBoxAttribute.h(55,13): message : consulte a referência à instanciação 'Imf::TypedAttribute<Imath::Box2i>' do modelo da classe que está sendo compilada
+  ImfAttribute.cpp
+  Gerando Código...
+  IlmImf.vcxproj -> E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\NiProject\Win32\VC80\DebugLib_IlmImf\IlmImf.lib

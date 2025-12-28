@@ -1,0 +1,1690 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(520,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+  stdafx.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsThread\stdafx.h(12,9): warning C4005: 'WIN32_LEAN_AND_MEAN': macro redefinition
+  (compiling source file 'stdafx.cpp')
+      C:\rzstuff\DProject_vs2022\nlib\base.h(16,9):
+      see previous definition of 'WIN32_LEAN_AND_MEAN'
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFunc\MemPool.h(121,52): warning C5037: 'CsMemPool<T>::Init': an out-of-line definition of a member of a class template cannot have default arguments
+  (compiling source file 'stdafx.cpp')
+  
+C:\rzstuff\DProject_vs2022\common_vs2022\Protocol\DigimonTranscendence_Define.h(49,14): warning C4244: 'return': conversion from 'float' to 'n8', possible loss of data
+  (compiling source file 'stdafx.cpp')
+  
+  DirectShow.cpp
+  Engine.cpp
+  Engine_Render.cpp
+  PostEffect.cpp
+  PostEffect_DOF.cpp
+  PostEffect_GB.cpp
+  TutorialDigimonUser.cpp
+  TutorialMonster.cpp
+  TutorialTamerUser.cpp
+  Shader.cpp
+  CIme.cpp
+  CInput.cpp
+  CSound.cpp
+  CSoundMgr.cpp
+  DShowGrabberCallback.cpp
+  CharOption.cpp
+  CharMng.cpp
+  UserServerMove.cpp
+  Pat.cpp
+  Pat_AI_Mng.cpp
+  Pat_AI_Mng_Lua.cpp
+  Pat_SetAI_Move.cpp
+  TacticsObject.cpp
+  Employment.cpp
+  Data_Attendance.cpp
+  Data_Cash.cpp
+  Data_CoolTime.cpp
+  Data_Damagemeter.cpp
+  Data_Digivice.cpp
+  Data_GuildMark.cpp
+  Data_Inven.cpp
+  Data_Inven_Cross.cpp
+C:\rzstuff\DProject_vs2022\DProject\Data_GuildMark.cpp(70,3): warning C4065: switch statement contains 'default' but no 'case' labels
+  (compiling source file '/Data_GuildMark.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\Data_Inven.cpp(601,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/Data_Inven.cpp')
+  
+  Data_MapObject.cpp
+C:\rzstuff\DProject_vs2022\DProject\Data_Inven.cpp(1119,2): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/Data_Inven.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\Data_Inven.cpp(1172,2): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/Data_Inven.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\Data_Inven.cpp(2086,18): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/Data_Inven.cpp')
+  
+  Data_MapRegion.cpp
+  Data_MonsterIcon.cpp
+  Data_PCbang.cpp
+  Data_PostLoad.cpp
+  Data_Quest.cpp
+  Data_QuestOwner.cpp
+  Data_QuestOwner_Digivice.cpp
+  Data_QuestOwner_Npc.cpp
+  Data_QuickSlot.cpp
+  Data_ServerSync.cpp
+  Data_Tactics.cpp
+  Data_Tactics_Cross.cpp
+  Data_TacticsHouse.cpp
+  Data_TamerIcon.cpp
+  Data_TEquip.cpp
+  DataMng.cpp
+C:\rzstuff\DProject_vs2022\DProject\DataMng.cpp(1477,3): warning C4065: switch statement contains 'default' but no 'case' labels
+  (compiling source file '/DataMng.cpp')
+  
+  ItemInfo.cpp
+  Skill.cpp
+  Condition.cpp
+  Buff.cpp
+  Card.cpp
+  CardMng.cpp
+  DatsCenter.cpp
+  DatsCenterContents.cpp
+  CrossEvent.cpp
+  EventScene.cpp
+  GameEvent.cpp
+  TacticsAni.cpp
+  cSort.cpp
+  CFrame.cpp
+  main.cpp
+  Splash.cpp
+  Resist.cpp
+  Flow.cpp
+  FlowCmdQueue.cpp
+  FlowFactory.cpp
+  FlowMgr.cpp
+  FlowStack.cpp
+  LogoFlow.cpp
+  IntroFlow.cpp
+  LoginFlow.cpp
+  SecondPasswordFlow.cpp
+C:\rzstuff\DProject_vs2022\DProject\Flow\LoginFlow.cpp(122,35): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+  (compiling source file '/Flow/LoginFlow.cpp')
+  
+  ServerSelectFlow.cpp
+C:\rzstuff\DProject_vs2022\DProject\Flow\SecondPasswordFlow.cpp(126,42): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+  (compiling source file '/Flow/SecondPasswordFlow.cpp')
+  
+  CharacterSelectFlow.cpp
+C:\rzstuff\DProject_vs2022\DProject\Flow\ServerSelectFlow.cpp(110,40): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+  (compiling source file '/Flow/ServerSelectFlow.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\Flow\CharacterSelectFlow.cpp(131,27): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+  (compiling source file '/Flow/CharacterSelectFlow.cpp')
+  
+  CharacterCreateFlow.cpp
+  DigimonCreateFlow.cpp
+  LoadingFlow.cpp
+  InGameFlow.cpp
+  DatsCenterFlow.cpp
+  DataTradeCenterFlow.cpp
+  BattleFlow.cpp
+  BattleRegisterFlow.cpp
+C:\rzstuff\DProject_vs2022\DProject\Flow\BattleRegisterFlow.cpp(153,42): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+  (compiling source file '/Flow/BattleRegisterFlow.cpp')
+  
+  BattleResultFlow.cpp
+C:\rzstuff\DProject_vs2022\DProject\Flow\BattleResultFlow.cpp(153,40): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+  (compiling source file '/Flow/BattleResultFlow.cpp')
+  
+  CharacterServerRelocateFlow.cpp
+  Client_nProtect.cpp
+C:\rzstuff\DProject_vs2022\DProject\Flow\CharacterServerRelocateFlow.cpp(157,40): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+  (compiling source file '/Flow/CharacterServerRelocateFlow.cpp')
+  
+  OptionMng.cpp
+  OptionUIBase.cpp
+  FileUIBattleLog.cpp
+  FileUIChatting.cpp
+  FileUIContents.cpp
+  FileUISystem.cpp
+  OptionUIChat.cpp
+  PlayerUIOptionDocument.cpp
+  DXVersionChecker.cpp
+  GameApp.cpp
+  Win32App.cpp
+C:\rzstuff\DProject_vs2022\DProject\App\Win32App.cpp(132,24): warning C4838: conversion from 'UINT' to 'LONG' requires a narrowing conversion
+  (compiling source file '/App/Win32App.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\App\Win32App.cpp(132,35): warning C4838: conversion from 'UINT' to 'LONG' requires a narrowing conversion
+  (compiling source file '/App/Win32App.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\App\Win32App.cpp(143,14): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/App/Win32App.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\App\Win32App.cpp(146,14): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/App/Win32App.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\App\Win32App.cpp(427,15): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/App/Win32App.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\App\Win32App.cpp(430,15): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/App/Win32App.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\App\Win32App.cpp(440,25): warning C4838: conversion from 'UINT' to 'LONG' requires a narrowing conversion
+  (compiling source file '/App/Win32App.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\App\Win32App.cpp(440,36): warning C4838: conversion from 'UINT' to 'LONG' requires a narrowing conversion
+  (compiling source file '/App/Win32App.cpp')
+  
+  Client_Xigncode3.cpp
+  cCliAccount.cpp
+  cCliAccountReceive.cpp
+  cCliAccountSend.cpp
+  cCliGate.cpp
+  cCliGateReceive.cpp
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGateReceive.cpp(31,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/network/cCliGateReceive.cpp')
+  
+  cCliGateSend.cpp
+  cMngName.cpp
+  cSyncData.cpp
+  cCliGame.cpp
+  cCliGameBattle.cpp
+  cCliGameBuff.cpp
+  cCliGameDebug.cpp
+  cCliGameEvent.cpp
+  cCliGameGM.cpp
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameGM.cpp(278,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/network/cCliGameGM.cpp')
+  
+  cCliGameGuild.cpp
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameGM.cpp(614,25): warning C4477: 'swprintf_s' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'n8'
+  (compiling source file '/network/cCliGameGM.cpp')
+      C:\rzstuff\DProject_vs2022\DProject\network\cCliGameGM.cpp(614,25):
+      consider using '%lld' in the format string
+      C:\rzstuff\DProject_vs2022\DProject\network\cCliGameGM.cpp(614,25):
+      consider using '%I64d' in the format string
+  
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameGM.cpp(614,25): warning C4477: 'swprintf_s' : format string '%d' requires an argument of type 'int', but variadic argument 2 has type 'n8'
+  (compiling source file '/network/cCliGameGM.cpp')
+      C:\rzstuff\DProject_vs2022\DProject\network\cCliGameGM.cpp(614,25):
+      consider using '%lld' in the format string
+      C:\rzstuff\DProject_vs2022\DProject\network\cCliGameGM.cpp(614,25):
+      consider using '%I64d' in the format string
+  
+  cCliGameInchant.cpp
+  cCliGameInsMap.cpp
+  cCliGameItem.cpp
+  cCliGameParty.cpp
+  cCliGamePCBang.cpp
+  cCliGameQuest.cpp
+  cCliGameReceive.cpp
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameReceive.cpp(1474,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/network/cCliGameReceive.cpp')
+  
+  cCliGameSend.cpp
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameReceive.cpp(5556,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/network/cCliGameReceive.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameReceive.cpp(5606,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/network/cCliGameReceive.cpp')
+  
+  cCliGameShop.cpp
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameSend.cpp(72,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/network/cCliGameSend.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameShop.cpp(209,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/network/cCliGameShop.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameShop.cpp(558,39): warning C4267: '=': conversion from 'size_t' to 'n1', possible loss of data
+  (compiling source file '/network/cCliGameShop.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameReceive.cpp(9508,16): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/network/cCliGameReceive.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameSend.cpp(1628,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/network/cCliGameSend.cpp')
+  
+  cCliGameSkill.cpp
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameSkill.cpp(745,17): warning C4244: 'initializing': conversion from 'n4' to 'float', possible loss of data
+  (compiling source file '/network/cCliGameSkill.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameSkill.cpp(746,17): warning C4244: 'initializing': conversion from 'n4' to 'float', possible loss of data
+  (compiling source file '/network/cCliGameSkill.cpp')
+  
+  cCliGameSync.cpp
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameSkill.cpp(1566,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/network/cCliGameSkill.cpp')
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\xutility(4829,18): warning C4244: '=': conversion from 'wchar_t' to 'char', possible loss of data
+  (compiling source file '/network/cCliGameSend.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\xutility(4829,18):
+      the template instantiation context (the oldest one first) is
+          C:\rzstuff\DProject_vs2022\DProject\network\cCliGameSend.cpp(410,12):
+          see reference to function template instantiation 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string<std::_String_iterator<std::_String_val<std::_Simple_types<_Elem>>>,0>(_Iter,_Iter,const _Alloc &)' being compiled
+          with
+          [
+              _Elem=wchar_t,
+              _Iter=std::_String_iterator<std::_String_val<std::_Simple_types<wchar_t>>>,
+              _Alloc=std::allocator<char>
+          ]
+              C:\rzstuff\DProject_vs2022\DProject\network\cCliGameSend.cpp(410,12):
+              see the first reference to 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string' in 'cCliGame::SendMsgShout'
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\xstring(788,17):
+          see reference to function template instantiation 'void std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct_from_iter<wchar_t*,wchar_t*,_Size_type>(_Iter,const _Sent,_Size)' being compiled
+          with
+          [
+              _Size_type=unsigned int,
+              _Iter=wchar_t *,
+              _Sent=wchar_t *,
+              _Size=unsigned int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\xstring(944,18):
+          see reference to function template instantiation '_OutIt *std::_Copy_n_unchecked4<wchar_t*,_Size,char*>(_InIt,_SizeTy,_OutIt)' being compiled
+          with
+          [
+              _OutIt=char *,
+              _Size=unsigned int,
+              _InIt=wchar_t *,
+              _SizeTy=unsigned int
+          ]
+  
+  cCliGameTrade.cpp
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameTrade.cpp(532,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/network/cCliGameTrade.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameSync.cpp(1413,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/network/cCliGameSync.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\network\cCliGameSync.cpp(1413,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/network/cCliGameSync.cpp')
+  
+  FmCommon.cpp
+  FmDigimon.cpp
+  FmTamer.cpp
+  DeviceInfo.cpp
+  CharResMng.cpp
+  MngCollector.cpp
+C:\rzstuff\DProject_vs2022\DProject\FmDigimon.cpp(17,68): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/FmDigimon.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\FmDigimon.cpp(237,17): warning C4244: 'initializing': conversion from '__int64' to 'DWORD', possible loss of data
+  (compiling source file '/FmDigimon.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\FmDigimon.cpp(688,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '/FmDigimon.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\FmDigimon.cpp(693,16): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/FmDigimon.cpp')
+  
+  MovieCapture.cpp
+C:\rzstuff\DProject_vs2022\DProject\_DeviceInfo\DeviceInfo.cpp(389,21): warning C4477: 'sprintf' : format string '%s' requires an argument of type 'char *', but variadic argument 2 has type 'std::string'
+  (compiling source file '/_DeviceInfo/DeviceInfo.cpp')
+  
+  ObjectController.cpp
+  Redefine.cpp
+  CCursor.cpp
+  GlobalInput.cpp
+  HotKey.cpp
+  TutorialHelpUI.cpp
+  TutorialSkipUI.cpp
+  BarCodeManager.cpp
+  ScriptUI.cpp
+  AniButton.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\AniButton.cpp(285,34): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Base/AniButton.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\AniButton.cpp(289,33): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Base/AniButton.cpp')
+  
+  Billboard.cpp
+  Button.cpp
+  ComboBox.cpp
+  EditBox.cpp
+  GridListBox.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\EditBox.cpp(243,62): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Base/EditBox.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\GridListBox.cpp(907,25): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Base/GridListBox.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\GridListBox.cpp(1215,37): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Base/GridListBox.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\GridListBox.cpp(1224,18): warning C4244: 'initializing': conversion from 'const LONG' to 'float', possible loss of data
+  (compiling source file '/_Interface/Base/GridListBox.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\GridListBox.cpp(1283,18): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Base/GridListBox.cpp')
+  
+  ListBox.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\ListBox.cpp(712,25): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Base/ListBox.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\ListBox.cpp(1086,18): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Base/ListBox.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\ListBox.cpp(1225,24): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Base/ListBox.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\ListBox.cpp(1244,21): warning C4244: 'return': conversion from 'LONG' to 'float', possible loss of data
+  (compiling source file '/_Interface/Base/ListBox.cpp')
+  
+  Number3DMng.cpp
+  ProgressBar.cpp
+  RadioButton.cpp
+  Slider.cpp
+  SpriteAni.cpp
+  TreeBox.cpp
+  UI_ProgressBar.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\UI_ProgressBar.cpp(29,26): warning C4244: '=': conversion from 'LONG' to 'float', possible loss of data
+  (compiling source file '/_Interface/Base/UI_ProgressBar.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\UI_ProgressBar.cpp(217,58): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+  (compiling source file '/_Interface/Base/UI_ProgressBar.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\UI_ProgressBar.cpp(221,57): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+  (compiling source file '/_Interface/Base/UI_ProgressBar.cpp')
+  
+  UI_TimerProgressBar.cpp
+  Font.cpp
+  FontCheck.cpp
+  String.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\base\String.cpp(1829,31): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/base/String.cpp')
+  
+  StringAnalysis.cpp
+  PopUp.cpp
+  RenderTex.cpp
+  ScreenOutUI.cpp
+  _BaseWindow.cpp
+  _GameIF.cpp
+  HpBar.cpp
+  DigimonTalk.cpp
+  Tip.cpp
+  TalkBalloon.cpp
+  HelpArrow.cpp
+  Tutorial.cpp
+  Warehouse.cpp
+  WareHouseContents.cpp
+  AdaptWareHouse.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\WareHouseContents.cpp(191,17): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/WareHouseContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\WareHouseContents.cpp(210,17): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/WareHouseContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\WareHouseContents.cpp(345,14): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/WareHouseContents.cpp')
+  
+  ElementItem_Attach.cpp
+  ElementItem_Check.cpp
+  ElementManagement.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ElementManagement.cpp(149,52): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ElementManagement.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ElementManagement.cpp(149,35): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ElementManagement.cpp')
+  
+  EquipmentCharge.cpp
+  EquipmentChargeQuick.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\EquipmentChargeQuick.cpp(381,19): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/EquipmentChargeQuick.cpp')
+  
+  EquipSystemContents.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\EquipmentCharge.cpp(301,74): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/EquipmentCharge.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\EquipmentCharge.cpp(301,59): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/EquipmentCharge.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\EquipSystemContents.cpp(396,34): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/EquipSystemContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\EquipSystemContents.cpp(520,34): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/EquipSystemContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\EquipSystemContents.cpp(537,34): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/EquipSystemContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\EquipSystemContents.cpp(879,41): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/EquipSystemContents.cpp')
+  
+  EquipSystemHelp.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\EquipSystemContents.cpp(2157,29): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/EquipSystemContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\EquipSystemContents.cpp(2398,17): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/EquipSystemContents.cpp')
+  
+  EquipSystemSubViewer.cpp
+  EquipSystemViewer.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\EquipSystemViewer.cpp(67,13): warning C4244: '*=': conversion from 'float' to 'LONG', possible loss of data
+  (compiling source file '/_Interface/Game/EquipSystemViewer.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\EquipSystemViewer.cpp(68,13): warning C4244: '*=': conversion from 'float' to 'LONG', possible loss of data
+  (compiling source file '/_Interface/Game/EquipSystemViewer.cpp')
+  
+  MakeTactics.cpp
+  MakeTacticsContents.cpp
+  MiniGame.cpp
+  Store.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\Store.cpp(438,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/Store.cpp')
+  
+  StoreContents.cpp
+  AdaptDigimonAchive.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\StoreContents.cpp(1119,79): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/StoreContents.cpp')
+  
+  DigimonArchiveContents.cpp
+  DigimonArchiveSubViewer.cpp
+  DigimonArchiveViewer.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(849,20): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2339,64): warning C4244: 'argument': conversion from 'float' to 'const int', possible loss of data
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2458,115): warning C4244: 'argument': conversion from 'float' to 'const n4', possible loss of data
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2524,23): warning C4244: '=': conversion from 'const u8' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2557,18): warning C4244: 'initializing': conversion from 'u8' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2562,29): warning C4244: '-=': conversion from 'float' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2608,50): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2743,50): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\DigimonArchiveViewer.cpp(522,24): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/DigimonArchiveViewer.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2864,19): warning C4244: '-=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+  DigimonIncubatorViewer.cpp
+  DigimonInfoViewer.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\DigimonInfoViewer.cpp(196,40): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/DigimonInfoViewer.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\DigimonInfoViewer.cpp(309,14): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/DigimonInfoViewer.cpp')
+  
+  DigimonTranscendenceHelp.cpp
+  DigimonTranscendenceViewer.cpp
+  TacticsEnchant.cpp
+  Digitama_Scan.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\Digitama_Scan.cpp(124,68): warning C4305: 'argument': truncation from 'double' to 'float'
+  (compiling source file '/_Interface/Game/Digitama_Scan.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\Digitama_Scan.cpp(124,57): warning C4305: 'argument': truncation from 'double' to 'float'
+  (compiling source file '/_Interface/Game/Digitama_Scan.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\Digitama_Scan.cpp(124,45): warning C4305: 'argument': truncation from 'double' to 'float'
+  (compiling source file '/_Interface/Game/Digitama_Scan.cpp')
+  
+  Digitama_Sell.cpp
+  DigitamaContents.cpp
+  CardEvent.cpp
+  CardEventContents.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\DigitamaContents.cpp(625,24): warning C4244: '=': conversion from 'u8' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/DigitamaContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\DigitamaContents.cpp(632,13): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/DigitamaContents.cpp')
+  
+  AdaptGotchaMachine.cpp
+  GotchaMachineContents.cpp
+  NewGotchaMachine.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\GotchaMachineContents.cpp(561,14): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/GotchaMachineContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\GotchaMachineContents.cpp(569,14): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/GotchaMachineContents.cpp')
+  
+  ThanksGivingDay_Event.cpp
+  MastersMatching.cpp
+  Event_Pinokimon.cpp
+  ItemProduction_Contents.cpp
+  ItemProductionShop.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ItemProduction_Contents.cpp(322,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemProduction_Contents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ItemProduction_Contents.cpp(343,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemProduction_Contents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ItemProduction_Contents.cpp(365,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemProduction_Contents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ItemProductionShop.cpp(699,26): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemProductionShop.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ItemProductionShop.cpp(718,26): warning C4244: 'initializing': conversion from 'u8' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/Game/ItemProductionShop.cpp')
+  
+  EvolutionStore_Contents.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\EvolutionStore_Contents.cpp(22,27): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  (compiling source file '/_Interface/00.Contents/EvolutionStore_Contents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\EvolutionStore_Contents.cpp(65,19): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  (compiling source file '/_Interface/00.Contents/EvolutionStore_Contents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\EvolutionStore_Contents.cpp(123,50): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/EvolutionStore_Contents.cpp')
+  
+  EvolutionStore_OverlapSeletUI.cpp
+  EvolutionStore_PasswordUI.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\16.EvolutionStore\EvolutionStore_PasswordUI.cpp(68,74): warning C4305: 'argument': truncation from 'double' to 'float'
+  (compiling source file '/_Interface/16.EvolutionStore/EvolutionStore_PasswordUI.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\16.EvolutionStore\EvolutionStore_PasswordUI.cpp(68,69): warning C4305: 'argument': truncation from 'double' to 'float'
+  (compiling source file '/_Interface/16.EvolutionStore/EvolutionStore_PasswordUI.cpp')
+  
+  EvolutionStore_Window.cpp
+  QuestComp.cpp
+  MapContents.cpp
+  SmallMap.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\SmallMap.cpp(535,44): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/SmallMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\SmallMap.cpp(535,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/SmallMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\SmallMap.cpp(549,44): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/SmallMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\SmallMap.cpp(549,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/SmallMap.cpp')
+  
+  ZoneMap.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(222,55): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(228,104): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(926,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(926,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1057,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1057,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1151,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1151,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1165,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1165,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1649,48): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1650,48): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+  LaunchBrowser.cpp
+  WebControl.cpp
+  WebWin.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\WebWin.cpp(26,2): warning C4065: switch statement contains 'default' but no 'case' labels
+  (compiling source file '/_Interface/Game/WebWin.cpp')
+  
+  GiftBoxUI.cpp
+  Inventory.cpp
+  InventoryContents.cpp
+  CapsuleEvol.cpp
+  QuestFindWay.cpp
+  QuestList.cpp
+  QuestList_Title.cpp
+  QuestDiscript.cpp
+  MainOption.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\QuestDiscript.cpp(564,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/QuestDiscript.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\QuestDiscript.cpp(569,9): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/QuestDiscript.cpp')
+  
+  OptionBase.cpp
+  OptionBase_Op.cpp
+  OptionGraphic.cpp
+  OptionInterface.cpp
+  OptionMacro.cpp
+  OptionSound.cpp
+  OptionUserGrade.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\OptionUserGrade.cpp(24,23): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/OptionUserGrade.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\OptionUserGrade.cpp(24,16): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/OptionUserGrade.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\OptionUserGrade.cpp(26,22): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/OptionUserGrade.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\OptionUserGrade.cpp(26,15): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/OptionUserGrade.cpp')
+  
+  AdaptTrade.cpp
+  Trade.cpp
+  Trade_Contents.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\Trade_Contents.cpp(581,32): warning C4244: 'argument': conversion from 'u8' to 'u4', possible loss of data
+  (compiling source file '/_Interface/00.Contents/Trade_Contents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\Trade_Contents.cpp(657,28): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/Trade_Contents.cpp')
+  
+  NpcFind.cpp
+  AdaptCommunity.cpp
+  AdaptFriendShoutOut.cpp
+  Community.cpp
+  CommunityContent.cpp
+  FriendList.cpp
+  FriendListContents.cpp
+  GuildInfo.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\FriendList.cpp(311,99): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file '/_Interface/Game/FriendList.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\FriendList.cpp(475,27): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/FriendList.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\Community.cpp(1811,7): warning C4060: switch statement contains no 'case' or 'default' labels
+  (compiling source file '/_Interface/Game/Community.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\Community.cpp(1789,13): warning C4101: 'szLink': unreferenced local variable
+  (compiling source file '/_Interface/Game/Community.cpp')
+  
+  GuildMemo.cpp
+  GuildSet.cpp
+  RankView.cpp
+  CashShopButton.cpp
+  NewCashshopBestViewer.cpp
+  NewCashshopCartViewer.cpp
+  NewCashshopContents.cpp
+  NewCashshopEquipViewer.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\NewCashshopContents.cpp(331,24): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/NewCashshopContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\NewCashshopContents.cpp(344,24): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/NewCashshopContents.cpp')
+  
+  NewCashshopItem.cpp
+  NewCashshopMainViewer.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\15.CashShop\NewCashshopMainViewer.cpp(151,34): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/15.CashShop/NewCashshopMainViewer.cpp')
+  
+  NewCashshopSeliingItemViewer.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\NewCashshopContents.cpp(1915,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/_Interface/00.Contents/NewCashshopContents.cpp')
+  
+  NewCashshopViewer.cpp
+  NewCashshopWebViewer.cpp
+  NewCashshopPresentViewer.cpp
+  NewCashshopPurchaseMultiViewer.cpp
+  NewCashshopPurchaseSingleViewer.cpp
+  NewCashshopPurchaseSubViewer.cpp
+  NewCashshopPurchaseViewer.cpp
+  NewCashshopStorageViewer.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\CommunityContent.cpp(790,1): warning C4715: 'cCommunityContent::GetMyInfo': not all control paths return a value
+  AdaptCashshop.cpp
+  Achieve.cpp
+  AchieveContents.cpp
+  PcbangInven.cpp
+  AdaptUnionStore.cpp
+  PersonStore.cpp
+  PersonStoreContents.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\PersonStoreContents.cpp(856,28): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/PersonStoreContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\PersonStoreContents.cpp(934,28): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/PersonStoreContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\PersonStoreContents.cpp(1220,25): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/PersonStoreContents.cpp')
+  
+  UnionStore.cpp
+  UnionStoreContents.cpp
+  SealMaster.cpp
+  SealMasterContents.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\SealMaster.cpp(554,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/SealMaster.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\SealMaster.cpp(626,63): warning C4305: 'argument': truncation from 'int' to 'bool'
+  (compiling source file '/_Interface/Game/SealMaster.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\SealMaster.cpp(705,41): warning C4305: 'argument': truncation from 'double' to 'float'
+  (compiling source file '/_Interface/Game/SealMaster.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\SealMaster.cpp(707,63): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/SealMaster.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\SealMaster.cpp(707,47): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/SealMaster.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\SealMaster.cpp(805,36): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/SealMaster.cpp')
+  
+  Card_Identify.cpp
+  Card_ReSeal.cpp
+  DamageMeter.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\Card_ReSeal.cpp(403,14): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/Card_ReSeal.cpp')
+  
+  DamageMeter_Contents.cpp
+  ItemRewardContents.cpp
+  Server_Reward.cpp
+  Letter.cpp
+  Mail.cpp
+  Mail_Contents.cpp
+  Mail_Button.cpp
+  Shout.cpp
+  NeonDisplayContents.cpp
+  Publicity.cpp
+  DigiviceQuest.cpp
+  BGSprite.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\BGSprite.cpp(1192,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/BGSprite.cpp')
+  
+  JumpBuster.cpp
+  Digimon_Boss.cpp
+  AchieveInfo.cpp
+  RegionInfo.cpp
+  AdaptMacroProtectSystem.cpp
+  MacroProtectContents.cpp
+  Protect.cpp
+  AdaptEnchantOption.cpp
+  EnchantOption.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\Protect.cpp(263,41): warning C4244: 'argument': conversion from 'const int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/Protect.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\Protect.cpp(263,25): warning C4244: 'argument': conversion from 'const int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/Protect.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\EnchantOption.cpp(213,79): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/EnchantOption.cpp')
+  
+  EnchantOptionContents.cpp
+  Encyclopedia.cpp
+  Encyclopedia_Statistics.cpp
+  EncyclopediaContents.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\EncyclopediaContents.cpp(108,31): warning C4334: '<<': result of 32-bit shift implicitly converted to 64 bits (was 64-bit shift intended?)
+  (compiling source file '/_Interface/Game/EncyclopediaContents.cpp')
+  
+  FileIslandBless.cpp
+  GlobalMessage.cpp
+  LevelUpMsg.cpp
+  Random_Regen.cpp
+  AdaptTutorialQuest.cpp
+  TutorialContents.cpp
+  TutorialGuideWindow.cpp
+  TutorialIndicator.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(116,29): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialIndicator.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(158,32): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialIndicator.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(162,35): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialIndicator.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(326,29): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialIndicator.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(368,32): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialIndicator.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(372,35): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialIndicator.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\TutorialContents.cpp(833,30): warning C4244: 'argument': conversion from 'const LONG' to 'float', possible loss of data
+  (compiling source file '/_Interface/00.Contents/TutorialContents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\TutorialContents.cpp(833,21): warning C4244: 'argument': conversion from 'const LONG' to 'float', possible loss of data
+  (compiling source file '/_Interface/00.Contents/TutorialContents.cpp')
+  
+  TutorialQuest.cpp
+  TutorialTraceWindow.cpp
+  TutorialUITraceData.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialUITraceData.cpp(46,18): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialUITraceData.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialUITraceData.cpp(273,18): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialUITraceData.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialUITraceData.cpp(351,21): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialUITraceData.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialUITraceData.cpp(377,18): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialUITraceData.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialUITraceData.cpp(463,18): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialUITraceData.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialQuest.cpp(165,21): warning C4244: '=': conversion from 'const int' to 'float', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialQuest.cpp')
+  
+  RaidRank.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\utility(303,16): warning C4244: 'initializing': conversion from '_Ty' to '_Ty1', possible loss of data
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\utility(303,16): warning C4244:         with
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\utility(303,16): warning C4244:         [
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\utility(303,16): warning C4244:             _Ty=double
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\utility(303,16): warning C4244:         ]
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\utility(303,16): warning C4244:         and
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\utility(303,16): warning C4244:         [
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\utility(303,16): warning C4244:             _Ty1=const DWORD
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\utility(303,16): warning C4244:         ]
+  (compiling source file '/_Interface/11.Tutorial/TutorialIndicator.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\utility(303,16):
+      the template instantiation context (the oldest one first) is
+          C:\rzstuff\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(519,27):
+          see reference to function template instantiation 'std::pair<std::_Tree_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<const DWORD,MAP_QUEST_INDICATOR>>>>,bool> std::map<DWORD,MAP_QUEST_INDICATOR,std::less<DWORD>,std::allocator<std::pair<const DWORD,MAP_QUEST_INDICATOR>>>::insert<std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>>,0>(_Valty &&)' being compiled
+          with
+          [
+              _Valty=std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>>
+          ]
+              C:\rzstuff\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(519,12):
+              see the first reference to 'std::map<DWORD,MAP_QUEST_INDICATOR,std::less<DWORD>,std::allocator<std::pair<const DWORD,MAP_QUEST_INDICATOR>>>::insert' in 'cIndicatorInfos::_LoadScript'
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\map(186,22):
+          see reference to function template instantiation 'std::pair<std::_Tree_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<const DWORD,MAP_QUEST_INDICATOR>>>>,bool> std::_Tree<std::_Tmap_traits<_Kty,_Ty,_Pr,_Alloc,false>>::emplace<std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>>>(std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>> &&)' being compiled
+          with
+          [
+              _Kty=DWORD,
+              _Ty=MAP_QUEST_INDICATOR,
+              _Pr=std::less<DWORD>,
+              _Alloc=std::allocator<std::pair<const DWORD,MAP_QUEST_INDICATOR>>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\xtree(1038,30):
+          see reference to function template instantiation 'std::pair<std::_Tree_node<std::pair<const DWORD,MAP_QUEST_INDICATOR>,std::_Default_allocator_traits<_Alloc>::void_pointer> *,bool> std::_Tree<std::_Tmap_traits<_Kty,_Ty,_Pr,_Alloc,false>>::_Emplace<std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>>>(std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>> &&)' being compiled
+          with
+          [
+              _Alloc=std::allocator<std::pair<const DWORD,MAP_QUEST_INDICATOR>>,
+              _Kty=DWORD,
+              _Ty=MAP_QUEST_INDICATOR,
+              _Pr=std::less<DWORD>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\xtree(1016,46):
+          see reference to function template instantiation 'std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<const DWORD,MAP_QUEST_INDICATOR>,std::_Default_allocator_traits<_Alloc>::void_pointer>>>::_Tree_temp_node<_Ty>(_Alnode &,std::_Tree_node<std::pair<const DWORD,MAP_QUEST_INDICATOR>,std::_Default_allocator_traits<_Alloc>::void_pointer> *,_Ty &&)' being compiled
+          with
+          [
+              _Alloc=std::allocator<std::pair<const DWORD,MAP_QUEST_INDICATOR>>,
+              _Ty=std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>>,
+              _Alnode=std::allocator<std::_Tree_node<std::pair<const DWORD,MAP_QUEST_INDICATOR>,std::_Default_allocator_traits<std::allocator<std::pair<const DWORD,MAP_QUEST_INDICATOR>>>::void_pointer>>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\xtree(820,25):
+          see reference to function template instantiation 'void std::_Default_allocator_traits<_Alloc>::construct<_Ty,std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>>>(_Alloc &,_Objty *const ,std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>> &&)' being compiled
+          with
+          [
+              _Alloc=std::allocator<std::_Tree_node<std::pair<const DWORD,MAP_QUEST_INDICATOR>,std::_Default_allocator_traits<std::allocator<std::pair<const DWORD,MAP_QUEST_INDICATOR>>>::void_pointer>>,
+              _Ty=std::pair<const DWORD,MAP_QUEST_INDICATOR>,
+              _Objty=std::pair<const DWORD,MAP_QUEST_INDICATOR>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\xmemory(732,103):
+          see reference to function template instantiation 'std::pair<const DWORD,MAP_QUEST_INDICATOR>::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>,0>(std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>> &&) noexcept(false)' being compiled
+  
+  Weather.cpp
+  MainBar.cpp
+  MainDigimonWindow.cpp
+  TacticsWindow.cpp
+  TamerWindow.cpp
+  TargetWindow.cpp
+  ChatBase.cpp
+  ChatContents.cpp
+  ChatMainWindow.cpp
+  ChatOption.cpp
+  ChatSystemWindow.cpp
+  QuickSlot.cpp
+  AdaptPartySystem.cpp
+  Party_Contents.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\Party_Contents.cpp(663,27): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  (compiling source file '/_Interface/Game/Party_Contents.cpp')
+  
+  PartyWindow.cpp
+  Division.cpp
+  BaseLootingWindow.cpp
+  Looting.cpp
+  MyLooting.cpp
+  BuffInfo.cpp
+  ChatBattleLogWindow.cpp
+  Channel.cpp
+  ChannelContents.cpp
+  QuestHelper.cpp
+  PlayTime.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\QuestHelper.cpp(289,11): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/QuestHelper.cpp')
+  
+  Centerbar.cpp
+  Simplification.cpp
+  QuickEvol.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\QuickEvol.cpp(240,102): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/QuickEvol.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\QuickEvol.cpp(989,17): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/QuickEvol.cpp')
+  
+  ActionKey.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\14.MainFrameUI\ActionKey.cpp(77,37): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/ActionKey.cpp')
+  
+  AdaptMainFrame.cpp
+  MainFrame_Contents.cpp
+  MainFrame_DeleteDigimonUI.cpp
+  MainFrame_DigimonUI.cpp
+  MainFrame_TacticsUI.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\MainFrame_Contents.cpp(2451,39): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/00.Contents/MainFrame_Contents.cpp')
+  
+  MainFrame_TamerUI.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\MainFrame_Contents.cpp(2555,58): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/00.Contents/MainFrame_Contents.cpp')
+  
+  MainFrame_XaiGuageUI.cpp
+  MainFrame_TamerStatusUI.cpp
+  TamerStatusUI_Cross.cpp
+  TamerStatusUI_Digivice.cpp
+  TamerStatusUI_Skill.cpp
+  TamerStatusUI_SubViewer.cpp
+  TamerStatusUI_Tamer.cpp
+  MainFrame_DigimonStatusHelpUI.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\14.MainFrameUI\TamerStatusUI_Tamer.cpp(460,60): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/TamerStatusUI_Tamer.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\14.MainFrameUI\TamerStatusUI_Tamer.cpp(461,60): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/TamerStatusUI_Tamer.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\14.MainFrameUI\TamerStatusUI_Tamer.cpp(462,60): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/TamerStatusUI_Tamer.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\14.MainFrameUI\TamerStatusUI_Tamer.cpp(463,60): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/TamerStatusUI_Tamer.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\14.MainFrameUI\TamerStatusUI_Tamer.cpp(542,43): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/TamerStatusUI_Tamer.cpp')
+  
+  MainFrame_DigimonStatusUI.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_DigimonStatusUI.cpp(314,69): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_DigimonStatusUI.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_DigimonStatusUI.cpp(315,68): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_DigimonStatusUI.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_DigimonStatusUI.cpp(325,71): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_DigimonStatusUI.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_DigimonStatusUI.cpp(326,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_DigimonStatusUI.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_DigimonStatusUI.cpp(332,67): warning C4244: 'argument': conversion from 'DWORD' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_DigimonStatusUI.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_DigimonStatusUI.cpp(339,67): warning C4244: 'argument': conversion from 'DWORD' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_DigimonStatusUI.cpp')
+  
+  MainFrame_TargetUI.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_TargetUI.cpp(574,33): warning C4244: 'argument': conversion from 'const UINT' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_TargetUI.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_TargetUI.cpp(574,22): warning C4244: 'argument': conversion from 'const UINT' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_TargetUI.cpp')
+  
+  PrintMsg.cpp
+  SystemMsg.cpp
+  ToolTip.cpp
+  ToolTip_Buff.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip.cpp(499,57): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip.cpp(2010,56): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip.cpp(2019,18): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip.cpp(2025,70): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip.cpp(2025,65): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip.cpp')
+  
+  ToolTip_Evol.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Evol.cpp(145,35): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ToolTip_Evol.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Evol.cpp(596,78): warning C4244: 'argument': conversion from '__int64' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Evol.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Evol.cpp(598,65): warning C4244: 'argument': conversion from '__int64' to 'const DWORD', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Evol.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Evol.cpp(710,17): warning C4244: 'argument': conversion from '__int64' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Evol.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip.cpp(3210,77): warning C4244: 'argument': conversion from '__int64' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip.cpp')
+  
+  ToolTip_GuildUpGrade.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_GuildUpGrade.cpp(100,74): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ToolTip_GuildUpGrade.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_GuildUpGrade.cpp(130,74): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ToolTip_GuildUpGrade.cpp')
+  
+  ToolTip_Item.cpp
+  Tooltip_Mng.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Item.cpp(84,41): warning C4477: 'swprintf_s' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type '__int64'
+  (compiling source file '/_Interface/Game/ToolTip_Item.cpp')
+      C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Item.cpp(84,41):
+      consider using '%lld' in the format string
+      C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Item.cpp(84,41):
+      consider using '%I64d' in the format string
+  
+  ToolTip_Party.cpp
+  ToolTip_PlayTime.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Party.cpp(9,59): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Party.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Party.cpp(21,53): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Party.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Party.cpp(47,19): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Party.cpp')
+  
+  ToolTip_RightBottom.cpp
+  ToolTip_Skill.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Skill.cpp(784,60): warning C4244: 'argument': conversion from '__int64' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Skill.cpp')
+  
+  ToolTip_Stat.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(108,46): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(116,90): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(120,18): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(126,86): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(130,19): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(147,46): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(153,19): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(173,18): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(184,91): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(187,20): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(200,92): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(203,20): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(212,86): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(216,19): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(223,86): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(227,19): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(239,36): warning C4244: '=': conversion from 'float' to '_Ty2', possible loss of data
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(239,36): warning C4244:         with
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(239,36): warning C4244:         [
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(239,36): warning C4244:             _Ty2=__int64
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(239,36): warning C4244:         ]
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(243,36): warning C4244: '=': conversion from 'float' to '_Ty2', possible loss of data
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(243,36): warning C4244:         with
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(243,36): warning C4244:         [
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(243,36): warning C4244:             _Ty2=__int64
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(243,36): warning C4244:         ]
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(251,36): warning C4244: '=': conversion from 'float' to '_Ty2', possible loss of data
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(251,36): warning C4244:         with
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(251,36): warning C4244:         [
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(251,36): warning C4244:             _Ty2=__int64
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(251,36): warning C4244:         ]
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(255,36): warning C4244: '=': conversion from 'float' to '_Ty2', possible loss of data
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(255,36): warning C4244:         with
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(255,36): warning C4244:         [
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(255,36): warning C4244:             _Ty2=__int64
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(255,36): warning C4244:         ]
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(280,30): warning C4244: '+=': conversion from '_Ty2' to 'int', possible loss of data
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(280,30): warning C4244:         with
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(280,30): warning C4244:         [
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(280,30): warning C4244:             _Ty2=__int64
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(280,30): warning C4244:         ]
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(312,17): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+  ToolTip_Tactics.cpp
+  ToolTip_WorldMap.cpp
+  Popup_Party.cpp
+  Fade.cpp
+  CreateName.cpp
+  TamerSummon.cpp
+  MoneyIF.cpp
+  Alime.cpp
+  ChangeTamer.cpp
+  ItemSeparate.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ItemSeparate.cpp(265,19): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemSeparate.cpp')
+  
+  MoneySeparate.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ItemSeparate.cpp(850,19): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemSeparate.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ItemSeparate.cpp(885,19): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemSeparate.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\ItemSeparate.cpp(1320,13): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemSeparate.cpp')
+  
+  Separate.cpp
+  RecommendEvent.cpp
+  RecommendEvent_Contents.cpp
+  RecommendEventButton.cpp
+  EventContents.cpp
+  DailyEventUI.cpp
+  EventUIViewer.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\DailyEventUI.cpp(121,18): warning C4244: 'initializing': conversion from 'unsigned int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/DailyEventUI.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\DailyEventUI.cpp(124,22): warning C4244: 'initializing': conversion from 'unsigned int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/DailyEventUI.cpp')
+  
+  RewardDailyCheckUI.cpp
+  RewardDailyUI.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\RewardDailyCheckUI.cpp(200,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/RewardDailyCheckUI.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\RewardDailyCheckUI.cpp(254,14): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/RewardDailyCheckUI.cpp')
+  
+  RewardEventUI.cpp
+  RewardHotTimeUI.cpp
+  RewardMonthlyUI.cpp
+  RewardPromotionUI.cpp
+  ExpEvent.cpp
+  DataTradeBase.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\DataTradeBase.cpp(1149,128): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/DataTradeBase.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\DataTradeBase.cpp(1150,109): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/DataTradeBase.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\DataTradeBase.cpp(1150,63): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/DataTradeBase.cpp')
+  
+  DataTradeCenter.cpp
+  DataTradeContents.cpp
+  DataTradeDigimonEvolution.cpp
+  DataTradeDigimonScale.cpp
+  DataTradeDigimonUpgrade.cpp
+  DataTradeSelect.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\DataTradeSelect.cpp(62,84): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/DataTradeSelect.cpp')
+  
+  InfiniteWar_Contents.cpp
+  InfiniteWar_RankReward_Contents.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\InfiniteWar_Contents.cpp(395,28): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/InfiniteWar_Contents.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\InfiniteWar_RankReward_Contents.cpp(513,48): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/InfiniteWar_RankReward_Contents.cpp')
+  
+  InfiniteWarAllClearWindow.cpp
+  InfiniteWarGiveupWindow.cpp
+  InfiniteWarNextStageWindow.cpp
+  InfiniteWarStartTimerWindow.cpp
+  InfiniteWarStartWindow.cpp
+  InfiniteWarNoticeBoard.cpp
+  InfiniteWarNoticeBoard_Daily.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\12.InfiniteWar\InfiniteWarNoticeBoard_Daily.cpp(22,30): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/12.InfiniteWar/InfiniteWarNoticeBoard_Daily.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\12.InfiniteWar\InfiniteWarNoticeBoard_Daily.cpp(426,13): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/12.InfiniteWar/InfiniteWarNoticeBoard_Daily.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\12.InfiniteWar\InfiniteWarNoticeBoard_Daily.cpp(474,19): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/12.InfiniteWar/InfiniteWarNoticeBoard_Daily.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\12.InfiniteWar\InfiniteWarNoticeBoard_Daily.cpp(485,31): warning C4244: 'argument': conversion from 'const __int64' to 'float', possible loss of data
+  (compiling source file '/_Interface/12.InfiniteWar/InfiniteWarNoticeBoard_Daily.cpp')
+  
+  InfiniteWarNoticeBoard_HallOfFame.cpp
+  InfiniteWarNoticeBoard_Monthly.cpp
+  InfiniteWarNoticeBoard_PreRankList.cpp
+  InfiniteWarNoticeBoard_RankBase.cpp
+  InfiniteWarNoticeBoard_RankReward.cpp
+  InfiniteWarNoticeBoard_Season.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\12.InfiniteWar\InfiniteWarNoticeBoard_RankBase.cpp(543,31): warning C4244: 'argument': conversion from '__int64' to 'float', possible loss of data
+  (compiling source file '/_Interface/12.InfiniteWar/InfiniteWarNoticeBoard_RankBase.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\12.InfiniteWar\InfiniteWarNoticeBoard_RankBase.cpp(559,41): warning C4244: 'argument': conversion from '__int64' to 'float', possible loss of data
+  (compiling source file '/_Interface/12.InfiniteWar/InfiniteWarNoticeBoard_RankBase.cpp')
+  
+  InfiniteWarNoticeBoard_Week.cpp
+  AdaptBattleSystem.cpp
+  BattleSystemContent.cpp
+  BattleDigimonListUI.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\BattleSystemContent.cpp(495,43): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/BattleSystemContent.cpp')
+  
+  BattleMapInfoUI.cpp
+  BattleModeInfoUI.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\BattleSystemContent.cpp(1490,72): warning C4244: 'argument': conversion from '__int64' to 'const unsigned int', possible loss of data
+  (compiling source file '/_Interface/00.Contents/BattleSystemContent.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\BattleSystemContent.cpp(1722,45): warning C4244: 'return': conversion from '__int64' to 'unsigned int', possible loss of data
+  (compiling source file '/_Interface/00.Contents/BattleSystemContent.cpp')
+  
+  BattleRegistBackUI.cpp
+  BattleRegisterPage.cpp
+  BattleTypeSelectUI.cpp
+  BattleEndWindow.cpp
+  BattleRoundTimer.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\09.BattleSystem\BattleEndWindow.cpp(37,47): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/_Interface/09.BattleSystem/BattleEndWindow.cpp')
+  
+  BattleStartCounterUI.cpp
+  BattleEvol.cpp
+  BattleResultPage.cpp
+  BattleWaitingButton.cpp
+  BattleWaitingWindow.cpp
+  CautiousUI.cpp
+  ServerRelocateContents.cpp
+  ServerRelocatePage.cpp
+  ServerRelocateRequestPageUI.cpp
+  TermsAndConditionUI.cpp
+  VipMemberShip_Contents.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\VipMemberShip_Contents.cpp(139,32): warning C4244: '=': conversion from '__int64' to 'float', possible loss of data
+  (compiling source file '/_Interface/00.Contents/VipMemberShip_Contents.cpp')
+  
+  VipSystemWindow.cpp
+  Logo.cpp
+  LogoContents.cpp
+  CharacterCreate.cpp
+  CharacterCreateContents.cpp
+  DigimonCreate.cpp
+  Login.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\03.Login\Login.cpp(190,62): warning C4305: 'argument': truncation from 'double' to 'float'
+  (compiling source file '/_Interface/03.Login/Login.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\03.Login\Login.cpp(190,57): warning C4305: 'argument': truncation from 'double' to 'float'
+  (compiling source file '/_Interface/03.Login/Login.cpp')
+  
+  LoginContents.cpp
+  SecondPassword.cpp
+  SecondPassword_Ask.cpp
+  SecondPassword_Change.cpp
+  SecondPassword_Regist.cpp
+  SecondPasswordContents.cpp
+  SelectServer.cpp
+  ServerSelectContents.cpp
+  CharacterSelect.cpp
+  CharacterSelectContents.cpp
+  Loading.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\06.CharacterSelect\CharacterSelect.cpp(407,91): warning C4305: 'argument': truncation from 'double' to 'float'
+  (compiling source file '/_Interface/06.CharacterSelect/CharacterSelect.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\06.CharacterSelect\CharacterSelect.cpp(407,86): warning C4305: 'argument': truncation from 'double' to 'float'
+  (compiling source file '/_Interface/06.CharacterSelect/CharacterSelect.cpp')
+  
+  LoadingContents.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\LoginContents.cpp(115,1): warning C4700: uninitialized local variable 'nWaitTime' used
+  ShutDownContents.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\00.Contents\ShutDownContents.cpp(353,60): warning C4244: 'argument': conversion from 'double' to 'UINT', possible loss of data
+  (compiling source file '/_Interface/00.Contents/ShutDownContents.cpp')
+  
+  ResourceChecker.cpp
+  _Lan_English.cpp
+  _LanConvert.cpp
+  GameEventMng.cpp
+  UIEventMng.cpp
+  ContentsStream.cpp
+  ContentsSystem.cpp
+  ContentsSystemFactory.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\xutility(4829,18): warning C4244: '=': conversion from 'wchar_t' to 'char', possible loss of data
+  (compiling source file '/_Interface/13.ResourceIntegrityChecker/ResourceChecker.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\xutility(4829,18):
+      the template instantiation context (the oldest one first) is
+          C:\rzstuff\DProject_vs2022\DProject\_Interface\13.ResourceIntegrityChecker\ResourceChecker.cpp(43,7):
+          see reference to function template instantiation 'std::basic_string<char,std::char_traits<char>,std::allocator<char>> &std::basic_string<char,std::char_traits<char>,std::allocator<char>>::assign<std::_String_iterator<std::_String_val<std::_Simple_types<_Elem>>>,0>(const _Iter,const _Iter)' being compiled
+          with
+          [
+              _Elem=wchar_t,
+              _Iter=std::_String_iterator<std::_String_val<std::_Simple_types<wchar_t>>>
+          ]
+              C:\rzstuff\DProject_vs2022\DProject\_Interface\13.ResourceIntegrityChecker\ResourceChecker.cpp(43,13):
+              see the first reference to 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::assign' in 'sFTPErrorLog::GetLog'
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\xstring(1645,32):
+          see reference to function template instantiation 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string<wchar_t*,0>(_Iter,_Iter,const _Alloc &)' being compiled
+          with
+          [
+              _Iter=wchar_t *,
+              _Alloc=std::allocator<char>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\xstring(788,17):
+          see reference to function template instantiation 'void std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct_from_iter<wchar_t*,wchar_t*,_Size_type>(_Iter,const _Sent,_Size)' being compiled
+          with
+          [
+              _Size_type=unsigned int,
+              _Iter=wchar_t *,
+              _Sent=wchar_t *,
+              _Size=unsigned int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.43.34808\include\xstring(944,18):
+          see reference to function template instantiation '_OutIt *std::_Copy_n_unchecked4<wchar_t*,_Size,char*>(_InIt,_SizeTy,_OutIt)' being compiled
+          with
+          [
+              _OutIt=char *,
+              _Size=unsigned int,
+              _InIt=wchar_t *,
+              _SizeTy=unsigned int
+          ]
+  
+  SecuritySelf.cpp
+  GlobalData.cpp
+  ResourceMng.cpp
+  TextureMng.cpp
+  TextureResource.cpp
+  Digimon.cpp
+  DigimonUser.cpp
+C:\rzstuff\DProject_vs2022\DProject\DigimonUser.cpp(11,61): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/DigimonUser.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\DigimonUser.cpp(256,14): warning C4244: 'initializing': conversion from 'USHORT' to 'u1', possible loss of data
+  (compiling source file '/DigimonUser.cpp')
+  
+  Tamer.cpp
+  TamerUser.cpp
+  Monster.cpp
+  Npc.cpp
+  NpcMng.cpp
+  Item.cpp
+  ItemMng.cpp
+  EffectMng.cpp
+C:\rzstuff\DProject_vs2022\DProject\EffectMng.cpp(177,19): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '/EffectMng.cpp')
+  
+  DigimonTalk.cpp
+  cNetwork.cpp
+C:\rzstuff\DProject_vs2022\DProject\network\cNetwork.cpp(297,14): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file '/network/cNetwork.cpp')
+  
+  CheckBox.cpp
+  Image.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\base\Image.cpp(101,22): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/base/Image.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\base\Image.cpp(105,22): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/base/Image.cpp')
+  
+  ScrollBar.cpp
+  Sprite.cpp
+  Window.cpp
+  Text.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\Text.cpp(160,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Base/Text.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Base\Text.cpp(561,19): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Base/Text.cpp')
+  
+  Icon.cpp
+  IconMng.cpp
+  QuestRev.cpp
+  Talk.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\Talk.cpp(551,62): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/Talk.cpp')
+  
+  MiniMap.cpp
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\MiniMap.cpp(602,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/MiniMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\MiniMap.cpp(602,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/MiniMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\MiniMap.cpp(835,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/MiniMap.cpp')
+  
+C:\rzstuff\DProject_vs2022\DProject\_Interface\Game\MiniMap.cpp(835,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/MiniMap.cpp')
+  
+  MessageBox.cpp
+  Popup.cpp
+  ResourceIntegrityChecker.cpp
+  BlockingSocket.cpp
+  FTPClient.cpp
+  FTPDataTypes.cpp
+  FTPFileStatus.cpp
+  FTPListParse.cpp
+C:\rzstuff\DProject_vs2022\FtpClient\Definements.h(188,10): warning C4996: 'wcstombs': This function or variable may be unsafe. Consider using wcstombs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '../FtpClient/FTPListParse.cpp')
+  
+C:\rzstuff\DProject_vs2022\FtpClient\Definements.h(212,10): warning C4996: 'mbstowcs': This function or variable may be unsafe. Consider using mbstowcs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '../FtpClient/FTPListParse.cpp')
+  
+C:\rzstuff\DProject_vs2022\FtpClient\Definements.h(188,10): warning C4996: 'wcstombs': This function or variable may be unsafe. Consider using wcstombs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '../FtpClient/BlockingSocket.cpp')
+  
+C:\rzstuff\DProject_vs2022\FtpClient\Definements.h(188,10): warning C4996: 'wcstombs': This function or variable may be unsafe. Consider using wcstombs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '../FtpClient/FTPFileStatus.cpp')
+  
+C:\rzstuff\DProject_vs2022\FtpClient\Definements.h(212,10): warning C4996: 'mbstowcs': This function or variable may be unsafe. Consider using mbstowcs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '../FtpClient/BlockingSocket.cpp')
+  
+C:\rzstuff\DProject_vs2022\FtpClient\Definements.h(212,10): warning C4996: 'mbstowcs': This function or variable may be unsafe. Consider using mbstowcs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '../FtpClient/FTPFileStatus.cpp')
+  
+  It is recommended to include 'winsock2.h' instead of 'winsock.h'
+C:\rzstuff\DProject_vs2022\FtpClient\Definements.h(188,10): warning C4996: 'wcstombs': This function or variable may be unsafe. Consider using wcstombs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '../FtpClient/FTPDataTypes.cpp')
+  
+C:\rzstuff\DProject_vs2022\FtpClient\Definements.h(212,10): warning C4996: 'mbstowcs': This function or variable may be unsafe. Consider using mbstowcs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '../FtpClient/FTPDataTypes.cpp')
+  
+C:\rzstuff\DProject_vs2022\FtpClient\Definements.h(188,10): warning C4996: 'wcstombs': This function or variable may be unsafe. Consider using wcstombs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '../FtpClient/FTPClient.cpp')
+  
+C:\rzstuff\DProject_vs2022\FtpClient\Definements.h(212,10): warning C4996: 'mbstowcs': This function or variable may be unsafe. Consider using mbstowcs_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '../FtpClient/FTPClient.cpp')
+  
+  It is recommended to include 'winsock2.h' instead of 'winsock.h'
+  It is recommended to include 'winsock2.h' instead of 'winsock.h'
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\ucrt\tchar.h(2320,9): warning C4005: '_T': macro redefinition
+  (compiling source file '../FtpClient/FTPClient.cpp')
+      C:\rzstuff\DProject_vs2022\FtpClient\Definements.h(88,12):
+      see previous definition of '_T'
+  
+C:\rzstuff\DProject_vs2022\FtpClient\FTPClient.cpp(282,35): warning C4244: '=': conversion from 'wchar_t' to 'char', possible loss of data
+DirectShow.obj : warning LNK4075: ignoring '/EDITANDCONTINUE' due to '/SAFESEH' specification
+LINK : warning LNK4098: defaultlib 'LIBCMT' conflicts with use of other libs; use /NODEFAULTLIB:library
+zlib.lib(adler32.obj) : warning LNK4099: PDB '' was not found with 'zlib.lib(adler32.obj)' or at ''; linking object as if no debug info
+zlib.lib(compress.obj) : warning LNK4099: PDB '' was not found with 'zlib.lib(compress.obj)' or at ''; linking object as if no debug info
+zlib.lib(crc32.obj) : warning LNK4099: PDB '' was not found with 'zlib.lib(crc32.obj)' or at ''; linking object as if no debug info
+zlib.lib(deflate.obj) : warning LNK4099: PDB '' was not found with 'zlib.lib(deflate.obj)' or at ''; linking object as if no debug info
+zlib.lib(inffast.obj) : warning LNK4099: PDB '' was not found with 'zlib.lib(inffast.obj)' or at ''; linking object as if no debug info
+zlib.lib(inflate.obj) : warning LNK4099: PDB '' was not found with 'zlib.lib(inflate.obj)' or at ''; linking object as if no debug info
+zlib.lib(inftrees.obj) : warning LNK4099: PDB '' was not found with 'zlib.lib(inftrees.obj)' or at ''; linking object as if no debug info
+zlib.lib(trees.obj) : warning LNK4099: PDB '' was not found with 'zlib.lib(trees.obj)' or at ''; linking object as if no debug info
+zlib.lib(uncompr.obj) : warning LNK4099: PDB '' was not found with 'zlib.lib(uncompr.obj)' or at ''; linking object as if no debug info
+zlib.lib(zutil.obj) : warning LNK4099: PDB '' was not found with 'zlib.lib(zutil.obj)' or at ''; linking object as if no debug info
+libpng.lib(png.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(png.obj)' or at ''; linking object as if no debug info
+libpng.lib(pngerror.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(pngerror.obj)' or at ''; linking object as if no debug info
+libpng.lib(pngget.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(pngget.obj)' or at ''; linking object as if no debug info
+libpng.lib(pngmem.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(pngmem.obj)' or at ''; linking object as if no debug info
+libpng.lib(pngread.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(pngread.obj)' or at ''; linking object as if no debug info
+libpng.lib(pngrio.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(pngrio.obj)' or at ''; linking object as if no debug info
+libpng.lib(pngrtran.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(pngrtran.obj)' or at ''; linking object as if no debug info
+libpng.lib(pngrutil.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(pngrutil.obj)' or at ''; linking object as if no debug info
+libpng.lib(pngset.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(pngset.obj)' or at ''; linking object as if no debug info
+libpng.lib(pngtrans.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(pngtrans.obj)' or at ''; linking object as if no debug info
+libpng.lib(pngwio.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(pngwio.obj)' or at ''; linking object as if no debug info
+libpng.lib(pngwrite.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(pngwrite.obj)' or at ''; linking object as if no debug info
+libpng.lib(pngwtran.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(pngwtran.obj)' or at ''; linking object as if no debug info
+libpng.lib(pngwutil.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(pngwutil.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10VertexShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10VertexShader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10VertexDescription.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10VertexDescription.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10Utility.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10Utility.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10TextureData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10TextureData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10SystemDesc.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10SystemDesc.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10SourceTextureData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10SourceTextureData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10ShadowWriteShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10ShadowWriteShader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10ShaderProgramFactory.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10ShaderProgramFactory.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10ShaderProgramCreatorHLSL.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10ShaderProgramCreatorHLSL.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10ShaderProgramCreator.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10ShaderProgramCreator.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10ShaderProgram.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10ShaderProgram.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10ShaderLibrary.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10ShaderLibrary.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10ShaderInterface.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10ShaderInterface.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10ShaderFactory.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10ShaderFactory.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10ShaderConstantMap.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10ShaderConstantMap.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10ShaderConstantManager.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10ShaderConstantManager.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10ShaderConstantData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10ShaderConstantData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10Shader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10Shader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10ResourceManager.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10ResourceManager.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10RenderStateManager.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10RenderStateManager.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10RenderStateGroup.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10RenderStateGroup.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10RendererSDM.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10RendererSDM.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10RendererPCH.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10RendererPCH.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10Renderer.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10Renderer.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10RenderedTextureData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10RenderedTextureData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10PixelShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10PixelShader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10PixelFormat.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10PixelFormat.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10Pass.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10Pass.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10GPUProgramCache.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10GPUProgramCache.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10GeometryShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10GeometryShader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10GeometryPacker.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10GeometryPacker.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10GeometryData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10GeometryData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10FragmentShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10FragmentShader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10ErrorShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10ErrorShader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10Error.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10Error.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10Direct3DTextureData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10Direct3DTextureData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10Direct3DTexture.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10Direct3DTexture.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10DeviceState.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10DeviceState.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D10DataStream.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10DataStream.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3D102DBufferData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D102DBufferData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiVBSet.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiVBSet.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiVBDynamicSet_DX9.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiVBDynamicSet_DX9.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiVBBlock.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiVBBlock.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiUnsharedGeometryGroup.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiUnsharedGeometryGroup.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiStaticGeometryGroup.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiStaticGeometryGroup.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiGeometryGroup.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiGeometryGroup.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiGeometryBufferData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiGeometryBufferData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDynamicGeometryGroup.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDynamicGeometryGroup.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9VBManager.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9VBManager.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9TextureManager.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9TextureManager.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9TextureData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9TextureData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9SystemDesc.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9SystemDesc.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9SourceTextureData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9SourceTextureData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9SourceCubeMapData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9SourceCubeMapData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9ShadowWriteShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9ShadowWriteShader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9ShaderDeclaration.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9ShaderDeclaration.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9ShaderConstantManager.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9ShaderConstantManager.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9Resource.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9Resource.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9RenderState.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9RenderState.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9RendererSDM.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9RendererSDM.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9RendererMetrics.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9RendererMetrics.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9Renderer.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9Renderer.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9RenderedTextureData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9RenderedTextureData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9RenderedCubeMapData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9RenderedCubeMapData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9PixelFormat.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9PixelFormat.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9PersistentSrcTextureRendererData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9PersistentSrcTextureRendererData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9MaterialManager.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9MaterialManager.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9LightManager.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9LightManager.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9IBManager.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9IBManager.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9FragmentShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9FragmentShader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9ErrorShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9ErrorShader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9Error.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9Error.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9DynamicTextureData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9DynamicTextureData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9Direct3DTextureData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9Direct3DTextureData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9Direct3DTexture.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9Direct3DTexture.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX92DBufferData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX92DBufferData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DVertexShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DVertexShader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DUtility.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DUtility.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DTextureStageGroup.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DTextureStageGroup.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DTextureStage.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DTextureStage.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DShaderProgramFactory.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DShaderProgramFactory.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DShaderProgramCreatorObj.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DShaderProgramCreatorObj.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DShaderProgramCreatorHLSL.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DShaderProgramCreatorHLSL.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DShaderProgramCreatorAsm_DX9.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DShaderProgramCreatorAsm_DX9.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DShaderProgramCreatorAsm.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DShaderProgramCreatorAsm.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DShaderProgramCreator_DX9.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DShaderProgramCreator_DX9.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DShaderProgramCreator.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DShaderProgramCreator.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DShaderProgram.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DShaderProgram.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DShaderLibrary.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DShaderLibrary.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DShaderInterface.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DShaderInterface.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DShaderFactory.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DShaderFactory.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DShaderDeclaration.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DShaderDeclaration.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DShaderConstantMap.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DShaderConstantMap.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DShader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DRenderStateGroup.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DRenderStateGroup.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DRendererPCH.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DRendererPCH.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DPixelShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DPixelShader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DPass.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DPass.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DHLSLVertexShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DHLSLVertexShader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DHLSLPixelShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DHLSLPixelShader.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DGPUProgramCache.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DGPUProgramCache.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DGeometryGroupManager.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DGeometryGroupManager.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DDefaultShader_DX9.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DDefaultShader_DX9.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiD3DDefaultShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3DDefaultShader.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NiBinaryShader.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NiBinaryShader.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NiBinaryShaderLibPCH.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NiBinaryShaderLibPCH.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBAttributeDesc.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBAttributeDesc.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBAttributeTable.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBAttributeTable.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBConstantMap.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBConstantMap.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBImplementation.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBImplementation.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBObjectTable.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBObjectTable.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBPackingDef.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBPackingDef.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBPackingDef_DX9.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBPackingDef_DX9.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBPass.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBPass.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBRenderStates.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBRenderStates.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBRequirements.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBRequirements.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBShader.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBShader.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBStageAndSamplerStates_DX9.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBStageAndSamplerStates_DX9.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBStateGroup.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBStateGroup.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBStateGroup_DX9.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBStateGroup_DX9.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBTexture.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBTexture.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBTexture_DX9.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBTexture_DX9.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBTextureStage.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBTextureStage.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBTextureStage_DX9.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBTextureStage_DX9.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBUserDefinedDataBlock.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBUserDefinedDataBlock.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBUserDefinedDataSet.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBUserDefinedDataSet.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBUtility.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBUtility.obj)' or at ''; linking object as if no debug info
+  DProject.vcxproj -> C:\Oudtput_DMO\OPENSOURCE.exe

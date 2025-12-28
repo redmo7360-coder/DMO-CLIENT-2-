@@ -1,0 +1,594 @@
+=================================================
+GDMO Debug Log
+=================================================
+CPU Architecture: 0
+Number of Processors: 12
+Page Size: 4096
+Start Time: 2025-10-25 13:32:27
+=================================================
+
+[13:32:27] === MULTI-LAYER CRASH DETECTION INITIALIZED ===
+[13:32:27] Layer 1: Vectored Exception Handler - ACTIVE
+[13:32:27] Layer 2: Unhandled Exception Filter - ACTIVE
+[13:32:27] Layer 3: C++ Terminate Handler - ACTIVE
+[13:32:27] Layer 4: C++ Unexpected Handler - ACTIVE
+[13:32:27] Layer 5: Pure Virtual Call Handler - ACTIVE
+[13:32:27] Layer 6: Invalid Parameter Handler - ACTIVE
+[13:32:27] Layer 7: New Handler (OOM) - ACTIVE
+[13:32:27] Layer 8: Signal Handlers - ACTIVE
+[13:32:27] Layer 9: Watchdog Thread - ACTIVE (checking every 5000ms)
+[13:32:27] === WinMain Entry Point ===
+[13:32:27] Command Line: 
+[13:32:27] HINSTANCE: 0x00740000
+[13:32:27] Console mode enabled (USECONSOLE defined)
+[13:32:27] Checking for duplicate process (limit: 1)
+[13:32:27] Process check passed
+[13:32:27] Setting string conversion functions
+[13:32:27] Creating global data singleton
+[13:32:27] Setting country type: GSP (USA)
+[13:32:27] Setting command line parameters
+[13:32:27] Command parameters set successfully
+[13:32:27] Setting current directory to exe position
+[13:32:27] SPLASH_LOGO not defined
+[13:32:27] USE_DUMPER not defined
+[13:32:27] XignCode not defined
+[13:32:27] Initializing CriticalLog
+[13:32:27] Checking UserData folder
+[13:32:27] Install start: 0
+[13:32:27] Reading version file: LauncherLib\vGDMO.ini
+[13:32:27] Version: 487
+[13:32:27] Getting module file name
+[13:32:27] Client version: 1.2.0.34936
+[13:32:27] Initializing Gamebryo engine
+[13:32:27] Gamebryo initialized
+[13:32:27] Use file pack: 1
+[13:32:27] Adding file packs to load list
+[13:32:27] Initializing File Pack System
+[13:32:27] File Pack System initialized successfully
+[13:32:27] Creating cResist object
+[13:32:27] cResist initialized
+[13:32:27] Screen resolution set from Resist: 1920x1080
+[13:32:27] Setting secondary password: ENABLED
+[13:32:27] Secondary password configured
+[13:32:27] Preparing game application
+[13:32:27] Creating CGameApp singleton
+[13:32:27] Starting game application (window creation)
+[13:32:27] Creating window with size: 1920x1080
+[13:32:27] Game application startup SUCCESSFUL
+[13:32:27] nProtect NOT defined
+[13:32:27] Entering main game loop (GAMEAPP_ST.Run)
+[13:32:27] === GameApp::OnInitialize START ===
+[13:32:27] Creating GameEventMng singleton
+[13:32:27] Creating FlowMgr singleton
+[13:32:27] Calling FLOWMGR_ST.Create()
+[13:32:27] FlowMgr created successfully
+[13:32:27] Creating COptionMng singleton
+[13:32:27] Loading machine options
+[13:32:27] Creating ContentsSystem singleton
+[13:32:27] ContentsSystem created successfully
+[13:32:27] Building contents
+[13:32:27] IntraConnection
+[13:32:27] Creating ResourceMng singleton
+[13:32:27] Creating cGlobalInput singleton
+[13:32:27] Creating CCursor singleton
+[13:32:27] Initializing CEngine
+[13:32:28] CEngine initialized successfully
+[13:32:28] DxResolutionInfo GlobalInit
+[13:32:28] Creating g_pEngine
+[13:32:29] g_pEngine created successfully
+[13:32:29] CMngCollector initialized
+[13:32:29] Creating file table load thread
+[13:32:29] File table thread started, waiting for completion...
+[13:32:29] File table loading in progress (state 0)...
+[13:32:29] File table loading in progress (state 0)...
+[13:32:30] File table loading in progress (state 0)...
+[13:32:30] File table loading in progress (state 0)...
+[13:32:30] File table loading in progress (state 0)...
+[13:32:30] File table loaded successfully (state 1)
+[13:32:30] File table loading complete
+[13:32:30] === GameApp::OnInitialize COMPLETED SUCCESSFULLY ===
+[13:32:30] === Entering main message loop ===
+[13:32:30] First loop iteration - calling OnIdleExtern
+[13:32:30] OnIdleExtern returned successfully
+[13:32:30] About to call PeekMessage
+[13:32:30] [FlowMgr] RegisterFlow called for flow ID: 1
+[13:32:30] [FlowMgr] Pushing flow to stack
+[13:32:30] [FlowMgr] Checking if flow instance already exists
+[13:32:30] [FlowMgr] Creating flow instance via factory
+[13:32:30] [FlowMgr] Flow instance created successfully, calling Initialize()
+[13:32:30] [FlowMgr] Flow registered successfully
+[13:32:42] [FlowMgr] ChangeFlow requested: 2 (FLW_LOGO)
+[13:32:42] [FlowMgr] Current flow stack size: 1
+[13:32:42] [FlowMgr] Calling ReservedChangeFlow on flow at position 0
+[13:32:42] [FlowMgr] Adding flow change command to queue: 2 (FLW_LOGO)
+[13:32:42] [FlowMgr] CMDUpdate: CMD_CHANGE - Current flow ID: 1, Target flow ID: 2
+[13:32:42] [FlowMgr] Flow IDs differ, performing flow change
+[13:32:42] [FlowMgr] Calling OnExit on current flow ID: 1
+[13:32:42] [FlowMgr] OnExit completed
+[13:32:42] [FlowMgr] Erasing current flow ID: 1
+[13:32:42] [FlowMgr] Registering new flow ID: 2
+[13:32:42] [FlowMgr] RegisterFlow called for flow ID: 2
+[13:32:42] [FlowMgr] Pushing flow to stack
+[13:32:42] [FlowMgr] Checking if flow instance already exists
+[13:32:42] [FlowMgr] Creating flow instance via factory
+[13:32:42] [FlowMgr] Flow instance created successfully, calling Initialize()
+[13:32:42] [FlowMgr] Flow registered successfully
+[13:32:42] [FlowMgr] Calling OnEnter on new flow ID: 2
+[13:32:42] [FlowMgr] OnEnter completed, flow change successful
+[13:32:49] [LoginContents] RecvLoginRequest - Network response received
+[13:32:49] [LoginContents] Login result: 0, SubType: 3
+[13:32:49] [LoginContents] Login SUCCESS, processing subtype...
+[13:32:49] [LoginContents] Subtype: SET2NDPASS (3) - Setup new secondary password
+[13:32:49] [LoginContents] Is2ndPassSkiped: 0
+[13:32:49] [LoginContents] Showing secondary password SETUP screen
+[13:32:49] [LoginContents] Changing flow to FLW_SECURITY (4)
+[13:32:49] [FlowMgr] ChangeFlow requested: 4 (FLW_SECURITY)
+[13:32:49] [FlowMgr] Current flow stack size: 1
+[13:32:49] [FlowMgr] Calling ReservedChangeFlow on flow at position 0
+[13:32:49] [FlowMgr] Adding flow change command to queue: 4 (FLW_SECURITY)
+[13:32:49] [LoginContents] RecvLoginRequest - Processing complete
+[13:32:49] [FlowMgr] CMDUpdate: CMD_CHANGE - Current flow ID: 2, Target flow ID: 4
+[13:32:49] [FlowMgr] Flow IDs differ, performing flow change
+[13:32:49] [FlowMgr] Calling OnExit on current flow ID: 2
+[13:32:49] [FlowMgr] OnExit completed
+[13:32:49] [FlowMgr] Erasing current flow ID: 2
+[13:32:49] [FlowMgr] Registering new flow ID: 4
+[13:32:49] [FlowMgr] RegisterFlow called for flow ID: 4
+[13:32:49] [FlowMgr] Pushing flow to stack
+[13:32:49] [FlowMgr] Checking if flow instance already exists
+[13:32:49] [FlowMgr] Creating flow instance via factory
+[13:32:49] [SecondPasswordFlow] Constructor called, ID: 4
+[13:32:49] [FlowMgr] Flow instance created successfully, calling Initialize()
+[13:32:49] [FlowMgr] Flow registered successfully
+[13:32:49] [FlowMgr] Calling OnEnter on new flow ID: 4
+[13:32:49] [SecondPasswordFlow] OnEnter START
+[13:32:49] [SecondPasswordFlow] Initialize START
+[13:32:49] [SecondPasswordFlow] Playing music: Game_opening.mp3
+[13:32:49] [SecondPasswordFlow] Creating cSecondPassword object
+[13:32:49] [SecondPasswordFlow] cSecondPassword created successfully, calling Construct()
+[13:32:49] [cSecondPassword] Construct START
+[13:32:49] [cSecondPassword] CONTENTSSYSTEM_PTR is valid
+[13:32:49] [cSecondPassword] Getting SecondPasswordContents from ContentsSystem
+[13:32:49] [cSecondPassword] SecondPasswordContents retrieved successfully
+[13:32:49] [cSecondPassword] Registering event observers
+[13:32:49] [cSecondPassword] Construct COMPLETED successfully
+[13:32:49] [SecondPasswordFlow] Construct() returned: 1
+[13:32:49] [SecondPasswordFlow] Construct() SUCCESS, calling Init()
+[13:32:49] [cSecondPassword] Init START
+[13:32:49] [cSecondPassword] Initializing script UI
+[13:32:49] [cSecondPassword] Adding background sprite: Lobby\SecondPassword\background.dds
+[13:32:49] [cSecondPassword] Creating copyright text
+[13:32:49] [cSecondPassword] Setting AskWindow invisible
+[13:32:49] [cSecondPassword] Loading 3D background data
+[13:32:49] [cSecondPassword] Password window type: 0
+[13:32:49] [cSecondPassword] Creating REGISTRATION window
+[13:32:49] [cSecondPassword] Is2ndPassInputPass is TRUE, creating UsingAsk window
+[13:32:49] [cSecondPassword] Init COMPLETED
+[13:32:49] [SecondPasswordFlow] Init() completed
+[13:32:49] [SecondPasswordFlow] Creating CFade object
+[13:32:49] [SecondPasswordFlow] CFade created, calling Init()
+[13:32:49] [SecondPasswordFlow] Setting Gaussian blur values
+[13:32:49] [SecondPasswordFlow] Initialize COMPLETED
+[13:32:49] [SecondPasswordFlow] Checking if secondary password is disabled: 0
+[13:32:49] [SecondPasswordFlow] Secondary password is ENABLED, initializing contents
+[13:32:49] [SecondPasswordFlow] OnEnter COMPLETED
+[13:32:49] [FlowMgr] OnEnter completed, flow change successful
+[13:32:50] [FlowMgr] ChangeFlow requested: 3 (FLW_LOGIN)
+[13:32:50] [FlowMgr] Current flow stack size: 1
+[13:32:50] [FlowMgr] Calling ReservedChangeFlow on flow at position 0
+[13:32:50] [FlowMgr] Adding flow change command to queue: 3 (FLW_LOGIN)
+[13:32:51] [FlowMgr] CMDUpdate: CMD_CHANGE - Current flow ID: 4, Target flow ID: 3
+[13:32:51] [FlowMgr] Flow IDs differ, performing flow change
+[13:32:51] [FlowMgr] Calling OnExit on current flow ID: 4
+[13:32:51] [SecondPasswordFlow] OnExit called, next flow ID: 3
+[13:32:51] [SecondPasswordFlow] OnExit completed
+[13:32:51] [FlowMgr] OnExit completed
+[13:32:51] [FlowMgr] Erasing current flow ID: 4
+[13:32:51] [FlowMgr] Registering new flow ID: 3
+[13:32:51] [FlowMgr] RegisterFlow called for flow ID: 3
+[13:32:51] [FlowMgr] Pushing flow to stack
+[13:32:51] [FlowMgr] Checking if flow instance already exists
+[13:32:51] [FlowMgr] Creating flow instance via factory
+[13:32:51] [FlowMgr] Flow instance created successfully, calling Initialize()
+[13:32:51] [FlowMgr] Flow registered successfully
+[13:32:51] [FlowMgr] Calling OnEnter on new flow ID: 3
+[13:32:51] [FlowMgr] OnEnter completed, flow change successful
+[13:32:52] [FlowMgr] ChangeFlow requested: 5 (FLW_SERVERSEL)
+[13:32:52] [FlowMgr] Current flow stack size: 1
+[13:32:52] [FlowMgr] Calling ReservedChangeFlow on flow at position 0
+[13:32:52] [FlowMgr] Adding flow change command to queue: 5 (FLW_SERVERSEL)
+[13:32:53] [FlowMgr] CMDUpdate: CMD_CHANGE - Current flow ID: 3, Target flow ID: 5
+[13:32:53] [FlowMgr] Flow IDs differ, performing flow change
+[13:32:53] [FlowMgr] Calling OnExit on current flow ID: 3
+[13:32:53] [FlowMgr] OnExit completed
+[13:32:53] [FlowMgr] Erasing current flow ID: 3
+[13:32:53] [FlowMgr] Registering new flow ID: 5
+[13:32:53] [FlowMgr] RegisterFlow called for flow ID: 5
+[13:32:53] [FlowMgr] Pushing flow to stack
+[13:32:53] [FlowMgr] Checking if flow instance already exists
+[13:32:53] [FlowMgr] Creating flow instance via factory
+[13:32:53] [FlowMgr] Flow instance created successfully, calling Initialize()
+[13:32:53] [FlowMgr] Flow registered successfully
+[13:32:53] [FlowMgr] Calling OnEnter on new flow ID: 5
+[13:32:53] [FlowMgr] OnEnter completed, flow change successful
+[13:32:54] [FlowMgr] ChangeFlow requested: 8 (FLW_DIGIMON_CREATE)
+[13:32:54] [FlowMgr] Current flow stack size: 1
+[13:32:54] [FlowMgr] Calling ReservedChangeFlow on flow at position 0
+[13:32:54] [FlowMgr] Adding flow change command to queue: 8 (FLW_DIGIMON_CREATE)
+[13:32:54] [FlowMgr] ChangeFlow requested: 8 (FLW_DIGIMON_CREATE)
+[13:32:54] [FlowMgr] Command queue is NOT empty, aborting flow change
+[13:32:54] [FlowMgr] CMDUpdate: CMD_CHANGE - Current flow ID: 5, Target flow ID: 8
+[13:32:54] [FlowMgr] Flow IDs differ, performing flow change
+[13:32:54] [FlowMgr] Calling OnExit on current flow ID: 5
+[13:32:54] [FlowMgr] OnExit completed
+[13:32:54] [FlowMgr] Erasing current flow ID: 5
+[13:32:54] [FlowMgr] Registering new flow ID: 8
+[13:32:54] [FlowMgr] RegisterFlow called for flow ID: 8
+[13:32:54] [FlowMgr] Pushing flow to stack
+[13:32:54] [FlowMgr] Checking if flow instance already exists
+[13:32:54] [FlowMgr] Creating flow instance via factory
+[13:32:54] [FlowMgr] Flow instance created successfully, calling Initialize()
+[13:32:54] [FlowMgr] Flow registered successfully
+[13:32:54] [FlowMgr] Calling OnEnter on new flow ID: 8
+[13:32:54] [FlowMgr] OnEnter completed, flow change successful
+[13:32:58] [FlowMgr] ChangeFlow requested: 9 (FLW_LOADING)
+[13:32:58] [FlowMgr] Current flow stack size: 1
+[13:32:58] [FlowMgr] Calling ReservedChangeFlow on flow at position 0
+[13:32:58] [FlowMgr] Adding flow change command to queue: 9 (FLW_LOADING)
+[13:32:59] [FlowMgr] CMDUpdate: CMD_CHANGE - Current flow ID: 8, Target flow ID: 9
+[13:32:59] [FlowMgr] Flow IDs differ, performing flow change
+[13:32:59] [FlowMgr] Calling OnExit on current flow ID: 8
+[13:32:59] [FlowMgr] OnExit completed
+[13:32:59] [FlowMgr] Erasing current flow ID: 8
+[13:32:59] [FlowMgr] Registering new flow ID: 9
+[13:32:59] [FlowMgr] RegisterFlow called for flow ID: 9
+[13:32:59] [FlowMgr] Pushing flow to stack
+[13:32:59] [FlowMgr] Checking if flow instance already exists
+[13:32:59] [FlowMgr] Creating flow instance via factory
+[13:32:59] [FlowMgr] Flow instance created successfully, calling Initialize()
+[13:32:59] [FlowMgr] Flow registered successfully
+[13:32:59] [FlowMgr] Calling OnEnter on new flow ID: 9
+[13:32:59] [FlowMgr] OnEnter completed, flow change successful
+[13:33:07] [RecvGiftShop] ===== PACKET 3935 CLIENT DEBUG =====
+[13:33:07] [RecvGiftShop] Count received from server: 9
+[13:33:07] [RecvGiftShop] sizeof(cItemData): 68 bytes
+[13:33:07] [RecvGiftShop] Expected bytes to read: 612 bytes (count * sizeof)
+[13:33:07] [RecvGiftShop] Item 1/9:
+[13:33:07] [RecvGiftShop]   m_nAll (raw): 0x000023F2 (9202)
+[13:33:07] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 9202
+[13:33:07] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 10
+[13:33:07] [RecvGiftShop]   m_nRate: 0
+[13:33:07] [RecvGiftShop]   m_nEndTime: 0x6904E70A (1761928970)
+[13:33:07] [RecvGiftShop] Item 2/9:
+[13:33:07] [RecvGiftShop]   m_nAll (raw): 0x0000A02A (41002)
+[13:33:07] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 41002
+[13:33:07] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 2
+[13:33:07] [RecvGiftShop]   m_nRate: 0
+[13:33:07] [RecvGiftShop]   m_nEndTime: 0x6904E70A (1761928970)
+[13:33:07] [RecvGiftShop] Item 3/9:
+[13:33:07] [RecvGiftShop]   m_nAll (raw): 0x00002628 (9768)
+[13:33:07] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 9768
+[13:33:07] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 2
+[13:33:07] [RecvGiftShop]   m_nRate: 0
+[13:33:07] [RecvGiftShop]   m_nEndTime: 0x6904E70A (1761928970)
+[13:33:07] [RecvGiftShop] Item 4/9:
+[13:33:07] [RecvGiftShop]   m_nAll (raw): 0x00002744 (10052)
+[13:33:07] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 10052
+[13:33:07] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 5
+[13:33:07] [RecvGiftShop]   m_nRate: 0
+[13:33:07] [RecvGiftShop]   m_nEndTime: 0x6904E70A (1761928970)
+[13:33:07] [RecvGiftShop] Item 5/9:
+[13:33:07] [RecvGiftShop]   m_nAll (raw): 0x00002745 (10053)
+[13:33:07] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 10053
+[13:33:07] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 5
+[13:33:07] [RecvGiftShop]   m_nRate: 0
+[13:33:07] [RecvGiftShop]   m_nEndTime: 0x6904E70A (1761928970)
+[13:33:07] [RecvGiftShop] Item 6/9:
+[13:33:07] [RecvGiftShop]   m_nAll (raw): 0x00001700 (5888)
+[13:33:07] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 5888
+[13:33:07] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 2
+[13:33:07] [RecvGiftShop]   m_nRate: 0
+[13:33:07] [RecvGiftShop]   m_nEndTime: 0x6904E70A (1761928970)
+[13:33:07] [RecvGiftShop] Item 7/9:
+[13:33:07] [RecvGiftShop]   m_nAll (raw): 0x0001274C (75596)
+[13:33:07] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 75596
+[13:33:07] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 2
+[13:33:07] [RecvGiftShop]   m_nRate: 0
+[13:33:07] [RecvGiftShop]   m_nEndTime: 0x6905434B (1761952587)
+[13:33:07] [RecvGiftShop] Item 8/9:
+[13:33:07] [RecvGiftShop]   m_nAll (raw): 0x000115D0 (71120)
+[13:33:07] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 71120
+[13:33:07] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 10
+[13:33:07] [RecvGiftShop]   m_nRate: 0
+[13:33:07] [RecvGiftShop]   m_nEndTime: 0x6905434B (1761952587)
+[13:33:07] [RecvGiftShop] Item 9/9:
+[13:33:07] [RecvGiftShop]   m_nAll (raw): 0x000115D1 (71121)
+[13:33:07] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 71121
+[13:33:07] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 10
+[13:33:07] [RecvGiftShop]   m_nRate: 0
+[13:33:07] [RecvGiftShop]   m_nEndTime: 0x6905434B (1761952587)
+[13:33:07] [RecvGiftShop] Passing 9 items to ServerSync
+[13:33:07] [RecvGiftShop] ===== END PACKET 3935 CLIENT DEBUG =====
+[13:33:12] [RecvCropGiftItemSuccess] ===== PACKET 3936 RECEIVED =====
+[13:33:12] [RecvCropGiftItemSuccess] GiftSlot: 0
+[13:33:12] [RecvCropGiftItemSuccess] InventorySlot: 5
+[13:33:12] [RecvCropGiftItemSuccess] ItemId: 9202
+[13:33:12] [RecvCropGiftItemSuccess] Amount: 10
+[13:33:12] [RecvCropGiftItemSuccess] RemainingTime: 0 minutes
+[13:33:12] [RecvCropGiftItemSuccess] All items processed, unblocking send
+[13:33:12] [RecvCropGiftItemSuccess] ===== END PACKET 3936 =====
+[13:33:12] [RecvGiftShop] ===== PACKET 3935 CLIENT DEBUG =====
+[13:33:12] [RecvGiftShop] Count received from server: 8
+[13:33:12] [RecvGiftShop] sizeof(cItemData): 68 bytes
+[13:33:12] [RecvGiftShop] Expected bytes to read: 544 bytes (count * sizeof)
+[13:33:12] [RecvGiftShop] Item 1/8:
+[13:33:12] [RecvGiftShop]   m_nAll (raw): 0x0000A02A (41002)
+[13:33:12] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 41002
+[13:33:12] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 2
+[13:33:12] [RecvGiftShop]   m_nRate: 0
+[13:33:12] [RecvGiftShop]   m_nEndTime: 0x6905A9A8 (1761978792)
+[13:33:12] [RecvGiftShop] Item 2/8:
+[13:33:12] [RecvGiftShop]   m_nAll (raw): 0x00002628 (9768)
+[13:33:12] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 9768
+[13:33:12] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 2
+[13:33:12] [RecvGiftShop]   m_nRate: 0
+[13:33:12] [RecvGiftShop]   m_nEndTime: 0x6905A9A8 (1761978792)
+[13:33:12] [RecvGiftShop] Item 3/8:
+[13:33:12] [RecvGiftShop]   m_nAll (raw): 0x00002744 (10052)
+[13:33:12] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 10052
+[13:33:12] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 5
+[13:33:12] [RecvGiftShop]   m_nRate: 0
+[13:33:12] [RecvGiftShop]   m_nEndTime: 0x6905A9A8 (1761978792)
+[13:33:12] [RecvGiftShop] Item 4/8:
+[13:33:12] [RecvGiftShop]   m_nAll (raw): 0x00002745 (10053)
+[13:33:12] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 10053
+[13:33:12] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 5
+[13:33:12] [RecvGiftShop]   m_nRate: 0
+[13:33:12] [RecvGiftShop]   m_nEndTime: 0x6905A9A8 (1761978792)
+[13:33:12] [RecvGiftShop] Item 5/8:
+[13:33:12] [RecvGiftShop]   m_nAll (raw): 0x00001700 (5888)
+[13:33:12] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 5888
+[13:33:12] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 2
+[13:33:12] [RecvGiftShop]   m_nRate: 0
+[13:33:12] [RecvGiftShop]   m_nEndTime: 0x6905A9A8 (1761978792)
+[13:33:12] [RecvGiftShop] Item 6/8:
+[13:33:12] [RecvGiftShop]   m_nAll (raw): 0x0001274C (75596)
+[13:33:12] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 75596
+[13:33:12] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 2
+[13:33:12] [RecvGiftShop]   m_nRate: 0
+[13:33:12] [RecvGiftShop]   m_nEndTime: 0x6905A9A8 (1761978792)
+[13:33:12] [RecvGiftShop] Item 7/8:
+[13:33:12] [RecvGiftShop]   m_nAll (raw): 0x000115D0 (71120)
+[13:33:12] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 71120
+[13:33:12] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 10
+[13:33:12] [RecvGiftShop]   m_nRate: 0
+[13:33:12] [RecvGiftShop]   m_nEndTime: 0x6905A9A8 (1761978792)
+[13:33:12] [RecvGiftShop] Item 8/8:
+[13:33:12] [RecvGiftShop]   m_nAll (raw): 0x000115D1 (71121)
+[13:33:12] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 71121
+[13:33:12] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 10
+[13:33:12] [RecvGiftShop]   m_nRate: 0
+[13:33:12] [RecvGiftShop]   m_nEndTime: 0x6905A9A8 (1761978792)
+[13:33:12] [RecvGiftShop] Passing 8 items to ServerSync
+[13:33:12] [RecvGiftShop] ===== END PACKET 3935 CLIENT DEBUG =====
+[13:33:20] [Server_Reward] Receive All button clicked - sending bulk retrieve request
+[13:33:20] [Server_Reward] Gift storage has 9 items
+[13:33:20] [SendCropGiftItemAll] Sending Retrieve All request (packet 3936)
+[13:33:20] [SendCropGiftItemAll] withdrawType = 0 (bulk mode)
+[13:33:20] [SendCropGiftItemAll] Packet sent, waiting for server responses...
+[13:33:20] [Server_Reward] Bulk retrieve request sent successfully
+[13:33:20] [RecvCropGiftItemSuccess] ===== PACKET 3936 RECEIVED =====
+[13:33:20] [RecvCropGiftItemSuccess] GiftSlot: 0
+[13:33:20] [RecvCropGiftItemSuccess] InventorySlot: 6
+[13:33:20] [RecvCropGiftItemSuccess] ItemId: 41002
+[13:33:20] [RecvCropGiftItemSuccess] Amount: 2
+[13:33:20] [RecvCropGiftItemSuccess] RemainingTime: 0 minutes
+[13:33:20] [RecvCropGiftItemSuccess] All items processed, unblocking send
+[13:33:20] [RecvCropGiftItemSuccess] ===== END PACKET 3936 =====
+[13:33:20] [RecvCropGiftItemSuccess] ===== PACKET 3936 RECEIVED =====
+[13:33:20] [RecvCropGiftItemSuccess] GiftSlot: 1
+[13:33:20] [RecvCropGiftItemSuccess] InventorySlot: 7
+[13:33:20] [RecvCropGiftItemSuccess] ItemId: 9768
+[13:33:20] [RecvCropGiftItemSuccess] Amount: 2
+[13:33:20] [RecvCropGiftItemSuccess] RemainingTime: 0 minutes
+[13:33:20] [RecvCropGiftItemSuccess] All items processed, unblocking send
+[13:33:20] [RecvCropGiftItemSuccess] ===== END PACKET 3936 =====
+[13:33:20] [RecvCropGiftItemSuccess] ===== PACKET 3936 RECEIVED =====
+[13:33:20] [RecvCropGiftItemSuccess] GiftSlot: 2
+[13:33:20] [RecvCropGiftItemSuccess] InventorySlot: 8
+[13:33:20] [RecvCropGiftItemSuccess] ItemId: 10052
+[13:33:20] [RecvCropGiftItemSuccess] Amount: 5
+[13:33:20] [RecvCropGiftItemSuccess] RemainingTime: 0 minutes
+[13:33:20] [RecvCropGiftItemSuccess] All items processed, unblocking send
+[13:33:20] [RecvCropGiftItemSuccess] ===== END PACKET 3936 =====
+[13:33:20] [RecvCropGiftItemSuccess] ===== PACKET 3936 RECEIVED =====
+[13:33:20] [RecvCropGiftItemSuccess] GiftSlot: 3
+[13:33:20] [RecvCropGiftItemSuccess] InventorySlot: 9
+[13:33:20] [RecvCropGiftItemSuccess] ItemId: 10053
+[13:33:20] [RecvCropGiftItemSuccess] Amount: 5
+[13:33:20] [RecvCropGiftItemSuccess] RemainingTime: 0 minutes
+[13:33:20] [RecvCropGiftItemSuccess] All items processed, unblocking send
+[13:33:20] [RecvCropGiftItemSuccess] ===== END PACKET 3936 =====
+[13:33:20] [RecvCropGiftItemSuccess] ===== PACKET 3936 RECEIVED =====
+[13:33:20] [RecvCropGiftItemSuccess] GiftSlot: 4
+[13:33:20] [RecvCropGiftItemSuccess] InventorySlot: 10
+[13:33:20] [RecvCropGiftItemSuccess] ItemId: 5888
+[13:33:20] [RecvCropGiftItemSuccess] Amount: 2
+[13:33:20] [RecvCropGiftItemSuccess] RemainingTime: 0 minutes
+[13:33:20] [RecvCropGiftItemSuccess] All items processed, unblocking send
+[13:33:20] [RecvCropGiftItemSuccess] ===== END PACKET 3936 =====
+[13:33:20] [RecvCropGiftItemSuccess] ===== PACKET 3936 RECEIVED =====
+[13:33:20] [RecvCropGiftItemSuccess] GiftSlot: 5
+[13:33:20] [RecvCropGiftItemSuccess] InventorySlot: 11
+[13:33:20] [RecvCropGiftItemSuccess] ItemId: 75596
+[13:33:20] [RecvCropGiftItemSuccess] Amount: 2
+[13:33:20] [RecvCropGiftItemSuccess] RemainingTime: 0 minutes
+[13:33:20] [RecvCropGiftItemSuccess] All items processed, unblocking send
+[13:33:20] [RecvCropGiftItemSuccess] ===== END PACKET 3936 =====
+[13:33:20] [RecvCropGiftItemSuccess] ===== PACKET 3936 RECEIVED =====
+[13:33:20] [RecvCropGiftItemSuccess] GiftSlot: 6
+[13:33:20] [RecvCropGiftItemSuccess] InventorySlot: 12
+[13:33:20] [RecvCropGiftItemSuccess] ItemId: 71120
+[13:33:20] [RecvCropGiftItemSuccess] Amount: 10
+[13:33:20] [RecvCropGiftItemSuccess] RemainingTime: 0 minutes
+[13:33:20] [RecvCropGiftItemSuccess] All items processed, unblocking send
+[13:33:20] [RecvCropGiftItemSuccess] ===== END PACKET 3936 =====
+[13:33:20] [RecvCropGiftItemSuccess] ===== PACKET 3936 RECEIVED =====
+[13:33:20] [RecvCropGiftItemSuccess] GiftSlot: 7
+[13:33:20] [RecvCropGiftItemSuccess] InventorySlot: 13
+[13:33:20] [RecvCropGiftItemSuccess] ItemId: 71121
+[13:33:20] [RecvCropGiftItemSuccess] Amount: 10
+[13:33:20] [RecvCropGiftItemSuccess] RemainingTime: 0 minutes
+[13:33:20] [RecvCropGiftItemSuccess] All items processed, unblocking send
+[13:33:20] [RecvCropGiftItemSuccess] ===== END PACKET 3936 =====
+[13:33:20] [RecvGiftShop] ===== PACKET 3935 CLIENT DEBUG =====
+[13:33:20] [RecvGiftShop] Count received from server: 0
+[13:33:20] [RecvGiftShop] sizeof(cItemData): 68 bytes
+[13:33:20] [RecvGiftShop] Expected bytes to read: 0 bytes (count * sizeof)
+[13:33:20] [RecvGiftShop] Passing 0 items to ServerSync
+[13:33:20] [RecvGiftShop] ===== END PACKET 3935 CLIENT DEBUG =====
+[13:33:26] [Server_Reward] Receive All button clicked - sending bulk retrieve request
+[13:33:26] [Server_Reward] Gift storage has 9 items
+[13:33:26] [SendCropGiftItemAll] Sending Retrieve All request (packet 3936)
+[13:33:26] [SendCropGiftItemAll] withdrawType = 0 (bulk mode)
+[13:33:26] [SendCropGiftItemAll] Packet sent, waiting for server responses...
+[13:33:26] [Server_Reward] Bulk retrieve request sent successfully
+[13:33:26] [RecvGiftShop] ===== PACKET 3935 CLIENT DEBUG =====
+[13:33:26] [RecvGiftShop] Count received from server: 0
+[13:33:26] [RecvGiftShop] sizeof(cItemData): 68 bytes
+[13:33:26] [RecvGiftShop] Expected bytes to read: 0 bytes (count * sizeof)
+[13:33:26] [RecvGiftShop] Passing 0 items to ServerSync
+[13:33:26] [RecvGiftShop] ===== END PACKET 3935 CLIENT DEBUG =====
+[13:33:27] [RecvGiftShop] ===== PACKET 3935 CLIENT DEBUG =====
+[13:33:27] [RecvGiftShop] Count received from server: 0
+[13:33:27] [RecvGiftShop] sizeof(cItemData): 68 bytes
+[13:33:27] [RecvGiftShop] Expected bytes to read: 0 bytes (count * sizeof)
+[13:33:27] [RecvGiftShop] Passing 0 items to ServerSync
+[13:33:27] [RecvGiftShop] ===== END PACKET 3935 CLIENT DEBUG =====
+[13:36:31] [RecvGiftShop] ===== PACKET 3935 CLIENT DEBUG =====
+[13:36:31] [RecvGiftShop] Count received from server: 5
+[13:36:31] [RecvGiftShop] sizeof(cItemData): 68 bytes
+[13:36:31] [RecvGiftShop] Expected bytes to read: 340 bytes (count * sizeof)
+[13:36:31] [RecvGiftShop] Item 1/5:
+[13:36:31] [RecvGiftShop]   m_nAll (raw): 0x0000000A (10)
+[13:36:31] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 10
+[13:36:31] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 50
+[13:36:31] [RecvGiftShop]   m_nRate: 0
+[13:36:31] [RecvGiftShop]   m_nEndTime: 0x6905A9E5 (1761978853)
+[13:36:31] [RecvGiftShop] Item 2/5:
+[13:36:31] [RecvGiftShop]   m_nAll (raw): 0x000020BA (8378)
+[13:36:31] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 8378
+[13:36:31] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 1
+[13:36:31] [RecvGiftShop]   m_nRate: 0
+[13:36:31] [RecvGiftShop]   m_nEndTime: 0x6905AA28 (1761978920)
+[13:36:31] [RecvGiftShop] Item 3/5:
+[13:36:31] [RecvGiftShop]   m_nAll (raw): 0x000020BB (8379)
+[13:36:31] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 8379
+[13:36:31] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 1
+[13:36:31] [RecvGiftShop]   m_nRate: 0
+[13:36:31] [RecvGiftShop]   m_nEndTime: 0x6905AA42 (1761978946)
+[13:36:31] [RecvGiftShop] Item 4/5:
+[13:36:31] [RecvGiftShop]   m_nAll (raw): 0x000020BC (8380)
+[13:36:31] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 8380
+[13:36:31] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 1
+[13:36:31] [RecvGiftShop]   m_nRate: 0
+[13:36:31] [RecvGiftShop]   m_nEndTime: 0x6905AA55 (1761978965)
+[13:36:31] [RecvGiftShop] Item 5/5:
+[13:36:31] [RecvGiftShop]   m_nAll (raw): 0x000020BD (8381)
+[13:36:31] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 8381
+[13:36:31] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 1
+[13:36:31] [RecvGiftShop]   m_nRate: 0
+[13:36:31] [RecvGiftShop]   m_nEndTime: 0x6905AA6C (1761978988)
+[13:36:31] [RecvGiftShop] Passing 5 items to ServerSync
+[13:36:31] [RecvGiftShop] ===== END PACKET 3935 CLIENT DEBUG =====
+[13:36:36] [RecvCropGiftItemSuccess] ===== PACKET 3936 RECEIVED =====
+[13:36:36] [RecvCropGiftItemSuccess] GiftSlot: 0
+[13:36:36] [RecvCropGiftItemSuccess] InventorySlot: 4
+[13:36:36] [RecvCropGiftItemSuccess] ItemId: 10
+[13:36:36] [RecvCropGiftItemSuccess] Amount: 50
+[13:36:36] [RecvCropGiftItemSuccess] RemainingTime: 0 minutes
+[13:36:36] [RecvCropGiftItemSuccess] ===== END PACKET 3936 =====
+[13:36:36] [RecvGiftShop] ===== PACKET 3935 CLIENT DEBUG =====
+[13:36:36] [RecvGiftShop] Count received from server: 4
+[13:36:36] [RecvGiftShop] sizeof(cItemData): 68 bytes
+[13:36:36] [RecvGiftShop] Expected bytes to read: 272 bytes (count * sizeof)
+[13:36:36] [RecvGiftShop] Item 1/4:
+[13:36:36] [RecvGiftShop]   m_nAll (raw): 0x000020BA (8378)
+[13:36:36] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 8378
+[13:36:36] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 1
+[13:36:36] [RecvGiftShop]   m_nRate: 0
+[13:36:36] [RecvGiftShop]   m_nEndTime: 0x6905AA74 (1761978996)
+[13:36:36] [RecvGiftShop] Item 2/4:
+[13:36:36] [RecvGiftShop]   m_nAll (raw): 0x000020BB (8379)
+[13:36:36] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 8379
+[13:36:36] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 1
+[13:36:36] [RecvGiftShop]   m_nRate: 0
+[13:36:36] [RecvGiftShop]   m_nEndTime: 0x6905AA74 (1761978996)
+[13:36:36] [RecvGiftShop] Item 3/4:
+[13:36:36] [RecvGiftShop]   m_nAll (raw): 0x000020BC (8380)
+[13:36:36] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 8380
+[13:36:36] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 1
+[13:36:36] [RecvGiftShop]   m_nRate: 0
+[13:36:36] [RecvGiftShop]   m_nEndTime: 0x6905AA74 (1761978996)
+[13:36:36] [RecvGiftShop] Item 4/4:
+[13:36:36] [RecvGiftShop]   m_nAll (raw): 0x000020BD (8381)
+[13:36:36] [RecvGiftShop]   m_nType (ItemId, bits 0-16): 8381
+[13:36:36] [RecvGiftShop]   m_nCount (Amount, bits 17-31): 1
+[13:36:36] [RecvGiftShop]   m_nRate: 0
+[13:36:36] [RecvGiftShop]   m_nEndTime: 0x6905AA74 (1761978996)
+[13:36:36] [RecvGiftShop] Passing 4 items to ServerSync
+[13:36:36] [RecvGiftShop] ===== END PACKET 3935 CLIENT DEBUG =====
+[13:36:47] [Server_Reward] Receive All button clicked - sending bulk retrieve request
+[13:36:47] [Server_Reward] Gift storage has 5 items
+[13:36:47] [SendCropGiftItemAll] Sending Retrieve All request (packet 3936)
+[13:36:47] [SendCropGiftItemAll] withdrawType = 0 (bulk mode)
+[13:36:47] [SendCropGiftItemAll] Packet sent, waiting for server responses...
+[13:36:47] [Server_Reward] Bulk retrieve request sent successfully
+[13:36:47] [RecvCropGiftItemSuccess] ===== PACKET 3936 RECEIVED =====
+[13:36:47] [RecvCropGiftItemSuccess] GiftSlot: 0
+[13:36:47] [RecvCropGiftItemSuccess] InventorySlot: 14
+[13:36:47] [RecvCropGiftItemSuccess] ItemId: 8378
+[13:36:47] [RecvCropGiftItemSuccess] Amount: 1
+[13:36:47] [RecvCropGiftItemSuccess] RemainingTime: 0 minutes
+[13:36:47] [RecvCropGiftItemSuccess] ===== END PACKET 3936 =====
+[13:36:47] [RecvCropGiftItemSuccess] ===== PACKET 3936 RECEIVED =====
+[13:36:47] [RecvCropGiftItemSuccess] GiftSlot: 1
+[13:36:47] [RecvCropGiftItemSuccess] InventorySlot: 15
+[13:36:47] [RecvCropGiftItemSuccess] ItemId: 8379
+[13:36:47] [RecvCropGiftItemSuccess] Amount: 1
+[13:36:47] [RecvCropGiftItemSuccess] RemainingTime: 0 minutes
+[13:36:47] [RecvCropGiftItemSuccess] All items processed, unblocking send
+[13:36:47] [RecvCropGiftItemSuccess] ===== END PACKET 3936 =====
+[13:36:47] [RecvCropGiftItemSuccess] ===== PACKET 3936 RECEIVED =====
+[13:36:47] [RecvCropGiftItemSuccess] GiftSlot: 2
+[13:36:47] [RecvCropGiftItemSuccess] InventorySlot: 16
+[13:36:47] [RecvCropGiftItemSuccess] ItemId: 8380
+[13:36:47] [RecvCropGiftItemSuccess] Amount: 1
+[13:36:47] [RecvCropGiftItemSuccess] RemainingTime: 0 minutes
+[13:36:47] [RecvCropGiftItemSuccess] All items processed, unblocking send
+[13:36:47] [RecvCropGiftItemSuccess] ===== END PACKET 3936 =====
+[13:36:47] [RecvCropGiftItemSuccess] ===== PACKET 3936 RECEIVED =====
+[13:36:47] [RecvCropGiftItemSuccess] GiftSlot: 3
+[13:36:47] [RecvCropGiftItemSuccess] InventorySlot: 17
+[13:36:47] [RecvCropGiftItemSuccess] ItemId: 8381
+[13:36:47] [RecvCropGiftItemSuccess] Amount: 1
+[13:36:47] [RecvCropGiftItemSuccess] RemainingTime: 0 minutes
+[13:36:47] [RecvCropGiftItemSuccess] All items processed, unblocking send
+[13:36:47] [RecvCropGiftItemSuccess] ===== END PACKET 3936 =====
+[13:36:47] [RecvGiftShop] ===== PACKET 3935 CLIENT DEBUG =====
+[13:36:47] [RecvGiftShop] Count received from server: 0
+[13:36:47] [RecvGiftShop] sizeof(cItemData): 68 bytes
+[13:36:47] [RecvGiftShop] Expected bytes to read: 0 bytes (count * sizeof)
+[13:36:47] [RecvGiftShop] Passing 0 items to ServerSync
+[13:36:47] [RecvGiftShop] ===== END PACKET 3935 CLIENT DEBUG =====
+[13:45:08] Message loop finished
+[13:45:08] Exit message wParam: 0
+[13:45:09] Main game loop exited with code: 0
+[13:45:09] === WinMain Exiting Normally ===
+[13:45:09] Return Code: 0
+[13:45:09] === SHUTTING DOWN CRASH DETECTION ===
+[13:45:11] Crash detection shutdown complete
+
+=================================================
+Log Closed
+=================================================

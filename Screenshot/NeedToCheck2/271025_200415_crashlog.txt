@@ -1,0 +1,42 @@
+
+
+#################################################
+2025-10-27 20:04:15
+APPLICATION STARTED - CRASH DETECTION ACTIVE
+#################################################
+
+=================================================
+2025-10-27 20:13:17
+CRASH TYPE: VECTORED EXCEPTION HANDLER
+Exception Code: 0xC0000005
+Exception Address: 0x00822B67
+Stack Trace:
+  [00] cText::_ReadFTBmp + 0x57  at E:\Private Server\Digimon Master Online\ReClass.NET\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:1722
+  [01] cText::_FTBmpToFTData + 0x106  at E:\Private Server\Digimon Master Online\ReClass.NET\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:1312
+  [02] cText::_AllocData + 0xdf  at E:\Private Server\Digimon Master Online\ReClass.NET\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:1037
+  [03] cText::SetText + 0x197  at E:\Private Server\Digimon Master Online\ReClass.NET\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:956
+  [04] cMiniMap::LoadMiniMap + 0x484  at E:\Private Server\Digimon Master Online\ReClass.NET\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\MiniMap.cpp:327
+  [05] cData_PostLoad::PostLoad + 0x9d2  at E:\Private Server\Digimon Master Online\ReClass.NET\DProject_vs2022(1)\DProject_vs2022\DProject\Data_PostLoad.cpp:583
+  [06] Flow::CInGameFlow::OnResume + 0x7d  at E:\Private Server\Digimon Master Online\ReClass.NET\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\InGameFlow.cpp:108
+  [07] Flow::CFlowMgr::CMDUpdate + 0x576  at E:\Private Server\Digimon Master Online\ReClass.NET\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\FlowMgr.cpp:336
+  [08] App::CGameApp::OnIdle + 0x20  at E:\Private Server\Digimon Master Online\ReClass.NET\DProject_vs2022(1)\DProject_vs2022\DProject\App\GameApp.cpp:394
+  [09] App::CWin32App::Run + 0x103  at E:\Private Server\Digimon Master Online\ReClass.NET\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp:241
+  [10] wWinMain + 0xd40  at E:\Private Server\Digimon Master Online\ReClass.NET\DProject_vs2022(1)\DProject_vs2022\DProject\main.cpp:1071
+  [11] __scrt_common_main_seh + 0xfb  at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+  [12] BaseThreadInitThunk + 0x19
+  [13] RtlInitializeExceptionChain + 0x6b
+  [14] RtlGetAppContainerNamedObjectPath + 0x231
+=================================================
+
+=================================================
+2025-10-27 20:13:19
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGSEGV (Segmentation Fault) (11)
+=================================================
+
+=================================================
+2025-10-27 20:13:19
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGABRT (Abort) (22)
+=================================================
+

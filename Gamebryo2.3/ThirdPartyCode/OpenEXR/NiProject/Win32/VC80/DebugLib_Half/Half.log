@@ -1,0 +1,3 @@
+﻿cl : linha de comando  warning D9035: opção 'Gm' foi preterida e será removida em uma versão futura
+  half.cpp
+  Half.vcxproj -> E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\NiProject\Win32\VC80\DebugLib_Half\Half.lib

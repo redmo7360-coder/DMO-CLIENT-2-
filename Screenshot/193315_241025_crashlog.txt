@@ -1,0 +1,43 @@
+
+
+#################################################
+2025-10-24 19:33:15
+APPLICATION STARTED - CRASH DETECTION ACTIVE
+#################################################
+
+=================================================
+2025-10-24 19:38:16
+CRASH TYPE: VECTORED EXCEPTION HANDLER
+Exception Code: 0xC0000005
+Exception Address: 0x0081FFE3
+Stack Trace:
+  [00] ft_validator_init + 0x3863
+  [01] ft_validator_init + 0x3cb7
+  [02] ft_validator_init + 0xdd4
+  [03] ft_validator_init + 0x48f8
+  [04] ft_validator_init + 0x4edf
+  [05] ft_validator_init + 0xa7b
+  [06] FT_Load_Glyph + 0x13e
+  [07] SafeFT_Load_Glyph + 0x4f  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:31
+  [08] cText::GetCharWidthW + 0x25  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\Text.cpp:691
+  [09] cStringAnalysis::Cut + 0x3af  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\base\StringAnalysis.cpp:966
+  [10] cToolTip_Right::SetRightTooltip + 0x9c4  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_RightBottom.cpp:220
+  [11] CCharResMng::_UpdateMouseOnObject + 0x114  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\CharResMng.cpp:288
+  [12] CMngCollector::Update + 0x54d  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\MngCollector.cpp:474
+  [13] Flow::CInGameFlow::UpdateFrame + 0xb0  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\InGameFlow.cpp:250
+  [14] Flow::CFlow::DrawFrame + 0x8  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\Flow.cpp:196
+  [15] App::CGameApp::OnIdle + 0xe0  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\GameApp.cpp:394
+  [16] App::CWin32App::Run + 0x103  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp:241
+  [17] wWinMain + 0xd40  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\main.cpp:1068
+  [18] __scrt_common_main_seh + 0xfb  at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+  [19] BaseThreadInitThunk + 0x19
+  [20] RtlInitializeExceptionChain + 0x6b
+  [21] RtlGetAppContainerNamedObjectPath + 0x231
+=================================================
+
+
+#################################################
+2025-10-24 19:38:38
+APPLICATION SHUTDOWN - NORMAL EXIT
+#################################################
+

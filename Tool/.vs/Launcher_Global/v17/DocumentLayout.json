@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Private Server\\Digimon Master Online\\Scratch Client\\DProject_vs2022(1)\\DProject_vs2022\\Tool\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1216860D-9AF4-4FB3-92BE-2AE1B8FE1442}|Launcher_Global\\AutoUpgrade.vcxproj|E:\\Private Server\\Digimon Master Online\\Scratch Client\\DProject_vs2022(1)\\DProject_vs2022\\Tool\\Launcher_Global\\Thread_Data.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1216860D-9AF4-4FB3-92BE-2AE1B8FE1442}|Launcher_Global\\AutoUpgrade.vcxproj|solutionrelative:Launcher_Global\\Thread_Data.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1216860D-9AF4-4FB3-92BE-2AE1B8FE1442}|Launcher_Global\\AutoUpgrade.vcxproj|E:\\Private Server\\Digimon Master Online\\Scratch Client\\DProject_vs2022(1)\\DProject_vs2022\\Tool\\Launcher_Global\\ThreadMng.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1216860D-9AF4-4FB3-92BE-2AE1B8FE1442}|Launcher_Global\\AutoUpgrade.vcxproj|solutionrelative:Launcher_Global\\ThreadMng.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1216860D-9AF4-4FB3-92BE-2AE1B8FE1442}|Launcher_Global\\AutoUpgrade.vcxproj|E:\\Private Server\\Digimon Master Online\\Scratch Client\\DProject_vs2022(1)\\DProject_vs2022\\Tool\\Launcher_Global\\AUD_Pack.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1216860D-9AF4-4FB3-92BE-2AE1B8FE1442}|Launcher_Global\\AutoUpgrade.vcxproj|solutionrelative:Launcher_Global\\AUD_Pack.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Thread_Data.cpp",
+              "DocumentMoniker": "E:\\Private Server\\Digimon Master Online\\Scratch Client\\DProject_vs2022(1)\\DProject_vs2022\\Tool\\Launcher_Global\\Thread_Data.cpp",
+              "RelativeDocumentMoniker": "Launcher_Global\\Thread_Data.cpp",
+              "ToolTip": "E:\\Private Server\\Digimon Master Online\\Scratch Client\\DProject_vs2022(1)\\DProject_vs2022\\Tool\\Launcher_Global\\Thread_Data.cpp",
+              "RelativeToolTip": "Launcher_Global\\Thread_Data.cpp",
+              "ViewState": "AgIAADcCAAAAAAAAAAAwwC4BAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-25T16:02:08.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ThreadMng.cpp",
+              "DocumentMoniker": "E:\\Private Server\\Digimon Master Online\\Scratch Client\\DProject_vs2022(1)\\DProject_vs2022\\Tool\\Launcher_Global\\ThreadMng.cpp",
+              "RelativeDocumentMoniker": "Launcher_Global\\ThreadMng.cpp",
+              "ToolTip": "E:\\Private Server\\Digimon Master Online\\Scratch Client\\DProject_vs2022(1)\\DProject_vs2022\\Tool\\Launcher_Global\\ThreadMng.cpp",
+              "RelativeToolTip": "Launcher_Global\\ThreadMng.cpp",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-25T16:00:35.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AUD_Pack.cpp",
+              "DocumentMoniker": "E:\\Private Server\\Digimon Master Online\\Scratch Client\\DProject_vs2022(1)\\DProject_vs2022\\Tool\\Launcher_Global\\AUD_Pack.cpp",
+              "RelativeDocumentMoniker": "Launcher_Global\\AUD_Pack.cpp",
+              "ToolTip": "E:\\Private Server\\Digimon Master Online\\Scratch Client\\DProject_vs2022(1)\\DProject_vs2022\\Tool\\Launcher_Global\\AUD_Pack.cpp",
+              "RelativeToolTip": "Launcher_Global\\AUD_Pack.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-25T15:57:07.688Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+﻿  stdafx.cpp
+  CsEvent.cpp
+  CsKernelGlobal.cpp
+  CsMutex.cpp
+  CsSemaphore.cpp
+  CsThreadManager.cpp
+  CsWaitableCollection.cpp
+  CFBackgroundJobProcessor.cpp
+  CFJobQueueEx.cpp
+  CFMonitor.cpp
+  CFReadWriteLock.cpp
+  CFReferenceCountEvent.cpp
+  CsThread.vcxproj -> D:\DProject_vs2022(1)\DProject_vs2022\Build\Lib\Release\CsThread.lib

@@ -1,0 +1,14 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(524,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+  json_reader.cpp
+  json_value.cpp
+  json_writer.cpp
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\JsonLib\Include\value.h(528,14): warning C4309: 'initializing': truncation of constant value
+  (compiling source file '../JsonLib/json_reader.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\JsonLib\Include\value.h(528,14): warning C4309: 'initializing': truncation of constant value
+  (compiling source file '../JsonLib/json_writer.cpp')
+  
+E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\LibProj\JsonLib\Include\value.h(528,14): warning C4309: 'initializing': truncation of constant value
+  (compiling source file '../JsonLib/json_value.cpp')
+  
+  lib_json.vcxproj -> C:\rzstuff\DProject_vs2022\LibProj\JsonLib\Lib\lib_json_mt.lib

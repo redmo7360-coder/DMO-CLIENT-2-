@@ -1,0 +1,22 @@
+﻿  stdafx.cpp
+  CsFilePackSystem.cpp
+  CriticalsectionUtil.cpp
+  CsFileHash.cpp
+  CsFilePack.cpp
+  FPHeader.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFilePack\CsFileHash.cpp(137,47): warning C4244: 'argument': conversion from 'uint64_t' to 'const unsigned int', possible loss of data
+  (compiling source file '/CsFileHash.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFilePack\CsFileHash.cpp(142,46): warning C4244: 'argument': conversion from 'uint64_t' to 'const unsigned int', possible loss of data
+  (compiling source file '/CsFileHash.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFilePack\CsFileHash.cpp(145,60): warning C4244: 'argument': conversion from 'uint64_t' to 'const unsigned int', possible loss of data
+  (compiling source file '/CsFileHash.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFilePack\CsFileHash.cpp(147,62): warning C4244: 'argument': conversion from 'uint64_t' to 'const unsigned int', possible loss of data
+  (compiling source file '/CsFileHash.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFilePack\CsFileHash.cpp(161,39): warning C4244: 'argument': conversion from 'uint64_t' to 'const unsigned int', possible loss of data
+  (compiling source file '/CsFileHash.cpp')
+  
+  CsFilePack.vcxproj -> C:\rzstuff\DProject_vs2022\Build\Lib\Debug\CsFilePack_d.lib

@@ -1,0 +1,1 @@
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\OpenEXR\NiProject\Win32\VC80\DebugLib_IlmImf\IlmImf.lib

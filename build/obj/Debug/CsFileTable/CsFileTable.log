@@ -1,0 +1,206 @@
+﻿  stdafx.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFunc\MemPool.h(121,52): warning C5037: 'CsMemPool<T>::Init': an out-of-line definition of a member of a class template cannot have default arguments
+  (compiling source file 'stdafx.cpp')
+  
+  FileTableMng.cpp
+  nsCsFileTable.cpp
+  Quest.cpp
+  QuestMng.cpp
+  QuestPreRequire.cpp
+  QuestPreRequireGroup.cpp
+  QuestCompRequire.cpp
+  QuestCompRequireGroup.cpp
+  QuestRequite.cpp
+  QuestRequiteGroup.cpp
+  QuestApplyRequite.cpp
+  QuestApplyRequiteGroup.cpp
+  Digimon.cpp
+  DigimonMng.cpp
+  nsCsDigimonTable.cpp
+  Monster.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\QuestMng.cpp(105,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/QuestMng.cpp')
+  
+  MonsterMng.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\MonsterMng.cpp(136,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/MonsterMng.cpp')
+  
+  MapMng.cpp
+  nsCsMapTable.cpp
+  MapNpcGroup.cpp
+  MapNpcMng.cpp
+  MapStart.cpp
+  MapStartGroup.cpp
+  MapStartMng.cpp
+  MapList.cpp
+  MapListMng.cpp
+  MapPortal.cpp
+  MapPortalGroup.cpp
+  MapPortalMng.cpp
+  MapMonster.cpp
+  MapMonsterGroup.cpp
+  MapMonsterMng.cpp
+  MapRegion.cpp
+  MapRegionGroup.cpp
+  MapRegionMng.cpp
+  MapResurrection.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\MapRegionMng.cpp(102,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/MapRegionMng.cpp')
+  
+  MapResurrectionGroup.cpp
+  MapResurrectionMng.cpp
+  MapCharLight.cpp
+  MapCharLightGroup.cpp
+  MapCharLightMng.cpp
+  Weather.cpp
+  WeatherGroup.cpp
+  WeatherMng.cpp
+  MapTableObj.cpp
+  MapTableObjGroup.cpp
+  MapTableObjMng.cpp
+  MapObject.cpp
+  MapObjectGroup.cpp
+  MapObjectMng.cpp
+  Npc.cpp
+  NpcExtra.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\MapObjectMng.cpp(119,39): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/MapObjectMng.cpp')
+  
+  NpcGroup.cpp
+  NpcMng.cpp
+  NpcType.cpp
+  Skill.cpp
+  SkillMng.cpp
+  NatureMng.cpp
+  DigimonEvolveInfo.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\SkillMng.cpp(221,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/SkillMng.cpp')
+  
+  DigimonEvolveObj.cpp
+  CUID.cpp
+  CUID_Chat.cpp
+  CUIDMng.cpp
+  BasicExcel.cpp
+  cExcel.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\CUIDMng.cpp(147,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/CUIDMng.cpp')
+  
+  TalkMng.cpp
+  TalkMng_Digimon.cpp
+  TalkMng_Event.cpp
+  TalkMng_Message.cpp
+  TalkMng_Tip.cpp
+  TalkMng_Tutorial.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\TalkMng_Digimon.cpp(46,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/TalkMng_Digimon.cpp')
+  
+  Talk_Digimon.cpp
+  TacticsMng.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\TalkMng_Tip.cpp(50,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/TalkMng_Tip.cpp')
+  
+  WorldMap.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\TalkMng_Tip.cpp(222,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/TalkMng_Tip.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\TalkMng_Event.cpp(42,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/TalkMng_Event.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\TalkMng_Message.cpp(49,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/TalkMng_Message.cpp')
+  
+  WorldMapMng.cpp
+  TamerMng.cpp
+  __StringChange.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\TacticsMng.cpp(171,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/TacticsMng.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\WorldMapMng.cpp(144,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/WorldMapMng.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\TamerMng.cpp(104,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/TamerMng.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\TamerMng.cpp(231,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/TamerMng.cpp')
+  
+  Item.cpp
+  ItemMng.cpp
+  ItemProductionTable.cpp
+  ItemTap.cpp
+  nsCsItemTable.cpp
+  XAI_Item_Data.cpp
+  LocalizingMng.cpp
+  Help.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\ItemMng.cpp(417,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/ItemMng.cpp')
+  
+  HelpMng.cpp
+  MoveObject.cpp
+  MoveObject_Act.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\ItemMng.cpp(760,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/ItemMng.cpp')
+  
+  MoveObjectMng.cpp
+  TotalExcel.cpp
+  TotalExcelMng.cpp
+  CashShop.cpp
+  CashShopMng.cpp
+  Event.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\Event.cpp(96,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/Event.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\Event.cpp(193,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/Event.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\Event.cpp(271,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/Event.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\Event.cpp(337,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/Event.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\Event.cpp(396,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/Event.cpp')
+  
+  AddExp.cpp
+  AchieveMng.cpp
+  SceneData.cpp
+  SceneDataMng.cpp
+  CsGotchaMng.cpp
+  RewardMng.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\SceneDataMng.cpp(75,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/SceneDataMng.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\SceneDataMng.cpp(139,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/SceneDataMng.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\SceneDataMng.cpp(186,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/SceneDataMng.cpp')
+  
+  Master_CardMng.cpp
+  BuffMng.cpp
+  Base.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\BuffMng.cpp(62,10): warning C4101: 'wBuffer_Temp': unreferenced local variable
+  (compiling source file '/BuffMng.cpp')
+  
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\BuffMng.cpp(61,10): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/BuffMng.cpp')
+  
+  BaseMng.cpp
+  BattleTableMng.cpp
+  ServerRelocateTable.cpp
+  CharacterCreateListInfo.cpp
+  UI_Text.cpp
+  InfiniteWarManager.cpp
+  DigimonParcelManager.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\BaseMng.cpp(859,12): warning C4101: 'wBuffer': unreferenced local variable
+  (compiling source file '/BaseMng.cpp')
+  
+  ExtraEvolutionTable.cpp
+  EffectMng.cpp
+  TimeChargeMng.cpp
+C:\rzstuff\DProject_vs2022\LibProj\CsFileTable\TimeChargeMng.cpp(473,13): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/TimeChargeMng.cpp')
+  
+  CDigimonEvolution.cpp
+  CsFileTable.vcxproj -> C:\rzstuff\DProject_vs2022\Build\Lib\Debug\CsFileTable.lib

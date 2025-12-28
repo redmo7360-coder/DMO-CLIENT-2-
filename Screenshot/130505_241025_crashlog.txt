@@ -1,0 +1,48 @@
+
+
+#################################################
+2025-10-24 13:05:05
+APPLICATION STARTED - CRASH DETECTION ACTIVE
+#################################################
+
+=================================================
+2025-10-24 13:05:32
+CRASH TYPE: PURE VIRTUAL FUNCTION CALL
+Stack Trace:
+  [00] WriteCrashLog + 0x12b  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\main.cpp:223
+  [01] PureCallHandler + 0x15  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\main.cpp:323
+  [02] purecall + 0x16
+  [03] asio::detail::win_iocp_socket_connect_op<`cClient::Connect'::`2'::<lambda_1>,asio::any_io_executor>::do_complete + 0x1ce  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\detail\win_iocp_socket_connect_op.hpp:118
+  [04] asio::detail::win_iocp_io_context::do_one + 0x3db  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\detail\impl\win_iocp_io_context.ipp:473
+  [05] asio::detail::win_iocp_io_context::run + 0x108  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\detail\impl\win_iocp_io_context.ipp:203
+  [06] asio::io_context::run + 0x28  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\asio\impl\io_context.ipp:63
+  [07] std::thread::_Invoke<std::tuple<`cClient::Run'::`2'::<lambda_1> >,0> + 0x27  at C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\thread:61
+  [08] isgraph + 0x21b
+  [09] BaseThreadInitThunk + 0x19
+  [10] RtlInitializeExceptionChain + 0x6b
+  [11] RtlGetAppContainerNamedObjectPath + 0x231
+=================================================
+
+=================================================
+2025-10-24 13:05:32
+CRASH TYPE: C++ TERMINATE HANDLER (uncaught exception)
+Stack Trace:
+  [00] WriteCrashLog + 0x12b  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\main.cpp:223
+  [01] TerminateHandler + 0x15  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\main.cpp:295
+  [02] terminate + 0x26
+  [03] cClient::~cClient + 0xb3  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\nlib\client.cpp:119
+  [04] net::exit + 0x209  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\network\cNetwork.cpp:411
+  [05] App::CWin32App::Run + 0x1ab  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp:261
+  [06] wWinMain + 0xd40  at E:\Private Server\Digimon Master Online\Scratch Client\DProject_vs2022(1)\DProject_vs2022\DProject\main.cpp:1068
+  [07] __scrt_common_main_seh + 0xfb  at D:\a\_work\1\s\src\vctools\crt\vcstartup\src\startup\exe_common.inl:288
+  [08] BaseThreadInitThunk + 0x19
+  [09] RtlInitializeExceptionChain + 0x6b
+  [10] RtlGetAppContainerNamedObjectPath + 0x231
+=================================================
+
+=================================================
+2025-10-24 13:05:34
+CRASH TYPE: SIGNAL HANDLER
+Signal: SIGABRT (Abort) (22)
+=================================================
+

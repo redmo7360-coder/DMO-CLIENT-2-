@@ -1,0 +1,7 @@
+﻿  json_reader.cpp
+  json_value.cpp
+  json_writer.cpp
+D:\Github\DProject_vs2022\LibProj\JsonLib\Include\value.h(528,14): warning C4309: 'inicializando': truncamento de valor constante (compilando arquivo de origem json_reader.cpp)
+D:\Github\DProject_vs2022\LibProj\JsonLib\Include\value.h(528,14): warning C4309: 'inicializando': truncamento de valor constante (compilando arquivo de origem json_writer.cpp)
+D:\Github\DProject_vs2022\LibProj\JsonLib\Include\value.h(528,14): warning C4309: 'inicializando': truncamento de valor constante (compilando arquivo de origem json_value.cpp)
+  lib_json.vcxproj -> D:\Github\DProject_vs2022\LibProj\JsonLib\Lib\lib_json_mt.lib

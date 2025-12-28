@@ -1,0 +1,1 @@
+E:\Github\DProject_vs2022\Gamebryo2.3\ThirdPartyCode\ZLib\NiProject\Win32\VC80\Lib\zlib.lib
