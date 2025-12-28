@@ -174,8 +174,10 @@ namespace App
 		}
 		else
 		{
+			// Channel konumu: (714, 2), boyut: 128x28
+			m_sessionTimer.SetChannelInfo(714, 2, 128, 28);
 			m_sessionTimer.Start();
-			m_sessionTimer.Reposition(m_hWnd); // hemen uygun yere taşı
+			m_sessionTimer.Reposition(m_hWnd);  // Channel'ın soluna taşı
 		}
 
 		DXVersionChecker versionChecker;

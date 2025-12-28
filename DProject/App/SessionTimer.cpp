@@ -220,6 +220,14 @@ void CSessionTimer::RefreshWindow()
     }
 }
 
+void CSessionTimer::SetChannelInfo(int channelX, int channelY, int channelWidth, int channelHeight)
+{
+    m_channelX = channelX;
+    m_channelY = channelY;
+    m_channelWidth = channelWidth;
+    m_channelHeight = channelHeight;
+}
+
 void CSessionTimer::Reposition(HWND hParent)
 {
     if (!hParent || !m_hWnd) return;
@@ -227,14 +235,16 @@ void CSessionTimer::Reposition(HWND hParent)
     RECT rcClient;
     ::GetClientRect(hParent, &rcClient);
 
-    // Margins - tweak these to place exactly where your red mark is
-    const int marginRight = 20; // distance from right edge
-    const int marginTop = 8;  // distance from top edge
+    // Channel'ın solunda konumlandır
+    // Channel sağ üst köşede (714, 2) konumunda olduğu için
+    const int marginBetween = 5;  // Channel ile SessionTimer arasında boşluk
 
-    int newX = rcClient.right - kWidth - marginRight;
-    int newY = marginTop;
+    int newX = m_channelX - kWidth - marginBetween;  // Channel'ın soluna yerleştir
+    int newY = m_channelY;  // Channel ile aynı Y koordinatında
 
-    // If the parent uses non-zero window border, call ClientToScreen / ScreenToClient as needed.
-    // For child window coordinates, CreateWindowEx uses parent client coordinates, so SetWindowPos uses that too.
+    // Ekran sınırlarını kontrol et
+    if (newX < 0) newX = 0;
+    if (newY < 0) newY = 0;
+
     ::SetWindowPos(m_hWnd, HWND_TOP, newX, newY, kWidth, kHeight, SWP_NOACTIVATE | SWP_SHOWWINDOW);
 }

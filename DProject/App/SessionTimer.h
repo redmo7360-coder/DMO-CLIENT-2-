@@ -23,8 +23,11 @@ public:
     HWND GetWindowHandle() const { return m_hWnd; }
     bool IsActive() const { return m_isActive; }
 
-    // Reposition the timer relative to parent client area (e.g. top-right)
+    // Reposition the timer relative to parent client area (beside channel)
     void Reposition(HWND hParent);
+
+    // Channel window positioning info
+    void SetChannelInfo(int channelX, int channelY, int channelWidth, int channelHeight);
 
 private:
     static const TCHAR* m_lpszClassName;
@@ -37,9 +40,15 @@ private:
     time_t  m_startTime;
     bool    m_isActive;
 
-    // size (you can tweak)
+    // size
     static const int kWidth = 200;
     static const int kHeight = 90;
+
+    // Channel positioning for layout
+    int m_channelX = 714;
+    int m_channelY = 2;
+    int m_channelWidth = 128;
+    int m_channelHeight = 28;
 
 private:
     static LRESULT CALLBACK WndProc(HWND hWnd, UINT uMsg, WPARAM wParam, LPARAM lParam);
@@ -47,5 +56,5 @@ private:
 
     void OnPaint(HWND hWnd);
     void OnTimer(HWND hWnd);
-    void RefreshWindow(); // avoid name clash with ::UpdateWindow
+    void RefreshWindow(); // avoid name clash with :: UpdateWindow
 };

@@ -1,6 +1,1413 @@
 ﻿C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(523,5): warning MSB8004: Intermediate Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Intermediate Directory.
 cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+  stdafx.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsThread\stdafx.h(12,9): warning C4005: 'WIN32_LEAN_AND_MEAN': macro redefinition
+  (compiling source file 'stdafx.cpp')
+      D:\DProject_vs2022(1)\DProject_vs2022\nlib\base.h(16,9):
+      see previous definition of 'WIN32_LEAN_AND_MEAN'
+  
+D:\DProject_vs2022(1)\DProject_vs2022\LibProj\CsFunc\MemPool.h(121,52): warning C5037: 'CsMemPool<T>::Init': an out-of-line definition of a member of a class template cannot have default arguments
+  (compiling source file 'stdafx.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\common_vs2022\Protocol\DigimonTranscendence_Define.h(49,14): warning C4244: 'return': conversion from 'float' to 'n8', possible loss of data
+  (compiling source file 'stdafx.cpp')
+  
+cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+cl : command line  warning D9030: '/Gm' is incompatible with multiprocessing; ignoring /MP switch
+  cSyncData.cpp
+  cMngName.cpp
+  cCliGateSend.cpp
+  cCliGateReceive.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGateReceive.cpp(31,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/network/cCliGateReceive.cpp')
+  
+  cCliGate.cpp
+  cCliGameTrade.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameTrade.cpp(532,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/network/cCliGameTrade.cpp')
+  
+  cCliGameSync.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameSync.cpp(1413,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/network/cCliGameSync.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameSync.cpp(1413,33): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/network/cCliGameSync.cpp')
+  
+  cCliGameSkill.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameSkill.cpp(745,17): warning C4244: 'initializing': conversion from 'n4' to 'float', possible loss of data
+  (compiling source file '/network/cCliGameSkill.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameSkill.cpp(746,17): warning C4244: 'initializing': conversion from 'n4' to 'float', possible loss of data
+  (compiling source file '/network/cCliGameSkill.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameSkill.cpp(1566,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/network/cCliGameSkill.cpp')
+  
+  cCliGameShop.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameShop.cpp(235,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/network/cCliGameShop.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameShop.cpp(605,39): warning C4267: '=': conversion from 'size_t' to 'n1', possible loss of data
+  (compiling source file '/network/cCliGameShop.cpp')
+  
+  cCliGameSend.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameSend.cpp(74,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/network/cCliGameSend.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameSend.cpp(1630,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/network/cCliGameSend.cpp')
+  
+C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\xutility(4813,18): warning C4244: '=': conversion from 'wchar_t' to 'char', possible loss of data
+  (compiling source file '/network/cCliGameSend.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\xutility(4813,18):
+      the template instantiation context (the oldest one first) is
+          D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameSend.cpp(412,12):
+          see reference to function template instantiation 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string<std::_String_iterator<std::_String_val<std::_Simple_types<_Elem>>>,0>(_Iter,_Iter,const _Alloc &)' being compiled
+          with
+          [
+              _Elem=wchar_t,
+              _Iter=std::_String_iterator<std::_String_val<std::_Simple_types<wchar_t>>>,
+              _Alloc=std::allocator<char>
+          ]
+              D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameSend.cpp(412,12):
+              see the first reference to 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string' in 'cCliGame::SendMsgShout'
+          C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\xstring(812,17):
+          see reference to function template instantiation 'void std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct_from_iter<wchar_t*,wchar_t*,_Size_type>(_Iter,const _Sent,_Size)' being compiled
+          with
+          [
+              _Size_type=unsigned int,
+              _Iter=wchar_t *,
+              _Sent=wchar_t *,
+              _Size=unsigned int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\xstring(968,18):
+          see reference to function template instantiation '_OutIt *std::_Copy_n_unchecked4<wchar_t*,_Size,char*>(_InIt,_SizeTy,_OutIt)' being compiled
+          with
+          [
+              _OutIt=char *,
+              _Size=unsigned int,
+              _InIt=wchar_t *,
+              _SizeTy=unsigned int
+          ]
+  
+  cCliGameReceive.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameReceive.cpp(1474,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/network/cCliGameReceive.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameReceive.cpp(5556,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/network/cCliGameReceive.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameReceive.cpp(5606,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/network/cCliGameReceive.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameReceive.cpp(9508,16): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/network/cCliGameReceive.cpp')
+  
+  cCliGameQuest.cpp
+  cCliGameParty.cpp
+  cCliGamePCBang.cpp
+  cCliGameItem.cpp
+  cCliGameInsMap.cpp
+  cCliGameInchant.cpp
+  cCliGameGuild.cpp
+  cCliGameGM.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameGM.cpp(278,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/network/cCliGameGM.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameGM.cpp(614,25): warning C4477: 'swprintf_s' : format string '%d' requires an argument of type 'int', but variadic argument 1 has type 'n8'
+  (compiling source file '/network/cCliGameGM.cpp')
+      D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameGM.cpp(614,25):
+      consider using '%lld' in the format string
+      D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameGM.cpp(614,25):
+      consider using '%I64d' in the format string
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameGM.cpp(614,25): warning C4477: 'swprintf_s' : format string '%d' requires an argument of type 'int', but variadic argument 2 has type 'n8'
+  (compiling source file '/network/cCliGameGM.cpp')
+      D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameGM.cpp(614,25):
+      consider using '%lld' in the format string
+      D:\DProject_vs2022(1)\DProject_vs2022\DProject\network\cCliGameGM.cpp(614,25):
+      consider using '%I64d' in the format string
+  
+  cCliGameDebug.cpp
+  Compiling...
+  cCliGameBuff.cpp
+  cCliGameBattle.cpp
+  cCliGame.cpp
+  cCliAccountSend.cpp
+  cCliAccountReceive.cpp
+  cCliAccount.cpp
+  Client_nProtect.cpp
+  main.cpp
+  cSort.cpp
+  cCliGameEvent.cpp
+  TextureResource.cpp
+  TextureMng.cpp
+  ResourceMng.cpp
+  _Lan_English.cpp
+  _LanConvert.cpp
+  StringAnalysis.cpp
+  String.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\base\String.cpp(1842,31): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/base/String.cpp')
+  
+  SpriteAni.cpp
+  RadioButton.cpp
+  ProgressBar.cpp
+  Compiling...
+  PopUp.cpp
+  _GameIF.cpp
+  _BaseWindow.cpp
+  ZoneMap.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(222,55): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(228,104): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(926,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(926,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1057,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1057,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1151,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1151,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1165,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1165,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1649,48): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ZoneMap.cpp(1650,48): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/ZoneMap.cpp')
+  
+  WebWin.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\WebWin.cpp(26,2): warning C4065: switch statement contains 'default' but no 'case' labels
+  (compiling source file '/_Interface/Game/WebWin.cpp')
+  
+  WebControl.cpp
+  Weather.cpp
+  Warehouse.cpp
+  WareHouseContents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\WareHouseContents.cpp(191,17): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/WareHouseContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\WareHouseContents.cpp(210,17): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/WareHouseContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\WareHouseContents.cpp(345,14): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/WareHouseContents.cpp')
+  
+  UnionStoreContents.cpp
+  UnionStore.cpp
+  Tutorial.cpp
+  Trade.cpp
+  Tooltip_Mng.cpp
+  ToolTip_WorldMap.cpp
+  ToolTip_Tactics.cpp
+  ToolTip_Stat.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(108,46): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(116,90): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(120,18): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(126,86): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(130,19): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(147,46): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(153,19): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(173,18): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(184,91): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(187,20): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(200,92): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(203,20): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(212,86): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(216,19): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(223,86): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(227,19): warning C4244: '+=': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(239,36): warning C4244: '=': conversion from 'float' to '_Ty2', possible loss of data
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(239,36): warning C4244:         with
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(239,36): warning C4244:         [
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(239,36): warning C4244:             _Ty2=__int64
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(239,36): warning C4244:         ]
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(243,36): warning C4244: '=': conversion from 'float' to '_Ty2', possible loss of data
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(243,36): warning C4244:         with
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(243,36): warning C4244:         [
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(243,36): warning C4244:             _Ty2=__int64
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(243,36): warning C4244:         ]
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(251,36): warning C4244: '=': conversion from 'float' to '_Ty2', possible loss of data
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(251,36): warning C4244:         with
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(251,36): warning C4244:         [
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(251,36): warning C4244:             _Ty2=__int64
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(251,36): warning C4244:         ]
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(255,36): warning C4244: '=': conversion from 'float' to '_Ty2', possible loss of data
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(255,36): warning C4244:         with
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(255,36): warning C4244:         [
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(255,36): warning C4244:             _Ty2=__int64
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(255,36): warning C4244:         ]
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(280,30): warning C4244: '+=': conversion from '_Ty2' to 'int', possible loss of data
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(280,30): warning C4244:         with
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(280,30): warning C4244:         [
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(280,30): warning C4244:             _Ty2=__int64
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(280,30): warning C4244:         ]
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Stat.cpp(312,17): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Stat.cpp')
+  
+  ToolTip_Skill.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Skill.cpp(784,60): warning C4244: 'argument': conversion from '__int64' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Skill.cpp')
+  
+  ToolTip_RightBottom.cpp
+  ToolTip_PlayTime.cpp
+  Compiling...
+  ToolTip_Party.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Party.cpp(9,59): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Party.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Party.cpp(21,53): warning C4244: 'argument': conversion from '__int64' to 'const int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Party.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Party.cpp(47,19): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Party.cpp')
+  
+  ToolTip_Item.cpp
+  ToolTip_GuildUpGrade.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_GuildUpGrade.cpp(100,74): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ToolTip_GuildUpGrade.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_GuildUpGrade.cpp(130,74): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ToolTip_GuildUpGrade.cpp')
+  
+  ToolTip_Evol.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Evol.cpp(145,35): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ToolTip_Evol.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Evol.cpp(596,78): warning C4244: 'argument': conversion from '__int64' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Evol.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Evol.cpp(598,65): warning C4244: 'argument': conversion from '__int64' to 'const DWORD', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Evol.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip_Evol.cpp(710,17): warning C4244: 'argument': conversion from '__int64' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip_Evol.cpp')
+  
+  ToolTip_Buff.cpp
+  ToolTip.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip.cpp(499,57): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip.cpp(2010,56): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip.cpp(2019,18): warning C4244: 'initializing': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip.cpp(2025,70): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip.cpp(2025,65): warning C4244: 'argument': conversion from '__int64' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ToolTip.cpp(3210,77): warning C4244: 'argument': conversion from '__int64' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/Game/ToolTip.cpp')
+  
+  Tip.cpp
+  ThanksGivingDay_Event.cpp
+  TargetWindow.cpp
+  TamerWindow.cpp
+  TalkBalloon.cpp
+  TacticsWindow.cpp
+  TacticsEnchant.cpp
+  SystemMsg.cpp
+  StoreContents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\StoreContents.cpp(1119,79): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/StoreContents.cpp')
+  
+  Store.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\Store.cpp(438,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/Store.cpp')
+  
+  SmallMap.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\SmallMap.cpp(535,44): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/SmallMap.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\SmallMap.cpp(535,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/SmallMap.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\SmallMap.cpp(549,44): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/SmallMap.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\SmallMap.cpp(549,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/SmallMap.cpp')
+  
+  Simplification.cpp
+  Shout.cpp
+  Server_Reward.cpp
+  Compiling...
+  Separate.cpp
+  SealMasterContents.cpp
+  SealMaster.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\SealMaster.cpp(554,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/SealMaster.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\SealMaster.cpp(626,63): warning C4305: 'argument': truncation from 'int' to 'bool'
+  (compiling source file '/_Interface/Game/SealMaster.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\SealMaster.cpp(707,63): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/SealMaster.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\SealMaster.cpp(707,47): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/SealMaster.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\SealMaster.cpp(805,36): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/SealMaster.cpp')
+  
+  ScreenOutUI.cpp
+  RewardPromotionUI.cpp
+  RewardMonthlyUI.cpp
+  RewardHotTimeUI.cpp
+  RewardEventUI.cpp
+  RewardDailyUI.cpp
+  RewardDailyCheckUI.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\RewardDailyCheckUI.cpp(200,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/RewardDailyCheckUI.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\RewardDailyCheckUI.cpp(254,14): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/RewardDailyCheckUI.cpp')
+  
+  RegionInfo.cpp
+  RankView.cpp
+  RaidRank.cpp
+  QuickSlot.cpp
+  QuickEvol.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\QuickEvol.cpp(240,102): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/QuickEvol.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\QuickEvol.cpp(989,17): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/QuickEvol.cpp')
+  
+  QuestList_Title.cpp
+  QuestList.cpp
+  QuestHelper.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\QuestHelper.cpp(289,11): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/QuestHelper.cpp')
+  
+  QuestFindWay.cpp
+  QuestDiscript.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\QuestDiscript.cpp(564,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/QuestDiscript.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\QuestDiscript.cpp(569,9): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/QuestDiscript.cpp')
+  
+  Compiling...
+  QuestComp.cpp
+  Publicity.cpp
+  Protect.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\Protect.cpp(263,41): warning C4244: 'argument': conversion from 'const int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/Protect.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\Protect.cpp(263,25): warning C4244: 'argument': conversion from 'const int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/Protect.cpp')
+  
+  PrintMsg.cpp
+  Popup_Party.cpp
+  PlayTime.cpp
+  PersonStoreContents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\PersonStoreContents.cpp(856,28): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/PersonStoreContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\PersonStoreContents.cpp(934,28): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/PersonStoreContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\PersonStoreContents.cpp(1220,25): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/PersonStoreContents.cpp')
+  
+  PersonStore.cpp
+  PcbangInven.cpp
+  Party_Contents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\Party_Contents.cpp(663,27): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  (compiling source file '/_Interface/Game/Party_Contents.cpp')
+  
+  PartyWindow.cpp
+  OptionUserGrade.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\OptionUserGrade.cpp(24,23): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/OptionUserGrade.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\OptionUserGrade.cpp(24,16): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/OptionUserGrade.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\OptionUserGrade.cpp(26,22): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/OptionUserGrade.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\OptionUserGrade.cpp(26,15): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/OptionUserGrade.cpp')
+  
+  OptionSound.cpp
+  OptionMacro.cpp
+  OptionInterface.cpp
+  OptionGraphic.cpp
+  OptionBase_Op.cpp
+  OptionBase.cpp
+  NpcFind.cpp
+  NewGotchaMachine.cpp
+  Compiling...
+  MyLooting.cpp
+  MoneySeparate.cpp
+  MoneyIF.cpp
+  MastersMatching.cpp
+  MapContents.cpp
+  MakeTacticsContents.cpp
+  MakeTactics.cpp
+  MainOption.cpp
+  MainDigimonWindow.cpp
+  MainBar.cpp
+  Mail_Button.cpp
+  Mail.cpp
+  Looting.cpp
+  Letter.cpp
+  LaunchBrowser.cpp
+  JumpBuster.cpp
+  ItemSeparate.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ItemSeparate.cpp(265,19): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemSeparate.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ItemSeparate.cpp(850,19): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemSeparate.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ItemSeparate.cpp(885,19): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemSeparate.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ItemSeparate.cpp(1320,13): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemSeparate.cpp')
+  
+  ItemRewardContents.cpp
+  ItemProduction_Contents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ItemProduction_Contents.cpp(322,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemProduction_Contents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ItemProduction_Contents.cpp(343,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemProduction_Contents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ItemProduction_Contents.cpp(365,23): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemProduction_Contents.cpp')
+  
+  ItemProductionShop.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ItemProductionShop.cpp(699,26): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/ItemProductionShop.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ItemProductionShop.cpp(718,26): warning C4244: 'initializing': conversion from 'u8' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/Game/ItemProductionShop.cpp')
+  
+  Compiling...
+  InventoryContents.cpp
+  Inventory.cpp
+  HpBar.cpp
+  HelpArrow.cpp
+  GuildSet.cpp
+  GuildMemo.cpp
+  GuildInfo.cpp
+  FriendList.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\FriendList.cpp(311,99): warning C4805: '==': unsafe mix of type 'int' and type 'bool' in operation
+  (compiling source file '/_Interface/Game/FriendList.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\FriendList.cpp(475,27): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/FriendList.cpp')
+  
+  Fade.cpp
+  ExpEvent.cpp
+  Event_Pinokimon.cpp
+  EventUIViewer.cpp
+  EventContents.cpp
+  EquipmentChargeQuick.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\EquipmentChargeQuick.cpp(381,19): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/EquipmentChargeQuick.cpp')
+  
+  EquipmentCharge.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\EquipmentCharge.cpp(301,74): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/EquipmentCharge.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\EquipmentCharge.cpp(301,59): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/EquipmentCharge.cpp')
+  
+  EquipSystemViewer.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\EquipSystemViewer.cpp(67,13): warning C4244: '*=': conversion from 'float' to 'LONG', possible loss of data
+  (compiling source file '/_Interface/Game/EquipSystemViewer.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\EquipSystemViewer.cpp(68,13): warning C4244: '*=': conversion from 'float' to 'LONG', possible loss of data
+  (compiling source file '/_Interface/Game/EquipSystemViewer.cpp')
+  
+  EquipSystemSubViewer.cpp
+  EquipSystemHelp.cpp
+  Encyclopedia_Statistics.cpp
+  EncyclopediaContents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\EncyclopediaContents.cpp(108,31): warning C4334: '<<': result of 32-bit shift implicitly converted to 64 bits (was 64-bit shift intended?)
+  (compiling source file '/_Interface/Game/EncyclopediaContents.cpp')
+  
+  Compiling...
+  Encyclopedia.cpp
+  EnchantOption.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\EnchantOption.cpp(213,79): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/EnchantOption.cpp')
+  
+  ElementManagement.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ElementManagement.cpp(149,52): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ElementManagement.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\ElementManagement.cpp(149,35): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/ElementManagement.cpp')
+  
+  ElementItem_Check.cpp
+  ElementItem_Attach.cpp
+  Division.cpp
+  DigiviceQuest.cpp
+  Digitama_Sell.cpp
+  Digitama_Scan.cpp
+  DigitamaContents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\DigitamaContents.cpp(625,24): warning C4244: '=': conversion from 'u8' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/DigitamaContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\DigitamaContents.cpp(632,13): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/DigitamaContents.cpp')
+  
+  Digimon_Boss.cpp
+  DigimonTranscendenceViewer.cpp
+  DigimonTranscendenceHelp.cpp
+  DigimonTalk.cpp
+  DigimonInfoViewer.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\DigimonInfoViewer.cpp(196,40): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/DigimonInfoViewer.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\DigimonInfoViewer.cpp(309,14): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/DigimonInfoViewer.cpp')
+  
+  DigimonIncubatorViewer.cpp
+  DigimonArchiveViewer.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\DigimonArchiveViewer.cpp(522,24): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/DigimonArchiveViewer.cpp')
+  
+  DigimonArchiveSubViewer.cpp
+  DataTradeSelect.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\DataTradeSelect.cpp(62,84): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/DataTradeSelect.cpp')
+  
+  DataTradeDigimonUpgrade.cpp
+  Compiling...
+  DataTradeDigimonScale.cpp
+  DataTradeDigimonEvolution.cpp
+  DataTradeContents.cpp
+  DataTradeCenter.cpp
+  DataTradeBase.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\DataTradeBase.cpp(1149,128): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/DataTradeBase.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\DataTradeBase.cpp(1150,109): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/DataTradeBase.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\DataTradeBase.cpp(1150,63): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Game/DataTradeBase.cpp')
+  
+  DamageMeter.cpp
+  DailyEventUI.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\DailyEventUI.cpp(145,18): warning C4244: 'initializing': conversion from 'unsigned int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/DailyEventUI.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\DailyEventUI.cpp(148,22): warning C4244: 'initializing': conversion from 'unsigned int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/DailyEventUI.cpp')
+  
+  CreateName.cpp
+  Community.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\Community.cpp(1811,7): warning C4060: switch statement contains no 'case' or 'default' labels
+  (compiling source file '/_Interface/Game/Community.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\Community.cpp(1789,13): warning C4101: 'szLink': unreferenced local variable
+  (compiling source file '/_Interface/Game/Community.cpp')
+  
+  ChatSystemWindow.cpp
+  ChatOption.cpp
+  ChatMainWindow.cpp
+  ChatContents.cpp
+  ChatBattleLogWindow.cpp
+  ChatBase.cpp
+  Channel.cpp
+  ChangeTamer.cpp
+  Centerbar.cpp
+  CashShopButton.cpp
+  Card_ReSeal.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\Card_ReSeal.cpp(403,14): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Game/Card_ReSeal.cpp')
+  
+  Compiling...
+  Card_Identify.cpp
+  CardEventContents.cpp
+  CardEvent.cpp
+  CapsuleEvol.cpp
+  BuffInfo.cpp
+  BaseLootingWindow.cpp
+  BGSprite.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Game\BGSprite.cpp(1192,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/Game/BGSprite.cpp')
+  
+  Alime.cpp
+  AchieveInfo.cpp
+  AchieveContents.cpp
+  Achieve.cpp
+  UI_TimerProgressBar.cpp
+  UI_ProgressBar.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\UI_ProgressBar.cpp(29,26): warning C4244: '=': conversion from 'LONG' to 'float', possible loss of data
+  (compiling source file '/_Interface/Base/UI_ProgressBar.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\UI_ProgressBar.cpp(217,58): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+  (compiling source file '/_Interface/Base/UI_ProgressBar.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\UI_ProgressBar.cpp(221,57): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+  (compiling source file '/_Interface/Base/UI_ProgressBar.cpp')
+  
+  TreeBox.cpp
+  Slider.cpp
+  ScriptUI.cpp
+  RenderTex.cpp
+  Number3DMng.cpp
+  ListBox.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\ListBox.cpp(712,25): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Base/ListBox.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\ListBox.cpp(1086,18): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Base/ListBox.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\ListBox.cpp(1225,24): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Base/ListBox.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\ListBox.cpp(1244,21): warning C4244: 'return': conversion from 'LONG' to 'float', possible loss of data
+  (compiling source file '/_Interface/Base/ListBox.cpp')
+  
+  GridListBox.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\GridListBox.cpp(907,25): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Base/GridListBox.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\GridListBox.cpp(1215,37): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/Base/GridListBox.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\GridListBox.cpp(1224,18): warning C4244: 'initializing': conversion from 'const LONG' to 'float', possible loss of data
+  (compiling source file '/_Interface/Base/GridListBox.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\GridListBox.cpp(1283,18): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/Base/GridListBox.cpp')
+  
+  Compiling...
+  FontCheck.cpp
+  Font.cpp
+  EditBox.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\EditBox.cpp(243,62): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Base/EditBox.cpp')
+  
+  ComboBox.cpp
+  Button.cpp
+  Billboard.cpp
+  AniButton.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\AniButton.cpp(285,34): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Base/AniButton.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\Base\AniButton.cpp(289,33): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/Base/AniButton.cpp')
+  
+  BarCodeManager.cpp
+  AdaptWareHouse.cpp
+  AdaptUnionStore.cpp
+  AdaptTutorialQuest.cpp
+  AdaptTrade.cpp
+  AdaptPartySystem.cpp
+  AdaptMainFrame.cpp
+  AdaptMacroProtectSystem.cpp
+  AdaptGotchaMachine.cpp
+  AdaptFriendShoutOut.cpp
+  AdaptEnchantOption.cpp
+  AdaptDigimonAchive.cpp
+  AdaptCommunity.cpp
+  Compiling...
+  AdaptCashshop.cpp
+  AdaptBattleSystem.cpp
+  VipSystemWindow.cpp
+  EvolutionStore_Window.cpp
+  EvolutionStore_PasswordUI.cpp
+  EvolutionStore_OverlapSeletUI.cpp
+  NewCashshopWebViewer.cpp
+  NewCashshopViewer.cpp
+  NewCashshopStorageViewer.cpp
+  NewCashshopSeliingItemViewer.cpp
+  NewCashshopPurchaseViewer.cpp
+  NewCashshopPurchaseSubViewer.cpp
+  NewCashshopPurchaseSingleViewer.cpp
+  NewCashshopPurchaseMultiViewer.cpp
+  NewCashshopPresentViewer.cpp
+  NewCashshopMainViewer.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\15.CashShop\NewCashshopMainViewer.cpp(151,34): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/15.CashShop/NewCashshopMainViewer.cpp')
+  
+  NewCashshopItem.cpp
+  NewCashshopEquipViewer.cpp
+  NewCashshopCartViewer.cpp
+  NewCashshopBestViewer.cpp
+  Compiling...
+  TamerStatusUI_Tamer.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\TamerStatusUI_Tamer.cpp(460,60): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/TamerStatusUI_Tamer.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\TamerStatusUI_Tamer.cpp(461,60): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/TamerStatusUI_Tamer.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\TamerStatusUI_Tamer.cpp(462,60): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/TamerStatusUI_Tamer.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\TamerStatusUI_Tamer.cpp(463,60): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/TamerStatusUI_Tamer.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\TamerStatusUI_Tamer.cpp(542,43): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/TamerStatusUI_Tamer.cpp')
+  
+  TamerStatusUI_SubViewer.cpp
+  TamerStatusUI_Skill.cpp
+  TamerStatusUI_Digivice.cpp
+  TamerStatusUI_Cross.cpp
+  MainFrame_XaiGuageUI.cpp
+  MainFrame_TargetUI.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_TargetUI.cpp(574,33): warning C4244: 'argument': conversion from 'const UINT' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_TargetUI.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_TargetUI.cpp(574,22): warning C4244: 'argument': conversion from 'const UINT' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_TargetUI.cpp')
+  
+  MainFrame_TamerUI.cpp
+  MainFrame_TamerStatusUI.cpp
+  MainFrame_TacticsUI.cpp
+  MainFrame_DigimonUI.cpp
+  MainFrame_DigimonStatusUI.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_DigimonStatusUI.cpp(314,69): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_DigimonStatusUI.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_DigimonStatusUI.cpp(315,68): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_DigimonStatusUI.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_DigimonStatusUI.cpp(325,71): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_DigimonStatusUI.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_DigimonStatusUI.cpp(326,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_DigimonStatusUI.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_DigimonStatusUI.cpp(332,67): warning C4244: 'argument': conversion from 'DWORD' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_DigimonStatusUI.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\MainFrame_DigimonStatusUI.cpp(339,67): warning C4244: 'argument': conversion from 'DWORD' to 'float', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/MainFrame_DigimonStatusUI.cpp')
+  
+  MainFrame_DigimonStatusHelpUI.cpp
+  MainFrame_DeleteDigimonUI.cpp
+  GiftBoxUI.cpp
+  ActionKey.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\14.MainFrameUI\ActionKey.cpp(77,37): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+  (compiling source file '/_Interface/14.MainFrameUI/ActionKey.cpp')
+  
+  ResourceChecker.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\xutility(4813,18): warning C4244: '=': conversion from 'wchar_t' to 'char', possible loss of data
+  (compiling source file '/_Interface/13.ResourceIntegrityChecker/ResourceChecker.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\xutility(4813,18):
+      the template instantiation context (the oldest one first) is
+          D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\13.ResourceIntegrityChecker\ResourceChecker.cpp(43,7):
+          see reference to function template instantiation 'std::basic_string<char,std::char_traits<char>,std::allocator<char>> &std::basic_string<char,std::char_traits<char>,std::allocator<char>>::assign<std::_String_iterator<std::_String_val<std::_Simple_types<_Elem>>>,0>(const _Iter,const _Iter)' being compiled
+          with
+          [
+              _Elem=wchar_t,
+              _Iter=std::_String_iterator<std::_String_val<std::_Simple_types<wchar_t>>>
+          ]
+              D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\13.ResourceIntegrityChecker\ResourceChecker.cpp(43,13):
+              see the first reference to 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::assign' in 'sFTPErrorLog::GetLog'
+          C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\xstring(1669,32):
+          see reference to function template instantiation 'std::basic_string<char,std::char_traits<char>,std::allocator<char>>::basic_string<wchar_t*,0>(_Iter,_Iter,const _Alloc &)' being compiled
+          with
+          [
+              _Iter=wchar_t *,
+              _Alloc=std::allocator<char>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\xstring(812,17):
+          see reference to function template instantiation 'void std::basic_string<char,std::char_traits<char>,std::allocator<char>>::_Construct_from_iter<wchar_t*,wchar_t*,_Size_type>(_Iter,const _Sent,_Size)' being compiled
+          with
+          [
+              _Size_type=unsigned int,
+              _Iter=wchar_t *,
+              _Sent=wchar_t *,
+              _Size=unsigned int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\xstring(968,18):
+          see reference to function template instantiation '_OutIt *std::_Copy_n_unchecked4<wchar_t*,_Size,char*>(_InIt,_SizeTy,_OutIt)' being compiled
+          with
+          [
+              _OutIt=char *,
+              _Size=unsigned int,
+              _InIt=wchar_t *,
+              _SizeTy=unsigned int
+          ]
+  
+  InfiniteWarStartWindow.cpp
+  InfiniteWarStartTimerWindow.cpp
+  InfiniteWarNoticeBoard_Week.cpp
+  Compiling...
+  InfiniteWarNoticeBoard_Season.cpp
+  InfiniteWarNoticeBoard_RankReward.cpp
+  InfiniteWarNoticeBoard_RankBase.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\12.InfiniteWar\InfiniteWarNoticeBoard_RankBase.cpp(543,31): warning C4244: 'argument': conversion from '__int64' to 'float', possible loss of data
+  (compiling source file '/_Interface/12.InfiniteWar/InfiniteWarNoticeBoard_RankBase.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\12.InfiniteWar\InfiniteWarNoticeBoard_RankBase.cpp(559,41): warning C4244: 'argument': conversion from '__int64' to 'float', possible loss of data
+  (compiling source file '/_Interface/12.InfiniteWar/InfiniteWarNoticeBoard_RankBase.cpp')
+  
+  InfiniteWarNoticeBoard_PreRankList.cpp
+  InfiniteWarNoticeBoard_Monthly.cpp
+  InfiniteWarNoticeBoard_HallOfFame.cpp
+  InfiniteWarNoticeBoard_Daily.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\12.InfiniteWar\InfiniteWarNoticeBoard_Daily.cpp(22,30): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/12.InfiniteWar/InfiniteWarNoticeBoard_Daily.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\12.InfiniteWar\InfiniteWarNoticeBoard_Daily.cpp(426,13): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/12.InfiniteWar/InfiniteWarNoticeBoard_Daily.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\12.InfiniteWar\InfiniteWarNoticeBoard_Daily.cpp(474,19): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/12.InfiniteWar/InfiniteWarNoticeBoard_Daily.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\12.InfiniteWar\InfiniteWarNoticeBoard_Daily.cpp(485,31): warning C4244: 'argument': conversion from 'const __int64' to 'float', possible loss of data
+  (compiling source file '/_Interface/12.InfiniteWar/InfiniteWarNoticeBoard_Daily.cpp')
+  
+  InfiniteWarNoticeBoard.cpp
+  InfiniteWarNextStageWindow.cpp
+  InfiniteWarGiveupWindow.cpp
+  InfiniteWarAllClearWindow.cpp
+  TutorialUITraceData.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialUITraceData.cpp(46,18): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialUITraceData.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialUITraceData.cpp(273,18): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialUITraceData.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialUITraceData.cpp(351,21): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialUITraceData.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialUITraceData.cpp(377,18): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialUITraceData.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialUITraceData.cpp(463,18): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialUITraceData.cpp')
+  
+  TutorialTraceWindow.cpp
+  TutorialSkipUI.cpp
+  TutorialQuest.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialQuest.cpp(165,21): warning C4244: '=': conversion from 'const int' to 'float', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialQuest.cpp')
+  
+  TutorialIndicator.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(116,29): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialIndicator.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(158,32): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialIndicator.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(162,35): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialIndicator.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(326,29): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialIndicator.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(368,32): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialIndicator.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(372,35): warning C4244: '=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/11.Tutorial/TutorialIndicator.cpp')
+  
+C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\utility(303,16): warning C4244: 'initializing': conversion from '_Ty' to '_Ty1', possible loss of data
+C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\utility(303,16): warning C4244:         with
+C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\utility(303,16): warning C4244:         [
+C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\utility(303,16): warning C4244:             _Ty=double
+C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\utility(303,16): warning C4244:         ]
+C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\utility(303,16): warning C4244:         and
+C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\utility(303,16): warning C4244:         [
+C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\utility(303,16): warning C4244:             _Ty1=const DWORD
+C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\utility(303,16): warning C4244:         ]
+  (compiling source file '/_Interface/11.Tutorial/TutorialIndicator.cpp')
+      C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\utility(303,16):
+      the template instantiation context (the oldest one first) is
+          D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(519,27):
+          see reference to function template instantiation 'std::pair<std::_Tree_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<const DWORD,MAP_QUEST_INDICATOR>>>>,bool> std::map<DWORD,MAP_QUEST_INDICATOR,std::less<DWORD>,std::allocator<std::pair<const DWORD,MAP_QUEST_INDICATOR>>>::insert<std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>>,0>(_Valty &&)' being compiled
+          with
+          [
+              _Valty=std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>>
+          ]
+              D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\11.Tutorial\TutorialIndicator.cpp(519,27):
+              see the first reference to 'std::map<DWORD,MAP_QUEST_INDICATOR,std::less<DWORD>,std::allocator<std::pair<const DWORD,MAP_QUEST_INDICATOR>>>::insert' in 'cIndicatorInfos::_LoadScript'
+          C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\map(186,22):
+          see reference to function template instantiation 'std::pair<std::_Tree_iterator<std::_Tree_val<std::_Tree_simple_types<std::pair<const DWORD,MAP_QUEST_INDICATOR>>>>,bool> std::_Tree<std::_Tmap_traits<_Kty,_Ty,_Pr,_Alloc,false>>::emplace<std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>>>(std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>> &&)' being compiled
+          with
+          [
+              _Kty=DWORD,
+              _Ty=MAP_QUEST_INDICATOR,
+              _Pr=std::less<DWORD>,
+              _Alloc=std::allocator<std::pair<const DWORD,MAP_QUEST_INDICATOR>>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\xtree(1048,30):
+          see reference to function template instantiation 'std::pair<std::_Tree_node<std::pair<const DWORD,MAP_QUEST_INDICATOR>,std::_Default_allocator_traits<_Alloc>::void_pointer> *,bool> std::_Tree<std::_Tmap_traits<_Kty,_Ty,_Pr,_Alloc,false>>::_Emplace<std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>>>(std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>> &&)' being compiled
+          with
+          [
+              _Alloc=std::allocator<std::pair<const DWORD,MAP_QUEST_INDICATOR>>,
+              _Kty=DWORD,
+              _Ty=MAP_QUEST_INDICATOR,
+              _Pr=std::less<DWORD>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\xtree(1026,46):
+          see reference to function template instantiation 'std::_Tree_temp_node<std::allocator<std::_Tree_node<std::pair<const DWORD,MAP_QUEST_INDICATOR>,std::_Default_allocator_traits<_Alloc>::void_pointer>>>::_Tree_temp_node<_Ty>(_Alnode &,std::_Tree_node<std::pair<const DWORD,MAP_QUEST_INDICATOR>,std::_Default_allocator_traits<_Alloc>::void_pointer> *,_Ty &&)' being compiled
+          with
+          [
+              _Alloc=std::allocator<std::pair<const DWORD,MAP_QUEST_INDICATOR>>,
+              _Ty=std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>>,
+              _Alnode=std::allocator<std::_Tree_node<std::pair<const DWORD,MAP_QUEST_INDICATOR>,std::_Default_allocator_traits<std::allocator<std::pair<const DWORD,MAP_QUEST_INDICATOR>>>::void_pointer>>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\xtree(830,25):
+          see reference to function template instantiation 'void std::_Default_allocator_traits<_Alloc>::construct<_Ty,std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>>>(_Alloc &,_Objty *const ,std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>> &&)' being compiled
+          with
+          [
+              _Alloc=std::allocator<std::_Tree_node<std::pair<const DWORD,MAP_QUEST_INDICATOR>,std::_Default_allocator_traits<std::allocator<std::pair<const DWORD,MAP_QUEST_INDICATOR>>>::void_pointer>>,
+              _Ty=std::pair<const DWORD,MAP_QUEST_INDICATOR>,
+              _Objty=std::pair<const DWORD,MAP_QUEST_INDICATOR>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Tools\MSVC\14.44.35207\include\xmemory(732,103):
+          see reference to function template instantiation 'std::pair<const DWORD,MAP_QUEST_INDICATOR>::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>,0>(std::pair<double,std::map<int,MAP_CONDITIONS,std::less<int>,std::allocator<std::pair<const int,MAP_CONDITIONS>>>> &&) noexcept(false)' being compiled
+  
+  TutorialHelpUI.cpp
+  TutorialGuideWindow.cpp
+  TermsAndConditionUI.cpp
+  ServerRelocateRequestPageUI.cpp
+  Compiling...
+  ServerRelocatePage.cpp
+  CautiousUI.cpp
+  BattleWaitingWindow.cpp
+  BattleWaitingButton.cpp
+  BattleTypeSelectUI.cpp
+  BattleStartCounterUI.cpp
+  BattleRoundTimer.cpp
+  BattleResultPage.cpp
+  BattleRegisterPage.cpp
+  BattleRegistBackUI.cpp
+  BattleModeInfoUI.cpp
+  BattleMapInfoUI.cpp
+  BattleEvol.cpp
+  BattleEndWindow.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\09.BattleSystem\BattleEndWindow.cpp(37,47): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/_Interface/09.BattleSystem/BattleEndWindow.cpp')
+  
+  BattleDigimonListUI.cpp
+  Loading.cpp
+  DigimonCreate.cpp
+  CharacterCreate.cpp
+  CharacterSelect.cpp
+  SelectServer.cpp
+  Compiling...
+  SecondPassword_Regist.cpp
+  SecondPassword_Change.cpp
+  SecondPassword_Ask.cpp
+  SecondPassword.cpp
+  Login.cpp
+  Logo.cpp
+  VipMemberShip_Contents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\VipMemberShip_Contents.cpp(139,32): warning C4244: '=': conversion from '__int64' to 'float', possible loss of data
+  (compiling source file '/_Interface/00.Contents/VipMemberShip_Contents.cpp')
+  
+  TutorialContents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\TutorialContents.cpp(833,30): warning C4244: 'argument': conversion from 'const LONG' to 'float', possible loss of data
+  (compiling source file '/_Interface/00.Contents/TutorialContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\TutorialContents.cpp(833,21): warning C4244: 'argument': conversion from 'const LONG' to 'float', possible loss of data
+  (compiling source file '/_Interface/00.Contents/TutorialContents.cpp')
+  
+  Trade_Contents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\Trade_Contents.cpp(581,32): warning C4244: 'argument': conversion from 'u8' to 'u4', possible loss of data
+  (compiling source file '/_Interface/00.Contents/Trade_Contents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\Trade_Contents.cpp(657,28): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/Trade_Contents.cpp')
+  
+  ShutDownContents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\ShutDownContents.cpp(353,60): warning C4244: 'argument': conversion from 'double' to 'UINT', possible loss of data
+  (compiling source file '/_Interface/00.Contents/ShutDownContents.cpp')
+  
+  ServerSelectContents.cpp
+  ServerRelocateContents.cpp
+  SecondPasswordContents.cpp
+  NewCashshopContents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\NewCashshopContents.cpp(331,24): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/NewCashshopContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\NewCashshopContents.cpp(344,24): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/NewCashshopContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\NewCashshopContents.cpp(1915,9): warning C4068: unknown pragma 'todo'
+  (compiling source file '/_Interface/00.Contents/NewCashshopContents.cpp')
+  
+  NeonDisplayContents.cpp
+  MainFrame_Contents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\MainFrame_Contents.cpp(2451,39): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/00.Contents/MainFrame_Contents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\MainFrame_Contents.cpp(2555,58): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/_Interface/00.Contents/MainFrame_Contents.cpp')
+  
+  Mail_Contents.cpp
+  MacroProtectContents.cpp
+  LogoContents.cpp
+  LoginContents.cpp
+  Compiling...
+  LoadingContents.cpp
+  InfiniteWar_RankReward_Contents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\InfiniteWar_RankReward_Contents.cpp(513,48): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/InfiniteWar_RankReward_Contents.cpp')
+  
+  InfiniteWar_Contents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\InfiniteWar_Contents.cpp(395,28): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/InfiniteWar_Contents.cpp')
+  
+  GotchaMachineContents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\GotchaMachineContents.cpp(561,14): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/GotchaMachineContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\GotchaMachineContents.cpp(569,14): warning C4018: '>=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/GotchaMachineContents.cpp')
+  
+  FriendListContents.cpp
+  EvolutionStore_Contents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\EvolutionStore_Contents.cpp(22,27): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  (compiling source file '/_Interface/00.Contents/EvolutionStore_Contents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\EvolutionStore_Contents.cpp(65,19): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  (compiling source file '/_Interface/00.Contents/EvolutionStore_Contents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\EvolutionStore_Contents.cpp(123,50): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/EvolutionStore_Contents.cpp')
+  
+  EquipSystemContents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\EquipSystemContents.cpp(396,34): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/EquipSystemContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\EquipSystemContents.cpp(520,34): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/EquipSystemContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\EquipSystemContents.cpp(537,34): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/EquipSystemContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\EquipSystemContents.cpp(879,41): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/EquipSystemContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\EquipSystemContents.cpp(2157,29): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/EquipSystemContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\EquipSystemContents.cpp(2398,17): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/EquipSystemContents.cpp')
+  
+  EnchantOptionContents.cpp
+  DigimonArchiveContents.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(849,20): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2339,64): warning C4244: 'argument': conversion from 'float' to 'const int', possible loss of data
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2458,115): warning C4244: 'argument': conversion from 'float' to 'const n4', possible loss of data
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2524,23): warning C4244: '=': conversion from 'const u8' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2557,18): warning C4244: 'initializing': conversion from 'u8' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2562,29): warning C4244: '-=': conversion from 'float' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2608,50): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2743,50): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\DigimonArchiveContents.cpp(2864,19): warning C4244: '-=': conversion from 'double' to 'DWORD', possible loss of data
+  (compiling source file '/_Interface/00.Contents/DigimonArchiveContents.cpp')
+  
+  DamageMeter_Contents.cpp
+  CommunityContent.cpp
+  CharacterSelectContents.cpp
+  CharacterCreateContents.cpp
+  ChannelContents.cpp
+  BattleSystemContent.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\BattleSystemContent.cpp(495,43): warning C4018: '<=': signed/unsigned mismatch
+  (compiling source file '/_Interface/00.Contents/BattleSystemContent.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\BattleSystemContent.cpp(1490,72): warning C4244: 'argument': conversion from '__int64' to 'const unsigned int', possible loss of data
+  (compiling source file '/_Interface/00.Contents/BattleSystemContent.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_Interface\00.Contents\BattleSystemContent.cpp(1722,45): warning C4244: 'return': conversion from '__int64' to 'unsigned int', possible loss of data
+  (compiling source file '/_Interface/00.Contents/BattleSystemContent.cpp')
+  
+  Shader.cpp
+  DeviceInfo.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\_DeviceInfo\DeviceInfo.cpp(389,21): warning C4477: 'sprintf' : format string '%s' requires an argument of type 'char *', but variadic argument 2 has type 'std::string'
+  (compiling source file '/_DeviceInfo/DeviceInfo.cpp')
+  
+  Client_Xigncode3.cpp
+  UserServerMove.cpp
+  TutorialTamerUser.cpp
+  Compiling...
+  TutorialMonster.cpp
+  TutorialDigimonUser.cpp
+  TamerSummon.cpp
+  TacticsObject.cpp
+  TacticsAni.cpp
+  Splash.cpp
+  Skill.cpp
+  Resist.cpp
+  Redefine.cpp
+  RecommendEvent_Contents.cpp
+  RecommendEventButton.cpp
+  RecommendEvent.cpp
+  Random_Regen.cpp
+  PostEffect_GB.cpp
+  PostEffect_DOF.cpp
+  PostEffect.cpp
+  PlayerUIOptionDocument.cpp
+  Pat_SetAI_Move.cpp
+  Pat_AI_Mng_Lua.cpp
+  Pat_AI_Mng.cpp
+  Compiling...
+  Pat.cpp
+  OptionUIChat.cpp
+  OptionUIBase.cpp
+  OptionMng.cpp
+  ObjectController.cpp
+  MovieCapture.cpp
+  MngCollector.cpp
+  MiniGame.cpp
+  LevelUpMsg.cpp
+  ItemInfo.cpp
+  HotKey.cpp
+  GlobalMessage.cpp
+  GlobalInput.cpp
+  GlobalData.cpp
+  GameEvent.cpp
+  FmTamer.cpp
+  FmDigimon.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\FmDigimon.cpp(17,68): warning C4244: '=': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/FmDigimon.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\FmDigimon.cpp(237,17): warning C4244: 'initializing': conversion from '__int64' to 'DWORD', possible loss of data
+  (compiling source file '/FmDigimon.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\FmDigimon.cpp(688,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file '/FmDigimon.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\FmDigimon.cpp(693,16): warning C4244: 'initializing': conversion from 'float' to 'int', possible loss of data
+  (compiling source file '/FmDigimon.cpp')
+  
+  FmCommon.cpp
+  ServerSelectFlow.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\ServerSelectFlow.cpp(110,40): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+  (compiling source file '/Flow/ServerSelectFlow.cpp')
+  
+  SecondPasswordFlow.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\SecondPasswordFlow.cpp(187,42): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+  (compiling source file '/Flow/SecondPasswordFlow.cpp')
+  
+  Compiling...
+  LogoFlow.cpp
+  LoginFlow.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\LoginFlow.cpp(122,35): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+  (compiling source file '/Flow/LoginFlow.cpp')
+  
+  LoadingFlow.cpp
+  IntroFlow.cpp
+  InGameFlow.cpp
+  FlowStack.cpp
+  FlowMgr.cpp
+  FlowFactory.cpp
+  FlowCmdQueue.cpp
+  Flow.cpp
+  DigimonCreateFlow.cpp
+  DatsCenterFlow.cpp
+  DataTradeCenterFlow.cpp
+  CharacterServerRelocateFlow.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\CharacterServerRelocateFlow.cpp(157,40): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+  (compiling source file '/Flow/CharacterServerRelocateFlow.cpp')
+  
+  CharacterSelectFlow.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\CharacterSelectFlow.cpp(131,27): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+  (compiling source file '/Flow/CharacterSelectFlow.cpp')
+  
+  CharacterCreateFlow.cpp
+  BattleResultFlow.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\BattleResultFlow.cpp(153,40): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+  (compiling source file '/Flow/BattleResultFlow.cpp')
+  
+  BattleRegisterFlow.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\Flow\BattleRegisterFlow.cpp(153,42): warning C4244: 'argument': conversion from 'double' to 'const float', possible loss of data
+  (compiling source file '/Flow/BattleRegisterFlow.cpp')
+  
+  BattleFlow.cpp
+  FileUISystem.cpp
+  Compiling...
+  FileUIContents.cpp
+  FileUIChatting.cpp
+  FileUIBattleLog.cpp
+  FileIslandBless.cpp
+  EventScene.cpp
+  UIEventMng.cpp
+  GameEventMng.cpp
+  Engine_Render.cpp
+  Engine.cpp
+  Employment.cpp
+  DirectShow.cpp
+  DatsCenterContents.cpp
+  DatsCenter.cpp
+  Data_TamerIcon.cpp
+  Data_Tactics_Cross.cpp
+  Data_TacticsHouse.cpp
+  Data_Tactics.cpp
+  Data_TEquip.cpp
+  Data_ServerSync.cpp
+  Data_QuickSlot.cpp
+  Compiling...
+  Data_QuestOwner_Npc.cpp
+  Data_QuestOwner_Digivice.cpp
+  Data_QuestOwner.cpp
+  Data_Quest.cpp
+  Data_PostLoad.cpp
+  Data_PCbang.cpp
+  Data_MonsterIcon.cpp
+  Data_MapRegion.cpp
+  Data_MapObject.cpp
+  Data_Inven_Cross.cpp
+  Data_Inven.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\Data_Inven.cpp(601,20): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/Data_Inven.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\Data_Inven.cpp(2086,18): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/Data_Inven.cpp')
+  
+  Data_GuildMark.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\Data_GuildMark.cpp(70,3): warning C4065: switch statement contains 'default' but no 'case' labels
+  (compiling source file '/Data_GuildMark.cpp')
+  
+  Data_Digivice.cpp
+  Data_Damagemeter.cpp
+  Data_CoolTime.cpp
+  Data_Cash.cpp
+  Data_Attendance.cpp
+  DataMng.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\DataMng.cpp(1477,3): warning C4065: switch statement contains 'default' but no 'case' labels
+  (compiling source file '/DataMng.cpp')
+  
+  DShowGrabberCallback.cpp
+  CrossEvent.cpp
+  Compiling...
+  ContentsSystemFactory.cpp
+  ContentsSystem.cpp
+  ContentsStream.cpp
+  Condition.cpp
+  CharResMng.cpp
+  CharOption.cpp
+  CharMng.cpp
+  CardMng.cpp
+  Card.cpp
+  CSoundMgr.cpp
+  CSound.cpp
+  CInput.cpp
+  CIme.cpp
+  CFrame.cpp
+  CCursor.cpp
+  Buff.cpp
+  Win32App.cpp
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp(137,24): warning C4838: conversion from 'UINT' to 'LONG' requires a narrowing conversion
+  (compiling source file '/App/Win32App.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp(137,35): warning C4838: conversion from 'UINT' to 'LONG' requires a narrowing conversion
+  (compiling source file '/App/Win32App.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp(148,14): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/App/Win32App.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp(151,14): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/App/Win32App.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp(480,15): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/App/Win32App.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp(483,15): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file '/App/Win32App.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp(493,25): warning C4838: conversion from 'UINT' to 'LONG' requires a narrowing conversion
+  (compiling source file '/App/Win32App.cpp')
+  
+D:\DProject_vs2022(1)\DProject_vs2022\DProject\App\Win32App.cpp(493,36): warning C4838: conversion from 'UINT' to 'LONG' requires a narrowing conversion
+  (compiling source file '/App/Win32App.cpp')
+  
   SessionTimer.cpp
+  GameApp.cpp
+  DXVersionChecker.cpp
+  Compiling...
+  SecuritySelf.cpp
 cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
   Digimon.cpp
 cl : command line  warning D9035: option 'Gm' has been deprecated and will be removed in a future release
@@ -94,11 +1501,11 @@ cl : command line  warning D9035: option 'Gm' has been deprecated and will be re
   ResourceIntegrityChecker.cpp
 LINK : warning LNK4075: ignoring '/INCREMENTAL' due to '/LTCG' specification
   Generating code
-  10 of 85573 functions (<0.1%) were compiled, the rest were copied from previous compilation.
-    2 functions were new in current compilation
+  15 of 85574 functions (<0.1%) were compiled, the rest were copied from previous compilation.
+    1 functions were new in current compilation
     221 functions had inline decision re-evaluated but remain unchanged
   Finished generating code
-zlib.lib(adler32.obj) : warning LNK4099: PDB 'zlib.pdb' was not found with 'zlib.lib(adler32.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\zlib.pdb'; linking object as if no debug info
+zlib.lib(adler32.obj) : warning LNK4099: PDB '' was not found with 'zlib.lib(adler32.obj)' or at ''; linking object as if no debug info
 zlib.lib(compress.obj) : warning LNK4099: PDB 'zlib.pdb' was not found with 'zlib.lib(compress.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\zlib.pdb'; linking object as if no debug info
 zlib.lib(crc32.obj) : warning LNK4099: PDB 'zlib.pdb' was not found with 'zlib.lib(crc32.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\zlib.pdb'; linking object as if no debug info
 zlib.lib(deflate.obj) : warning LNK4099: PDB 'zlib.pdb' was not found with 'zlib.lib(deflate.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\zlib.pdb'; linking object as if no debug info
@@ -114,7 +1521,7 @@ libpng.lib(pngget.obj) : warning LNK4099: PDB 'libpng.pdb' was not found with 'l
 libpng.lib(pngmem.obj) : warning LNK4099: PDB 'libpng.pdb' was not found with 'libpng.lib(pngmem.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\libpng.pdb'; linking object as if no debug info
 libpng.lib(pngread.obj) : warning LNK4099: PDB 'libpng.pdb' was not found with 'libpng.lib(pngread.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\libpng.pdb'; linking object as if no debug info
 libpng.lib(pngrio.obj) : warning LNK4099: PDB 'libpng.pdb' was not found with 'libpng.lib(pngrio.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\libpng.pdb'; linking object as if no debug info
-libpng.lib(pngrtran.obj) : warning LNK4099: PDB 'libpng.pdb' was not found with 'libpng.lib(pngrtran.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\libpng.pdb'; linking object as if no debug info
+libpng.lib(pngrtran.obj) : warning LNK4099: PDB '' was not found with 'libpng.lib(pngrtran.obj)' or at ''; linking object as if no debug info
 libpng.lib(pngrutil.obj) : warning LNK4099: PDB 'libpng.pdb' was not found with 'libpng.lib(pngrutil.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\libpng.pdb'; linking object as if no debug info
 libpng.lib(pngset.obj) : warning LNK4099: PDB 'libpng.pdb' was not found with 'libpng.lib(pngset.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\libpng.pdb'; linking object as if no debug info
 libpng.lib(pngtrans.obj) : warning LNK4099: PDB 'libpng.pdb' was not found with 'libpng.lib(pngtrans.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\libpng.pdb'; linking object as if no debug info
@@ -171,7 +1578,7 @@ NiMain.lib(NiCollisionObject.obj) : warning LNK4099: PDB 'NiMain.pdb' was not fo
 NiMain.lib(NiColor.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiColor.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiColorExtraData.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiColorExtraData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiDDSReader.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiDDSReader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
-NiMain.lib(NiDefaultAVObjectPalette.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiDefaultAVObjectPalette.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
+NiMain.lib(NiDefaultAVObjectPalette.obj) : warning LNK4099: PDB '' was not found with 'NiMain.lib(NiDefaultAVObjectPalette.obj)' or at ''; linking object as if no debug info
 NiMain.lib(NiDefaultShadowClickGenerator.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiDefaultShadowClickGenerator.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiDepthStencilBuffer.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiDepthStencilBuffer.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiDevImageConverter.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiDevImageConverter.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
@@ -199,11 +1606,11 @@ NiMain.lib(NiIntegerExtraData.obj) : warning LNK4099: PDB 'NiMain.pdb' was not f
 NiMain.lib(NiIntegersExtraData.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiIntegersExtraData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiLight.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiLight.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiLines.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiLines.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
-NiMain.lib(NiLinesData.obj) : warning LNK4099: PDB '' was not found with 'NiMain.lib(NiLinesData.obj)' or at ''; linking object as if no debug info
+NiMain.lib(NiLinesData.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiLinesData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiLODData.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiLODData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiLODNode.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiLODNode.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiMainPCH.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiMainPCH.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
-NiMain.lib(NiMainSDM.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiMainSDM.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
+NiMain.lib(NiMainSDM.obj) : warning LNK4099: PDB '' was not found with 'NiMain.lib(NiMainSDM.obj)' or at ''; linking object as if no debug info
 NiMain.lib(NiMaterial.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiMaterial.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiMaterialConfigurator.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiMaterialConfigurator.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiMaterialDescriptor.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiMaterialDescriptor.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
@@ -213,8 +1620,8 @@ NiMain.lib(NiMaterialLibrary.obj) : warning LNK4099: PDB 'NiMain.pdb' was not fo
 NiMain.lib(NiMaterialNode.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiMaterialNode.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiMaterialNodeLibrary.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiMaterialNodeLibrary.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiMaterialProperty.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiMaterialProperty.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
-NiMain.lib(NiMaterialResource.obj) : warning LNK4099: PDB '' was not found with 'NiMain.lib(NiMaterialResource.obj)' or at ''; linking object as if no debug info
-NiMain.lib(NiMaterialResourceBinding.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiMaterialResourceBinding.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
+NiMain.lib(NiMaterialResource.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiMaterialResource.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
+NiMain.lib(NiMaterialResourceBinding.obj) : warning LNK4099: PDB '' was not found with 'NiMain.lib(NiMaterialResourceBinding.obj)' or at ''; linking object as if no debug info
 NiMain.lib(NiMaterialResourceConsumerNode.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiMaterialResourceConsumerNode.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiMaterialResourceProducerNode.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiMaterialResourceProducerNode.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiMaterialSwapProcessor.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiMaterialSwapProcessor.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
@@ -233,7 +1640,7 @@ NiMain.lib(NiParticlesData.obj) : warning LNK4099: PDB 'NiMain.pdb' was not foun
 NiMain.lib(NiPersistentSrcTextureRendererData.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiPersistentSrcTextureRendererData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiPixelData.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiPixelData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiPixelData_Win32.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiPixelData_Win32.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
-NiMain.lib(NiPixelFormat.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiPixelFormat.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
+NiMain.lib(NiPixelFormat.obj) : warning LNK4099: PDB '' was not found with 'NiMain.lib(NiPixelFormat.obj)' or at ''; linking object as if no debug info
 NiMain.lib(NiPlane.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiPlane.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiPoint2.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiPoint2.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiPoint3.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiPoint3.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
@@ -264,7 +1671,7 @@ NiMain.lib(NiScreenElements.obj) : warning LNK4099: PDB 'NiMain.pdb' was not fou
 NiMain.lib(NiScreenElementsData.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiScreenElementsData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiScreenFillingRenderView.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiScreenFillingRenderView.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiScreenLODData.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiScreenLODData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
-NiMain.lib(NiScreenTexture.obj) : warning LNK4099: PDB '' was not found with 'NiMain.lib(NiScreenTexture.obj)' or at ''; linking object as if no debug info
+NiMain.lib(NiScreenTexture.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiScreenTexture.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiSGIReader.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiSGIReader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiShadeProperty.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiShadeProperty.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiShader.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiShader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
@@ -279,7 +1686,7 @@ NiMain.lib(NiShaderLibrary.obj) : warning LNK4099: PDB 'NiMain.pdb' was not foun
 NiMain.lib(NiShaderLibraryDesc.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiShaderLibraryDesc.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiShaderRequirementDesc.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiShaderRequirementDesc.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiShadowClickGenerator.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiShadowClickGenerator.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
-NiMain.lib(NiShadowClickValidator.obj) : warning LNK4099: PDB '' was not found with 'NiMain.lib(NiShadowClickValidator.obj)' or at ''; linking object as if no debug info
+NiMain.lib(NiShadowClickValidator.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiShadowClickValidator.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiShadowCubeMap.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiShadowCubeMap.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiShadowGenerator.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiShadowGenerator.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiShadowManager.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiShadowManager.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
@@ -317,10 +1724,10 @@ NiMain.lib(NiTextureEffect.obj) : warning LNK4099: PDB 'NiMain.pdb' was not foun
 NiMain.lib(NiTextureTransform.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiTextureTransform.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiTexturingProperty.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiTexturingProperty.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiTGAReader.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiTGAReader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
-NiMain.lib(NiTimeController.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiTimeController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
-NiMain.lib(NiTimeSyncController.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiTimeSyncController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
+NiMain.lib(NiTimeController.obj) : warning LNK4099: PDB '' was not found with 'NiMain.lib(NiTimeController.obj)' or at ''; linking object as if no debug info
+NiMain.lib(NiTimeSyncController.obj) : warning LNK4099: PDB '' was not found with 'NiMain.lib(NiTimeSyncController.obj)' or at ''; linking object as if no debug info
 NiMain.lib(NiTPointerAllocator.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiTPointerAllocator.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
-NiMain.lib(NiTransform.obj) : warning LNK4099: PDB '' was not found with 'NiMain.lib(NiTransform.obj)' or at ''; linking object as if no debug info
+NiMain.lib(NiTransform.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiTransform.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiTriBasedGeom.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiTriBasedGeom.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiTriBasedGeomData.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiTriBasedGeomData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiTriShape.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiTriShape.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
@@ -333,10 +1740,10 @@ NiMain.lib(NiTriStripsData_Win32.obj) : warning LNK4099: PDB 'NiMain.pdb' was no
 NiMain.lib(NiVectorExtraData.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiVectorExtraData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiVertexColorProperty.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiVertexColorProperty.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiVertWeightsExtraData.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiVertWeightsExtraData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
-NiMain.lib(NiViewerStrings.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiViewerStrings.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
+NiMain.lib(NiViewerStrings.obj) : warning LNK4099: PDB '' was not found with 'NiMain.lib(NiViewerStrings.obj)' or at ''; linking object as if no debug info
 NiMain.lib(NiViewRenderClick.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiViewRenderClick.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
-NiMain.lib(NiVisibleArray.obj) : warning LNK4099: PDB '' was not found with 'NiMain.lib(NiVisibleArray.obj)' or at ''; linking object as if no debug info
-NiMain.lib(NiVSMBlurMaterial.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiVSMBlurMaterial.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
+NiMain.lib(NiVisibleArray.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiVisibleArray.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
+NiMain.lib(NiVSMBlurMaterial.obj) : warning LNK4099: PDB '' was not found with 'NiMain.lib(NiVSMBlurMaterial.obj)' or at ''; linking object as if no debug info
 NiMain.lib(NiVSMBlurMaterialDescriptor.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiVSMBlurMaterialDescriptor.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiVSMBlurMaterialNodeLibrary.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiVSMBlurMaterialNodeLibrary.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
 NiMain.lib(NiVSMBlurPixelProgramDescriptor.obj) : warning LNK4099: PDB 'NiMain.pdb' was not found with 'NiMain.lib(NiVSMBlurPixelProgramDescriptor.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiMain.pdb'; linking object as if no debug info
@@ -356,19 +1763,19 @@ NiAnimation.lib(NiOldAnimationConverter.obj) : warning LNK4099: PDB 'vc80.pdb' w
 NiAnimation.lib(NiQuatTransform.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiQuatTransform.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiStringPalette.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiStringPalette.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiTextKeyExtraData.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiTextKeyExtraData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
-NiAnimation.lib(NiAnimationKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiAnimationKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
+NiAnimation.lib(NiAnimationKey.obj) : warning LNK4099: PDB '' was not found with 'NiAnimation.lib(NiAnimationKey.obj)' or at ''; linking object as if no debug info
 NiAnimation.lib(NiBezFloatKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiBezFloatKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiBezPosKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiBezPosKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiBezRotKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiBezRotKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiBoolKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiBoolKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
-NiAnimation.lib(NiColorKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiColorKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
+NiAnimation.lib(NiColorKey.obj) : warning LNK4099: PDB '' was not found with 'NiAnimation.lib(NiColorKey.obj)' or at ''; linking object as if no debug info
 NiAnimation.lib(NiEulerRotKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiEulerRotKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiFloatKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiFloatKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiLinColorKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiLinColorKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
-NiAnimation.lib(NiLinFloatKey.obj) : warning LNK4099: PDB '' was not found with 'NiAnimation.lib(NiLinFloatKey.obj)' or at ''; linking object as if no debug info
+NiAnimation.lib(NiLinFloatKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiLinFloatKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiLinPosKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiLinPosKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiLinRotKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiLinRotKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
-NiAnimation.lib(NiPosKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiPosKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
+NiAnimation.lib(NiPosKey.obj) : warning LNK4099: PDB '' was not found with 'NiAnimation.lib(NiPosKey.obj)' or at ''; linking object as if no debug info
 NiAnimation.lib(NiRotKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiRotKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiStepBoolKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiStepBoolKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiStepColorKey.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiStepColorKey.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
@@ -423,13 +1830,13 @@ NiAnimation.lib(NiColorExtraDataController.obj) : warning LNK4099: PDB 'vc80.pdb
 NiAnimation.lib(NiExtraDataController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiExtraDataController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiFlipController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiFlipController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiFloatExtraDataController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiFloatExtraDataController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
-NiAnimation.lib(NiFloatInterpController.obj) : warning LNK4099: PDB '' was not found with 'NiAnimation.lib(NiFloatInterpController.obj)' or at ''; linking object as if no debug info
-NiAnimation.lib(NiFloatsExtraDataController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiFloatsExtraDataController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
+NiAnimation.lib(NiFloatInterpController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiFloatInterpController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
+NiAnimation.lib(NiFloatsExtraDataController.obj) : warning LNK4099: PDB '' was not found with 'NiAnimation.lib(NiFloatsExtraDataController.obj)' or at ''; linking object as if no debug info
 NiAnimation.lib(NiFloatsExtraDataPoint3Controller.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiFloatsExtraDataPoint3Controller.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiGeomMorpherController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiGeomMorpherController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiInterpController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiInterpController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiLightColorController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiLightColorController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
-NiAnimation.lib(NiLightDimmerController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiLightDimmerController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
+NiAnimation.lib(NiLightDimmerController.obj) : warning LNK4099: PDB '' was not found with 'NiAnimation.lib(NiLightDimmerController.obj)' or at ''; linking object as if no debug info
 NiAnimation.lib(NiMaterialColorController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiMaterialColorController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiMultiTargetTransformController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiMultiTargetTransformController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiPoint3InterpController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiPoint3InterpController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
@@ -437,19 +1844,19 @@ NiAnimation.lib(NiSingleInterpController.obj) : warning LNK4099: PDB 'vc80.pdb' 
 NiAnimation.lib(NiTextureTransformController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiTextureTransformController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiTransformController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiTransformController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiVisController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiVisController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
-NiAnimation.lib(NiFloatController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiFloatController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
+NiAnimation.lib(NiFloatController.obj) : warning LNK4099: PDB '' was not found with 'NiAnimation.lib(NiFloatController.obj)' or at ''; linking object as if no debug info
 NiAnimation.lib(NiLookAtController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiLookAtController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiPathController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiPathController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiAnimation.lib(NiRollController.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiAnimation.lib(NiRollController.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiParticle.lib(NiMeshParticleSystem.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiMeshParticleSystem.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
-NiParticle.lib(NiMeshPSysData.obj) : warning LNK4099: PDB '' was not found with 'NiParticle.lib(NiMeshPSysData.obj)' or at ''; linking object as if no debug info
+NiParticle.lib(NiMeshPSysData.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiMeshPSysData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiParticleInfo.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiParticleInfo.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiParticlePCH.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiParticlePCH.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiParticleSDM.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiParticleSDM.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiParticleSystem.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiParticleSystem.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysData.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysUpdateTask.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysUpdateTask.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
-NiParticle.lib(NiPSysCollider.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysCollider.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
+NiParticle.lib(NiPSysCollider.obj) : warning LNK4099: PDB '' was not found with 'NiParticle.lib(NiPSysCollider.obj)' or at ''; linking object as if no debug info
 NiParticle.lib(NiPSysPlanarCollider.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysPlanarCollider.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysSphericalCollider.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysSphericalCollider.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysAirFieldAirFrictionCtlr.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysAirFieldAirFrictionCtlr.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
@@ -469,11 +1876,11 @@ NiParticle.lib(NiPSysFieldMaxDistanceCtlr.obj) : warning LNK4099: PDB 'NiParticl
 NiParticle.lib(NiPSysGravityStrengthCtlr.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysGravityStrengthCtlr.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysInitialRotAngleCtlr.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysInitialRotAngleCtlr.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysInitialRotAngleVarCtlr.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysInitialRotAngleVarCtlr.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
-NiParticle.lib(NiPSysInitialRotSpeedCtlr.obj) : warning LNK4099: PDB '' was not found with 'NiParticle.lib(NiPSysInitialRotSpeedCtlr.obj)' or at ''; linking object as if no debug info
-NiParticle.lib(NiPSysInitialRotSpeedVarCtlr.obj) : warning LNK4099: PDB '' was not found with 'NiParticle.lib(NiPSysInitialRotSpeedVarCtlr.obj)' or at ''; linking object as if no debug info
+NiParticle.lib(NiPSysInitialRotSpeedCtlr.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysInitialRotSpeedCtlr.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
+NiParticle.lib(NiPSysInitialRotSpeedVarCtlr.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysInitialRotSpeedVarCtlr.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysModifierActiveCtlr.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysModifierActiveCtlr.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysModifierBoolCtlr.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysModifierBoolCtlr.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
-NiParticle.lib(NiPSysModifierCtlr.obj) : warning LNK4099: PDB '' was not found with 'NiParticle.lib(NiPSysModifierCtlr.obj)' or at ''; linking object as if no debug info
+NiParticle.lib(NiPSysModifierCtlr.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysModifierCtlr.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysModifierFloatCtlr.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysModifierFloatCtlr.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysResetOnLoopCtlr.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysResetOnLoopCtlr.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysUpdateCtlr.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysUpdateCtlr.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
@@ -485,7 +1892,7 @@ NiParticle.lib(NiPSysMeshEmitter.obj) : warning LNK4099: PDB 'NiParticle.pdb' wa
 NiParticle.lib(NiPSysSphereEmitter.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysSphereEmitter.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysVolumeEmitter.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysVolumeEmitter.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysAgeDeathModifier.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysAgeDeathModifier.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
-NiParticle.lib(NiPSysAirFieldModifier.obj) : warning LNK4099: PDB '' was not found with 'NiParticle.lib(NiPSysAirFieldModifier.obj)' or at ''; linking object as if no debug info
+NiParticle.lib(NiPSysAirFieldModifier.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysAirFieldModifier.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysBombModifier.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysBombModifier.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysBoundUpdateModifier.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysBoundUpdateModifier.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysColliderManager.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysColliderManager.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
@@ -493,8 +1900,8 @@ NiParticle.lib(NiPSysColorModifier.obj) : warning LNK4099: PDB 'NiParticle.pdb' 
 NiParticle.lib(NiPSysDragFieldModifier.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysDragFieldModifier.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysDragModifier.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysDragModifier.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysFieldModifier.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysFieldModifier.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
-NiParticle.lib(NiPSysGravityFieldModifier.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysGravityFieldModifier.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
-NiParticle.lib(NiPSysGravityModifier.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysGravityModifier.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
+NiParticle.lib(NiPSysGravityFieldModifier.obj) : warning LNK4099: PDB '' was not found with 'NiParticle.lib(NiPSysGravityFieldModifier.obj)' or at ''; linking object as if no debug info
+NiParticle.lib(NiPSysGravityModifier.obj) : warning LNK4099: PDB '' was not found with 'NiParticle.lib(NiPSysGravityModifier.obj)' or at ''; linking object as if no debug info
 NiParticle.lib(NiPSysGrowFadeModifier.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysGrowFadeModifier.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysMeshUpdateModifier.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysMeshUpdateModifier.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
 NiParticle.lib(NiPSysModifier.obj) : warning LNK4099: PDB 'NiParticle.pdb' was not found with 'NiParticle.lib(NiPSysModifier.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiParticle.pdb'; linking object as if no debug info
@@ -518,7 +1925,7 @@ NiInput.lib(NiInputPCH.obj) : warning LNK4099: PDB 'NiInput.pdb' was not found w
 NiInput.lib(NiInputSystem.obj) : warning LNK4099: PDB 'NiInput.pdb' was not found with 'NiInput.lib(NiInputSystem.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiInput.pdb'; linking object as if no debug info
 NiCollision.lib(NiBoundingVolume.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiCollision.lib(NiBoundingVolume.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiCollision.lib(NiBox.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiCollision.lib(NiBox.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
-NiCollision.lib(NiBoxBV.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiCollision.lib(NiBoxBV.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
+NiCollision.lib(NiBoxBV.obj) : warning LNK4099: PDB '' was not found with 'NiCollision.lib(NiBoxBV.obj)' or at ''; linking object as if no debug info
 NiCollision.lib(NiBoxCapsuleIntersector.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiCollision.lib(NiBoxCapsuleIntersector.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiCollision.lib(NiBoxSphereIntersector.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiCollision.lib(NiBoxSphereIntersector.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiCollision.lib(NiCapsule.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiCollision.lib(NiCapsule.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
@@ -542,7 +1949,7 @@ NiCollision.lib(NiDistSegSeg.obj) : warning LNK4099: PDB 'vc80.pdb' was not foun
 NiCollision.lib(NiDistSegTri.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiCollision.lib(NiDistSegTri.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiCollision.lib(NiDistTriPgm.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiCollision.lib(NiDistTriPgm.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiCollision.lib(NiDrawableBV.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiCollision.lib(NiDrawableBV.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
-NiCollision.lib(NiHalfSpaceBV.obj) : warning LNK4099: PDB '' was not found with 'NiCollision.lib(NiHalfSpaceBV.obj)' or at ''; linking object as if no debug info
+NiCollision.lib(NiHalfSpaceBV.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiCollision.lib(NiHalfSpaceBV.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiCollision.lib(NiIntersector.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiCollision.lib(NiIntersector.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiCollision.lib(NiOBBLeaf.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiCollision.lib(NiOBBLeaf.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 NiCollision.lib(NiOBBNode.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'NiCollision.lib(NiOBBNode.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
@@ -595,21 +2002,21 @@ CsGB2.3.lib(NiD3D10PixelFormat.obj) : warning LNK4099: PDB 'NiD3D10Renderer.pdb'
 CsGB2.3.lib(NiD3D10Pass.obj) : warning LNK4099: PDB 'NiD3D10Renderer.pdb' was not found with 'CsGB2.3.lib(NiD3D10Pass.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10Renderer.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiD3D10GPUProgramCache.obj) : warning LNK4099: PDB 'NiD3D10Renderer.pdb' was not found with 'CsGB2.3.lib(NiD3D10GPUProgramCache.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10Renderer.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiD3D10GeometryShader.obj) : warning LNK4099: PDB 'NiD3D10Renderer.pdb' was not found with 'CsGB2.3.lib(NiD3D10GeometryShader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10Renderer.pdb'; linking object as if no debug info
-CsGB2.3.lib(NiD3D10GeometryPacker.obj) : warning LNK4099: PDB 'NiD3D10Renderer.pdb' was not found with 'CsGB2.3.lib(NiD3D10GeometryPacker.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10Renderer.pdb'; linking object as if no debug info
+CsGB2.3.lib(NiD3D10GeometryPacker.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10GeometryPacker.obj)' or at ''; linking object as if no debug info
 CsGB2.3.lib(NiD3D10GeometryData.obj) : warning LNK4099: PDB 'NiD3D10Renderer.pdb' was not found with 'CsGB2.3.lib(NiD3D10GeometryData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10Renderer.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiD3D10FragmentShader.obj) : warning LNK4099: PDB 'NiD3D10Renderer.pdb' was not found with 'CsGB2.3.lib(NiD3D10FragmentShader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10Renderer.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiD3D10ErrorShader.obj) : warning LNK4099: PDB 'NiD3D10Renderer.pdb' was not found with 'CsGB2.3.lib(NiD3D10ErrorShader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10Renderer.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiD3D10Error.obj) : warning LNK4099: PDB 'NiD3D10Renderer.pdb' was not found with 'CsGB2.3.lib(NiD3D10Error.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10Renderer.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiD3D10Direct3DTextureData.obj) : warning LNK4099: PDB 'NiD3D10Renderer.pdb' was not found with 'CsGB2.3.lib(NiD3D10Direct3DTextureData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10Renderer.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiD3D10Direct3DTexture.obj) : warning LNK4099: PDB 'NiD3D10Renderer.pdb' was not found with 'CsGB2.3.lib(NiD3D10Direct3DTexture.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10Renderer.pdb'; linking object as if no debug info
-CsGB2.3.lib(NiD3D10DeviceState.obj) : warning LNK4099: PDB 'NiD3D10Renderer.pdb' was not found with 'CsGB2.3.lib(NiD3D10DeviceState.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10Renderer.pdb'; linking object as if no debug info
+CsGB2.3.lib(NiD3D10DeviceState.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiD3D10DeviceState.obj)' or at ''; linking object as if no debug info
 CsGB2.3.lib(NiD3D10DataStream.obj) : warning LNK4099: PDB 'NiD3D10Renderer.pdb' was not found with 'CsGB2.3.lib(NiD3D10DataStream.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10Renderer.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiD3D102DBufferData.obj) : warning LNK4099: PDB 'NiD3D10Renderer.pdb' was not found with 'CsGB2.3.lib(NiD3D102DBufferData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10Renderer.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiVBSet.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiVBSet.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
-CsGB2.3.lib(NiVBDynamicSet_DX9.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiVBDynamicSet_DX9.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiVBDynamicSet_DX9.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiVBDynamicSet_DX9.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiVBBlock.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiVBBlock.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiUnsharedGeometryGroup.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiUnsharedGeometryGroup.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
-CsGB2.3.lib(NiStaticGeometryGroup.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiStaticGeometryGroup.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiStaticGeometryGroup.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiStaticGeometryGroup.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiGeometryGroup.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiGeometryGroup.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiGeometryBufferData.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiGeometryBufferData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiDynamicGeometryGroup.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDynamicGeometryGroup.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
@@ -620,7 +2027,7 @@ CsGB2.3.lib(NiDX9SystemDesc.obj) : warning LNK4099: PDB 'vc80.pdb' was not found
 CsGB2.3.lib(NiDX9SourceTextureData.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9SourceTextureData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiDX9SourceCubeMapData.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9SourceCubeMapData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiDX9ShadowWriteShader.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9ShadowWriteShader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
-CsGB2.3.lib(NiDX9ShaderDeclaration.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9ShaderDeclaration.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
+CsGB2.3.lib(NiDX9ShaderDeclaration.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9ShaderDeclaration.obj)' or at ''; linking object as if no debug info
 CsGB2.3.lib(NiDX9ShaderConstantManager.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9ShaderConstantManager.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiDX9Resource.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9Resource.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiDX9RenderState.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9RenderState.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
@@ -634,9 +2041,9 @@ CsGB2.3.lib(NiDX9MaterialManager.obj) : warning LNK4099: PDB 'vc80.pdb' was not 
 CsGB2.3.lib(NiDX9LightManager.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9LightManager.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiDX9IBManager.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9IBManager.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiDX9FragmentShader.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9FragmentShader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
-CsGB2.3.lib(NiDX9ErrorShader.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9ErrorShader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
+CsGB2.3.lib(NiDX9ErrorShader.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9ErrorShader.obj)' or at ''; linking object as if no debug info
 CsGB2.3.lib(NiDX9Error.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9Error.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
-CsGB2.3.lib(NiDX9DynamicTextureData.obj) : warning LNK4099: PDB '' was not found with 'CsGB2.3.lib(NiDX9DynamicTextureData.obj)' or at ''; linking object as if no debug info
+CsGB2.3.lib(NiDX9DynamicTextureData.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9DynamicTextureData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiDX9Direct3DTextureData.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9Direct3DTextureData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiDX9Direct3DTexture.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX9Direct3DTexture.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
 CsGB2.3.lib(NiDX92DBufferData.obj) : warning LNK4099: PDB 'vc80.pdb' was not found with 'CsGB2.3.lib(NiDX92DBufferData.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\vc80.pdb'; linking object as if no debug info
@@ -697,22 +2104,22 @@ NiD3DXEffectShaderLib.lib(NiD3DXEffectTechniqueDesc.obj) : warning LNK4099: PDB 
 NiD3DXEffectShaderLib.lib(NiD3DXEffectTechniqueSet.obj) : warning LNK4099: PDB 'NiD3DXEffectShaderLibDX9.pdb' was not found with 'NiD3DXEffectShaderLib.lib(NiD3DXEffectTechniqueSet.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3DXEffectShaderLibDX9.pdb'; linking object as if no debug info
 NiD3DXEffectShaderLib.lib(NiD3DXInclude.obj) : warning LNK4099: PDB 'NiD3DXEffectShaderLibDX9.pdb' was not found with 'NiD3DXEffectShaderLib.lib(NiD3DXInclude.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3DXEffectShaderLibDX9.pdb'; linking object as if no debug info
 NiBinaryShaderLib.lib(NiBinaryShader.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NiBinaryShader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
-NiBinaryShaderLib.lib(NiBinaryShaderLibPCH.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NiBinaryShaderLibPCH.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NiBinaryShaderLibPCH.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NiBinaryShaderLibPCH.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
 NiBinaryShaderLib.lib(NSBAttributeDesc.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBAttributeDesc.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
-NiBinaryShaderLib.lib(NSBAttributeTable.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBAttributeTable.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
-NiBinaryShaderLib.lib(NSBConstantMap.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBConstantMap.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBAttributeTable.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBAttributeTable.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBConstantMap.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBConstantMap.obj)' or at ''; linking object as if no debug info
 NiBinaryShaderLib.lib(NSBImplementation.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBImplementation.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
-NiBinaryShaderLib.lib(NSBObjectTable.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBObjectTable.obj)' or at ''; linking object as if no debug info
-NiBinaryShaderLib.lib(NSBPackingDef.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBPackingDef.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
-NiBinaryShaderLib.lib(NSBPackingDef_DX9.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBPackingDef_DX9.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBObjectTable.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBObjectTable.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBPackingDef.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBPackingDef.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBPackingDef_DX9.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBPackingDef_DX9.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
 NiBinaryShaderLib.lib(NSBPass.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBPass.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
 NiBinaryShaderLib.lib(NSBRenderStates.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBRenderStates.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
 NiBinaryShaderLib.lib(NSBRequirements.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBRequirements.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
 NiBinaryShaderLib.lib(NSBShader.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBShader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
 NiBinaryShaderLib.lib(NSBStageAndSamplerStates_DX9.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBStageAndSamplerStates_DX9.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
-NiBinaryShaderLib.lib(NSBStateGroup.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBStateGroup.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
-NiBinaryShaderLib.lib(NSBStateGroup_DX9.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBStateGroup_DX9.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
-NiBinaryShaderLib.lib(NSBTexture.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBTexture.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBStateGroup.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBStateGroup.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBStateGroup_DX9.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBStateGroup_DX9.obj)' or at ''; linking object as if no debug info
+NiBinaryShaderLib.lib(NSBTexture.obj) : warning LNK4099: PDB '' was not found with 'NiBinaryShaderLib.lib(NSBTexture.obj)' or at ''; linking object as if no debug info
 NiBinaryShaderLib.lib(NSBTexture_DX9.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBTexture_DX9.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
 NiBinaryShaderLib.lib(NSBTextureStage.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBTextureStage.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
 NiBinaryShaderLib.lib(NSBTextureStage_DX9.obj) : warning LNK4099: PDB 'NiBinaryShaderLibDX9.pdb' was not found with 'NiBinaryShaderLib.lib(NSBTextureStage_DX9.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiBinaryShaderLibDX9.pdb'; linking object as if no debug info
@@ -724,10 +2131,10 @@ NiD3D10BinaryShaderLib.lib(NiD3D10BinaryShaderLibPCH.obj) : warning LNK4099: PDB
 NiD3D10BinaryShaderLib.lib(NSBD3D10AttributeDesc.obj) : warning LNK4099: PDB 'NiD3D10BinaryShaderLibD3D10.pdb' was not found with 'NiD3D10BinaryShaderLib.lib(NSBD3D10AttributeDesc.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10BinaryShaderLibD3D10.pdb'; linking object as if no debug info
 NiD3D10BinaryShaderLib.lib(NSBD3D10AttributeTable.obj) : warning LNK4099: PDB 'NiD3D10BinaryShaderLibD3D10.pdb' was not found with 'NiD3D10BinaryShaderLib.lib(NSBD3D10AttributeTable.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10BinaryShaderLibD3D10.pdb'; linking object as if no debug info
 NiD3D10BinaryShaderLib.lib(NSBD3D10ConstantMap.obj) : warning LNK4099: PDB 'NiD3D10BinaryShaderLibD3D10.pdb' was not found with 'NiD3D10BinaryShaderLib.lib(NSBD3D10ConstantMap.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10BinaryShaderLibD3D10.pdb'; linking object as if no debug info
-NiD3D10BinaryShaderLib.lib(NSBD3D10Implementation.obj) : warning LNK4099: PDB 'NiD3D10BinaryShaderLibD3D10.pdb' was not found with 'NiD3D10BinaryShaderLib.lib(NSBD3D10Implementation.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10BinaryShaderLibD3D10.pdb'; linking object as if no debug info
+NiD3D10BinaryShaderLib.lib(NSBD3D10Implementation.obj) : warning LNK4099: PDB '' was not found with 'NiD3D10BinaryShaderLib.lib(NSBD3D10Implementation.obj)' or at ''; linking object as if no debug info
 NiD3D10BinaryShaderLib.lib(NSBD3D10ObjectTable.obj) : warning LNK4099: PDB 'NiD3D10BinaryShaderLibD3D10.pdb' was not found with 'NiD3D10BinaryShaderLib.lib(NSBD3D10ObjectTable.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10BinaryShaderLibD3D10.pdb'; linking object as if no debug info
 NiD3D10BinaryShaderLib.lib(NSBD3D10PackingDef.obj) : warning LNK4099: PDB 'NiD3D10BinaryShaderLibD3D10.pdb' was not found with 'NiD3D10BinaryShaderLib.lib(NSBD3D10PackingDef.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10BinaryShaderLibD3D10.pdb'; linking object as if no debug info
-NiD3D10BinaryShaderLib.lib(NSBD3D10Pass.obj) : warning LNK4099: PDB '' was not found with 'NiD3D10BinaryShaderLib.lib(NSBD3D10Pass.obj)' or at ''; linking object as if no debug info
+NiD3D10BinaryShaderLib.lib(NSBD3D10Pass.obj) : warning LNK4099: PDB 'NiD3D10BinaryShaderLibD3D10.pdb' was not found with 'NiD3D10BinaryShaderLib.lib(NSBD3D10Pass.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10BinaryShaderLibD3D10.pdb'; linking object as if no debug info
 NiD3D10BinaryShaderLib.lib(NSBD3D10RenderStates.obj) : warning LNK4099: PDB 'NiD3D10BinaryShaderLibD3D10.pdb' was not found with 'NiD3D10BinaryShaderLib.lib(NSBD3D10RenderStates.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10BinaryShaderLibD3D10.pdb'; linking object as if no debug info
 NiD3D10BinaryShaderLib.lib(NSBD3D10Requirements.obj) : warning LNK4099: PDB 'NiD3D10BinaryShaderLibD3D10.pdb' was not found with 'NiD3D10BinaryShaderLib.lib(NSBD3D10Requirements.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10BinaryShaderLibD3D10.pdb'; linking object as if no debug info
 NiD3D10BinaryShaderLib.lib(NSBD3D10Shader.obj) : warning LNK4099: PDB 'NiD3D10BinaryShaderLibD3D10.pdb' was not found with 'NiD3D10BinaryShaderLib.lib(NSBD3D10Shader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10BinaryShaderLibD3D10.pdb'; linking object as if no debug info
@@ -740,7 +2147,7 @@ NiD3D10BinaryShaderLib.lib(NSBD3D10Utility.obj) : warning LNK4099: PDB 'NiD3D10B
 NiD3D10BinaryShaderLib.lib(NSBPackingDef_D3D10.obj) : warning LNK4099: PDB 'NiD3D10BinaryShaderLibD3D10.pdb' was not found with 'NiD3D10BinaryShaderLib.lib(NSBPackingDef_D3D10.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10BinaryShaderLibD3D10.pdb'; linking object as if no debug info
 NiD3D10BinaryShaderLib.lib(NSBStageAndSamplerStates_D3D10.obj) : warning LNK4099: PDB 'NiD3D10BinaryShaderLibD3D10.pdb' was not found with 'NiD3D10BinaryShaderLib.lib(NSBStageAndSamplerStates_D3D10.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10BinaryShaderLibD3D10.pdb'; linking object as if no debug info
 NiD3D10BinaryShaderLib.lib(NSBStateGroup_D3D10.obj) : warning LNK4099: PDB 'NiD3D10BinaryShaderLibD3D10.pdb' was not found with 'NiD3D10BinaryShaderLib.lib(NSBStateGroup_D3D10.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NiD3D10BinaryShaderLibD3D10.pdb'; linking object as if no debug info
-NSBShaderLib.lib(NSBD3D10ShaderLibrary.obj) : warning LNK4099: PDB '' was not found with 'NSBShaderLib.lib(NSBD3D10ShaderLibrary.obj)' or at ''; linking object as if no debug info
+NSBShaderLib.lib(NSBD3D10ShaderLibrary.obj) : warning LNK4099: PDB 'NSBShaderLibDX9.pdb' was not found with 'NSBShaderLib.lib(NSBD3D10ShaderLibrary.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NSBShaderLibDX9.pdb'; linking object as if no debug info
 NSBShaderLib.lib(NSBLoader.obj) : warning LNK4099: PDB 'NSBShaderLibDX9.pdb' was not found with 'NSBShaderLib.lib(NSBLoader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NSBShaderLibDX9.pdb'; linking object as if no debug info
 NSBShaderLib.lib(NSBLoader_Win32.obj) : warning LNK4099: PDB 'NSBShaderLibDX9.pdb' was not found with 'NSBShaderLib.lib(NSBLoader_Win32.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NSBShaderLibDX9.pdb'; linking object as if no debug info
 NSBShaderLib.lib(NSBShaderLib.obj) : warning LNK4099: PDB 'NSBShaderLibDX9.pdb' was not found with 'NSBShaderLib.lib(NSBShaderLib.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NSBShaderLibDX9.pdb'; linking object as if no debug info
@@ -752,7 +2159,7 @@ NSFParserLib.lib(NSFLexer.obj) : warning LNK4099: PDB 'NSFParserLibDX9.pdb' was 
 NSFParserLib.lib(NSFLoader.obj) : warning LNK4099: PDB 'NSFParserLibDX9.pdb' was not found with 'NSFParserLib.lib(NSFLoader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NSFParserLibDX9.pdb'; linking object as if no debug info
 NSFParserLib.lib(NSFLoader_Win32.obj) : warning LNK4099: PDB 'NSFParserLibDX9.pdb' was not found with 'NSFParserLib.lib(NSFLoader_Win32.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NSFParserLibDX9.pdb'; linking object as if no debug info
 NSFParserLib.lib(NSFParsedShader.obj) : warning LNK4099: PDB 'NSFParserLibDX9.pdb' was not found with 'NSFParserLib.lib(NSFParsedShader.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NSFParserLibDX9.pdb'; linking object as if no debug info
-NSFParserLib.lib(NSFParserLib.obj) : warning LNK4099: PDB 'NSFParserLibDX9.pdb' was not found with 'NSFParserLib.lib(NSFParserLib.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NSFParserLibDX9.pdb'; linking object as if no debug info
+NSFParserLib.lib(NSFParserLib.obj) : warning LNK4099: PDB '' was not found with 'NSFParserLib.lib(NSFParserLib.obj)' or at ''; linking object as if no debug info
 NSFParserLib.lib(NSFParserLibPCH.obj) : warning LNK4099: PDB 'NSFParserLibDX9.pdb' was not found with 'NSFParserLib.lib(NSFParserLibPCH.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NSFParserLibDX9.pdb'; linking object as if no debug info
 NSFParserLib.lib(NSFTextFile.obj) : warning LNK4099: PDB 'NSFParserLibDX9.pdb' was not found with 'NSFParserLib.lib(NSFTextFile.obj)' or at 'D:\DProject_vs2022(1)\ClientDist\Give\English\NSFParserLibDX9.pdb'; linking object as if no debug info
   DProject.vcxproj -> D:\DProject_vs2022(1)\ClientDist\Give\English\GDMO.exe
